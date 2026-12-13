@@ -3,34 +3,243 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quest | World 3.4</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Nexora</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell">
+  <body class="page-shell" id="top">
     <header class="site-header">
-      <a class="site-logo" href="index.html">✦ Nexora</a>
+      <a class="site-logo" href="../../index.html">
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <span>Nexora</span>
+      </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="quest.html">Quest</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="sources.html">Sources</a>
+        <a href="../../index.html">Home</a>
+        <a class="active" aria-current="page" href="../../quest.html">Quest</a>
+        <a href="../../achievements.html">Achievements</a>
+        <a href="../../sources.html">Sources</a>
       </nav>
+      <a class="nav-xp" href="../../achievements.html" title="Your XP and rank">
+        <strong data-xp-total>0</strong> XP <span data-rank>Rookie</span>
+      </a>
     </header>
-    <main class="page-content">
+    <main class="page-content nx-lesson" data-lesson="3-4">
+      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-3.html">World 3: The Ethics Dimension</a> / Quest 4</p>
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 3 • QUEST 4</p>
         <h1>The Future of Artificial Intelligence</h1>
-        <p>This is a connected placeholder lesson page for now.</p>
+        <p>AI will shape your future careers, communities and rights. Here&#x27;s how to help shape AI back.</p>
+        <p class="nx-meta">⏱ About 17 minutes • Up to 25 XP • <span data-lesson-status="3-4" class="nx-status">Not started</span></p>
       </section>
-      <section class="quest-placeholder">
-        <h2>Lesson placeholder</h2>
-        <p>Content for this lesson will be added in a future update.</p>
+
+      <section class="nx-panel nx-goals">
+        <h2>Quest goals</h2>
+        <ul>
+          <li>Describe how AI may change work and which skills matter most.</li>
+          <li>Summarise how governments are regulating AI.</li>
+          <li>Make a personal plan for using AI responsibly.</li>
+        </ul>
       </section>
-      <p style="margin-top: 22px;">
-        <a class="ai-card-button" href="module-world-3.html"
-          >Back to module →</a
-        >
-      </p>
+
+      <section class="nx-panel">
+        <h2>Work and skills</h2>
+<p>AI is expected to automate some tasks, change many jobs, and create new roles. Jobs are bundles of tasks, so it's more often <em>tasks</em> that change than whole jobs that disappear. The skills that stay valuable are the ones AI struggles with: <strong>critical thinking, creativity, communication, collaboration, ethical judgment</strong>, and knowing <em>when</em> and <em>how</em> to use AI well.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>How AI is being governed</h2>
+<ul>
+<li><strong>European Union:</strong> the <em>AI Act</em> (Regulation (EU) 2024/1689) entered into force in August 2024. It sorts AI by risk: <em>unacceptable</em> (banned, such as social scoring by governments), <em>high</em> (strict rules, as in education, hiring and medical devices), <em>limited</em> (transparency duties, such as telling people they're talking to a chatbot) and <em>minimal</em>.</li>
+<li><strong>United States:</strong> NIST's voluntary AI Risk Management Framework guides organisations, alongside federal and state laws on specific uses.</li>
+<li><strong>International:</strong> the OECD AI Principles, adopted by dozens of countries, call for AI that is innovative, trustworthy and respects human rights and democratic values. In 2025 more than 100 experts led by Yoshua Bengio published the first <em>International AI Safety Report</em>.</li>
+</ul>
+      </section>
+      <section class="nx-panel">
+        <h2>Big open questions</h2>
+<ul>
+<li>How do we make sure the benefits of AI are shared fairly?</li>
+<li>Who is responsible when an AI system causes harm?</li>
+<li>How do we keep very capable AI systems safe and under human control?</li>
+<li>How do we protect creative work, elections and public trust from AI-generated misinformation?</li>
+</ul>
+<p>There aren't settled answers yet. Your generation will help decide them as voters, workers, creators and maybe AI builders.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>Your responsible-AI pledge</h2>
+<p>Bring together everything from your quest:</p>
+<ol>
+<li><strong>Understand it:</strong> AI finds patterns in data. It doesn't "know" things.</li>
+<li><strong>Use it well:</strong> clear prompts, the right tool, and your own thinking first.</li>
+<li><strong>Check it:</strong> verify facts and sources, especially when stakes are high.</li>
+<li><strong>Be honest:</strong> follow class rules and disclose AI help.</li>
+<li><strong>Be fair:</strong> watch for bias and speak up about it.</li>
+<li><strong>Protect people:</strong> guard your privacy and others'.</li>
+</ol>
+      </section>
+
+      <section class="nx-panel">
+        <h2>Key terms</h2>
+        <dl class="nx-terms">
+          <dt>Regulation</dt><dd>Rules made by governments that organisations must follow.</dd>
+          <dt>EU AI Act</dt><dd>The European Union&#x27;s law regulating AI by level of risk.</dd>
+          <dt>Risk-based approach</dt><dd>Applying stricter rules to AI uses that could cause more harm.</dd>
+        </dl>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="activity-title">
+        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <h2 id="activity-title">Classify by EU AI Act risk level</h2>
+        <p>Under the EU AI Act&#x27;s risk-based approach, which tier fits each use?</p>
+        <form data-activity>
+          <ul class="nx-sort">
+          <li data-answer="unacceptable" data-why="Social scoring by public authorities is prohibited.">
+            <span class="nx-sort-text">A government scoring citizens&#x27; social behaviour to decide who gets services.</span>
+            <select aria-label="Category for: A government scoring citizens&#x27; social behaviour to decide who gets services."><option value="">Choose…</option><option value="unacceptable">Unacceptable (banned)</option><option value="high">High risk</option><option value="limited">Limited (transparency)</option><option value="minimal">Minimal</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="high" data-why="Education decisions are listed as high-risk.">
+            <span class="nx-sort-text">AI that scores students&#x27; exams and decides admissions.</span>
+            <select aria-label="Category for: AI that scores students&#x27; exams and decides admissions."><option value="">Choose…</option><option value="unacceptable">Unacceptable (banned)</option><option value="high">High risk</option><option value="limited">Limited (transparency)</option><option value="minimal">Minimal</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="limited" data-why="People must be told they&#x27;re talking to AI.">
+            <span class="nx-sort-text">A customer-service chatbot on a shopping website.</span>
+            <select aria-label="Category for: A customer-service chatbot on a shopping website."><option value="">Choose…</option><option value="unacceptable">Unacceptable (banned)</option><option value="high">High risk</option><option value="limited">Limited (transparency)</option><option value="minimal">Minimal</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="minimal" data-why="Little risk to people&#x27;s rights or safety.">
+            <span class="nx-sort-text">A spam filter in your email.</span>
+            <select aria-label="Category for: A spam filter in your email."><option value="">Choose…</option><option value="unacceptable">Unacceptable (banned)</option><option value="high">High risk</option><option value="limited">Limited (transparency)</option><option value="minimal">Minimal</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="high" data-why="Employment uses are high-risk.">
+            <span class="nx-sort-text">AI used to screen and rank job applicants.</span>
+            <select aria-label="Category for: AI used to screen and rank job applicants."><option value="">Choose…</option><option value="unacceptable">Unacceptable (banned)</option><option value="high">High risk</option><option value="limited">Limited (transparency)</option><option value="minimal">Minimal</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="minimal" data-why="It poses minimal risk.">
+            <span class="nx-sort-text">AI that controls enemies in a video game.</span>
+            <select aria-label="Category for: AI that controls enemies in a video game."><option value="">Choose…</option><option value="unacceptable">Unacceptable (banned)</option><option value="high">High risk</option><option value="limited">Limited (transparency)</option><option value="minimal">Minimal</option></select>
+            <small data-item-note></small>
+          </li>
+          </ul>
+          <button type="submit" class="ai-card-button">Check my answers</button>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
+        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
+        <h2 id="quiz-title">Knowledge check</h2>
+        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <form data-quiz>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>1.</span> Which skill is likely to stay especially valuable as AI spreads?</legend>
+              <label><input type="radio" name="q1" value="A" required /> <span>Memorising phone numbers</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>Critical thinking and ethical judgment</span></label>
+              <label><input type="radio" name="q1" value="C" required /> <span>Typing as fast as possible</span></label>
+              <label><input type="radio" name="q1" value="D" required /> <span>Avoiding all technology</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Human judgment and creativity remain key.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>2.</span> AI tends to change jobs mainly by…</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>changing specific tasks within jobs</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>removing every job at once</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>having no effect at all</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>only affecting sports</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Jobs are bundles of tasks.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>3.</span> The EU AI Act organises AI rules by…</legend>
+              <label><input type="radio" name="q3" value="A" required /> <span>company size</span></label>
+              <label><input type="radio" name="q3" value="B" required /> <span>the AI&#x27;s colour</span></label>
+              <label><input type="radio" name="q3" value="C" required /> <span>level of risk</span></label>
+              <label><input type="radio" name="q3" value="D" required /> <span>the year it was built</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. It is a risk-based law.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>4.</span> Under the EU AI Act, social scoring by governments is…</legend>
+              <label><input type="radio" name="q4" value="A" required /> <span>minimal risk</span></label>
+              <label><input type="radio" name="q4" value="B" required /> <span>encouraged</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>limited risk</span></label>
+              <label><input type="radio" name="q4" value="D" required /> <span>banned as an unacceptable risk</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. It&#x27;s among the prohibited practices.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>5.</span> Under the EU AI Act, AI used to decide school admissions is…</legend>
+              <label><input type="radio" name="q5" value="A" required /> <span>high risk</span></label>
+              <label><input type="radio" name="q5" value="B" required /> <span>minimal risk</span></label>
+              <label><input type="radio" name="q5" value="C" required /> <span>not covered</span></label>
+              <label><input type="radio" name="q5" value="D" required /> <span>banned</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Education uses are high-risk with strict requirements.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>6.</span> A chatbot telling users they&#x27;re talking to AI is an example of…</legend>
+              <label><input type="radio" name="q6" value="A" required /> <span>a ban</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>a transparency obligation</span></label>
+              <label><input type="radio" name="q6" value="C" required /> <span>a hardware upgrade</span></label>
+              <label><input type="radio" name="q6" value="D" required /> <span>a hallucination</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Limited-risk systems carry transparency duties.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>7.</span> Who chaired the 2025 International AI Safety Report?</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>Alan Turing</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>Ada Lovelace</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>Garry Kasparov</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>Yoshua Bengio</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Bengio led over 100 international experts.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>8.</span> The NIST AI Risk Management Framework in the U.S. is…</legend>
+              <label><input type="radio" name="q8" value="A" required /> <span>a voluntary framework guiding organisations</span></label>
+              <label><input type="radio" name="q8" value="B" required /> <span>a video game</span></label>
+              <label><input type="radio" name="q8" value="C" required /> <span>a ban on all AI</span></label>
+              <label><input type="radio" name="q8" value="D" required /> <span>a type of chatbot</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. It is voluntary guidance.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>9.</span> The OECD AI Principles call for AI that…</legend>
+              <label><input type="radio" name="q9" value="A" required /> <span>ignores laws</span></label>
+              <label><input type="radio" name="q9" value="B" required /> <span>is secret</span></label>
+              <label><input type="radio" name="q9" value="C" required /> <span>respects human rights and democratic values</span></label>
+              <label><input type="radio" name="q9" value="D" required /> <span>replaces governments</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Trustworthy, human-centred AI is the goal.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>10.</span> Which is part of using AI responsibly?</legend>
+              <label><input type="radio" name="q10" value="A" required /> <span>Never checking facts</span></label>
+              <label><input type="radio" name="q10" value="B" required /> <span>Sharing others&#x27; private data</span></label>
+              <label><input type="radio" name="q10" value="C" required /> <span>Hiding AI use</span></label>
+              <label><input type="radio" name="q10" value="D" required /> <span>Verifying facts and disclosing AI help</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Check it and be honest about it.</p>
+          </fieldset>
+          <button type="submit" class="ai-card-button">Submit answers</button>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
+          <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-sources">
+        <h2>Sources for this quest</h2>
+        <ul>
+          <li><a href="../../sources.html#eu-ai-act">European Parliament &amp; Council of the European Union. (2024). <em>Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)</em>. Official Journal of the European Union.</a></li>
+          <li><a href="../../sources.html#nist-rmf">National Institute of Standards and Technology. (2023). <em>Artificial intelligence risk management framework (AI RMF 1.0)</em> (NIST AI 100-1). U.S. Department of Commerce.</a></li>
+          <li><a href="../../sources.html#oecd-2024">Organisation for Economic Co-operation and Development. (2024). <em>OECD AI principles</em> (Recommendation of the Council on Artificial Intelligence, amended 2024).</a></li>
+          <li><a href="../../sources.html#intl-safety-2025">Bengio, Y., et al. (2025). <em>International AI safety report</em>. arXiv.</a></li>
+          <li><a href="../../sources.html#ai-index-2025">Stanford Institute for Human-Centered Artificial Intelligence. (2025). <em>The AI index 2025 annual report</em>. Stanford University.</a></li>
+        </ul>
+      </section>
+
+      <nav class="nx-lesson-nav" aria-label="Quest navigation">
+        <a class="ai-card-button nx-secondary" href="../module-world-3.html">← Back to World 3</a>
+        <a class="ai-card-button" href="../../achievements.html">See your achievements →</a>
+      </nav>
     </main>
+    <footer class="ai-footer">
+      <strong>✦ Nexora</strong>
+      <span>2026–27 AI learning portal • Made for curious minds •
+        <a href="../../sources.html">Cite sources</a></span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

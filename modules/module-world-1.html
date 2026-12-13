@@ -3,60 +3,78 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Module | World 1 - AI Foundations</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Nexora</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../style.css" />
+    <script src="../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell">
+  <body class="page-shell" id="top">
     <header class="site-header">
-      <a class="site-logo" href="index.html">✦ Nexora</a>
+      <a class="site-logo" href="../index.html">
+        <img src="../assets/images/logo.png" width="36" height="24" alt="" />
+        <span>Nexora</span>
+      </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="quest.html">Quest</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="sources.html">Sources</a>
+        <a href="../index.html">Home</a>
+        <a class="active" aria-current="page" href="../quest.html">Quest</a>
+        <a href="../achievements.html">Achievements</a>
+        <a href="../sources.html">Sources</a>
       </nav>
+      <a class="nav-xp" href="../achievements.html" title="Your XP and rank">
+        <strong data-xp-total>0</strong> XP <span data-rank>Rookie</span>
+      </a>
     </header>
-
     <main class="page-content">
-      <section class="page-hero">
-        <p class="ai-eyebrow">MODULE PAGE</p>
-        <h1>WORLD 1 - AI FOUNDATIONS</h1>
-        <p>
-          This module page is connected and ready. Lesson content placeholders
-          are in place for now.
-        </p>
+      <p class="nx-crumbs"><a href="../quest.html">Quest</a> / World 1</p>
+      <section class="page-hero nx-module-hero">
+        <img class="nx-module-badge" src="../assets/images/badge-world1.png" width="140" height="140" alt="AI Foundations badge" />
+        <div>
+          <p class="ai-eyebrow">WORLD 1 • 4 QUESTS • 100 XP</p>
+          <h1>World 1: AI Foundations</h1>
+          <p>Go behind the screen and discover how machines learn. Pass all four knowledge checks to unlock the <strong>AI Foundations</strong> badge.</p>
+          <div class="nx-world-progress">
+            <span data-world-status="1">○ NOT STARTED</span>
+            <div class="ai-progress-track" data-world-bar="1"><div style="width: 0%"></div></div>
+          </div>
+        </div>
       </section>
 
-      <section class="page-grid">
-        <article class="source-card">
-          <h3>1. What Exactly Is Artificial Intelligence?</h3>
-          <p>
-            Placeholder content for this lesson will be added in the next pass.
-          </p>
-          <a class="ai-card-button" href="quest-world1-1.html">Open lesson →</a>
+      <section class="nx-lesson-grid">
+        <article class="source-card nx-lesson-card">
+          <p class="ai-eyebrow">QUEST 1 • 15 MIN • 25 XP</p>
+          <h3>What Exactly Is Artificial Intelligence?</h3>
+          <p>Before you can use AI well, you need to know what it is and what it isn&#x27;t.</p>
+          <p><span class="nx-status" data-lesson-status="1-1">Not started</span></p>
+          <a class="ai-card-button" href="world1/quest-world1-1.html">Open quest →</a>
         </article>
-        <article class="source-card">
-          <h3>2. How Does AI Learn?</h3>
-          <p>
-            Placeholder content for this lesson will be added in the next pass.
-          </p>
-          <a class="ai-card-button" href="quest-world1-2.html">Open lesson →</a>
+        <article class="source-card nx-lesson-card">
+          <p class="ai-eyebrow">QUEST 2 • 18 MIN • 25 XP</p>
+          <h3>How Does AI Learn?</h3>
+          <p>Data in, patterns out: a look inside machine learning.</p>
+          <p><span class="nx-status" data-lesson-status="1-2">Not started</span></p>
+          <a class="ai-card-button" href="world1/quest-world1-2.html">Open quest →</a>
         </article>
-        <article class="source-card">
-          <h3>3. Types of Artificial Intelligence</h3>
-          <p>
-            Placeholder content for this lesson will be added in the next pass.
-          </p>
-          <a class="ai-card-button" href="quest-world1-3.html">Open lesson →</a>
+        <article class="source-card nx-lesson-card">
+          <p class="ai-eyebrow">QUEST 3 • 15 MIN • 25 XP</p>
+          <h3>Types of Artificial Intelligence</h3>
+          <p>Not all AI is the same. Let&#x27;s sort it by what it can do and how it works.</p>
+          <p><span class="nx-status" data-lesson-status="1-3">Not started</span></p>
+          <a class="ai-card-button" href="world1/quest-world1-3.html">Open quest →</a>
         </article>
-        <article class="source-card">
-          <h3>4. AI in the Real World</h3>
-          <p>
-            Placeholder content for this lesson will be added in the next pass.
-          </p>
-          <a class="ai-card-button" href="quest-world1-4.html">Open lesson →</a>
+        <article class="source-card nx-lesson-card">
+          <p class="ai-eyebrow">QUEST 4 • 16 MIN • 25 XP</p>
+          <h3>AI in the Real World</h3>
+          <p>AI is already in your pocket, your classroom and your hospital. Let&#x27;s look at where, and at what it costs.</p>
+          <p><span class="nx-status" data-lesson-status="1-4">Not started</span></p>
+          <a class="ai-card-button" href="world1/quest-world1-4.html">Open quest →</a>
         </article>
       </section>
     </main>
+    <footer class="ai-footer">
+      <strong>✦ Nexora</strong>
+      <span>2026–27 AI learning portal • Made for curious minds •
+        <a href="../sources.html">Cite sources</a></span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

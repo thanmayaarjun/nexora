@@ -3,34 +3,246 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quest | World 1.1</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Nexora</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell">
+  <body class="page-shell" id="top">
     <header class="site-header">
-      <a class="site-logo" href="index.html">✦ Nexora</a>
+      <a class="site-logo" href="../../index.html">
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <span>Nexora</span>
+      </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="quest.html">Quest</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="sources.html">Sources</a>
+        <a href="../../index.html">Home</a>
+        <a class="active" aria-current="page" href="../../quest.html">Quest</a>
+        <a href="../../achievements.html">Achievements</a>
+        <a href="../../sources.html">Sources</a>
       </nav>
+      <a class="nav-xp" href="../../achievements.html" title="Your XP and rank">
+        <strong data-xp-total>0</strong> XP <span data-rank>Rookie</span>
+      </a>
     </header>
-    <main class="page-content">
+    <main class="page-content nx-lesson" data-lesson="1-1">
+      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-1.html">World 1: AI Foundations</a> / Quest 1</p>
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 1 • QUEST 1</p>
         <h1>What Exactly Is Artificial Intelligence?</h1>
-        <p>This is a connected placeholder lesson page for now.</p>
+        <p>Before you can use AI well, you need to know what it is and what it isn&#x27;t.</p>
+        <p class="nx-meta">⏱ About 15 minutes • Up to 25 XP • <span data-lesson-status="1-1" class="nx-status">Not started</span></p>
       </section>
-      <section class="quest-placeholder">
-        <h2>Lesson placeholder</h2>
-        <p>Content for this lesson will be added in a future update.</p>
+
+      <section class="nx-panel nx-goals">
+        <h2>Quest goals</h2>
+        <ul>
+          <li>Define artificial intelligence in your own words.</li>
+          <li>Explain how AI differs from ordinary, hand-written computer programs.</li>
+          <li>Name key moments in the history of AI.</li>
+        </ul>
       </section>
-      <p style="margin-top: 22px;">
-        <a class="ai-card-button" href="module-world-1.html"
-          >Back to module →</a
-        >
-      </p>
+
+      <section class="nx-panel">
+        <h2>A working definition</h2>
+<p><strong>Artificial intelligence (AI)</strong> is the field of building computer systems that do tasks we normally connect with human thinking: recognising images and speech, understanding and producing language, making predictions, and choosing actions to reach a goal.</p>
+<p>The U.S. National Institute of Standards and Technology (NIST) describes an AI system as an engineered system that produces outputs such as <em>content, predictions, recommendations or decisions</em> for a given set of objectives. That's a useful test: if a system takes in data and produces one of those outputs by spotting patterns, rather than following steps a person wrote out one by one, it's probably AI.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>Rules vs. learning</h2>
+<p>A traditional program follows exact instructions written by a programmer: <em>"if the temperature is above 30&nbsp;°C, turn on the fan."</em> The programmer has to think of every case in advance.</p>
+<p>Most modern AI works differently. Instead of writing every rule, developers give a system many <strong>examples</strong> and let it find the patterns itself. A spam filter isn't told every spam phrase; it learns from millions of emails people have already marked as spam or not spam. This approach is called <strong>machine learning</strong>, and you'll explore it in the next quest.</p>
+<div class="nx-callout"><strong>Quick check:</strong> A calculator is not AI. It follows fixed rules and gives the same exact answer every time. A photo app that groups pictures by face <em>is</em> AI. It learned what faces look like from examples.</div>
+      </section>
+      <section class="nx-panel">
+        <h2>A short history</h2>
+<ul class="nx-timeline">
+<li><strong>1950:</strong> Alan Turing asks <em>"Can machines think?"</em> and proposes the "imitation game", now called the Turing Test.</li>
+<li><strong>1955–56:</strong> John McCarthy and colleagues coin the term <em>artificial intelligence</em> in a proposal for a summer workshop at Dartmouth College.</li>
+<li><strong>1966:</strong> ELIZA, an early chatbot, imitates a therapist using simple pattern-matching rules.</li>
+<li><strong>1997:</strong> IBM's Deep Blue defeats world chess champion Garry Kasparov.</li>
+<li><strong>2016:</strong> DeepMind's AlphaGo beats Go champion Lee Sedol, a game long thought too complex for computers.</li>
+<li><strong>2017:</strong> Researchers publish the <em>transformer</em> design that powers today's large language models.</li>
+<li><strong>2022 onward:</strong> Generative AI chatbots and image tools become available to the public, and hundreds of millions of people start using them.</li>
+</ul>
+      </section>
+      <section class="nx-panel">
+        <h2>Five big ideas</h2>
+<p>The AI4K12 initiative, a project of AI educators in the U.S., organises what every student should know about AI into five big ideas:</p>
+<ol>
+<li><strong>Perception:</strong> computers sense the world through sensors such as cameras and microphones.</li>
+<li><strong>Representation &amp; reasoning:</strong> AI systems keep models of the world and use them to reason.</li>
+<li><strong>Learning:</strong> computers can learn from data.</li>
+<li><strong>Natural interaction:</strong> making AI that talks with people naturally is hard.</li>
+<li><strong>Societal impact:</strong> AI can affect society in both positive and negative ways.</li>
+</ol>
+<p>The rest of Nexora follows these ideas: Worlds 1 and 2 cover the first four, and World 3 is all about the fifth.</p>
+      </section>
+
+      <section class="nx-panel">
+        <h2>Key terms</h2>
+        <dl class="nx-terms">
+          <dt>Artificial intelligence</dt><dd>Computer systems that perform tasks usually linked with human thinking, such as recognising patterns, using language and making decisions.</dd>
+          <dt>Algorithm</dt><dd>A step-by-step set of instructions for solving a problem.</dd>
+          <dt>Machine learning</dt><dd>A type of AI where systems learn patterns from data instead of being given every rule.</dd>
+          <dt>Turing Test</dt><dd>Turing&#x27;s 1950 test of whether a machine&#x27;s conversation can be told apart from a human&#x27;s.</dd>
+        </dl>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="activity-title">
+        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <h2 id="activity-title">AI or not AI?</h2>
+        <p>Decide whether each system uses AI or just follows fixed rules.</p>
+        <form data-activity>
+          <ul class="nx-sort">
+          <li data-answer="ai" data-why="It learns your taste from your listening history.">
+            <span class="nx-sort-text">A music app that suggests new songs based on what you&#x27;ve played.</span>
+            <select aria-label="Category for: A music app that suggests new songs based on what you&#x27;ve played."><option value="">Choose…</option><option value="ai">Uses AI</option><option value="rules">Fixed rules only</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="rules" data-why="It follows one exact instruction.">
+            <span class="nx-sort-text">A microwave that stops after the time you typed in.</span>
+            <select aria-label="Category for: A microwave that stops after the time you typed in."><option value="">Choose…</option><option value="ai">Uses AI</option><option value="rules">Fixed rules only</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="ai" data-why="It recognises faces using a model trained on images.">
+            <span class="nx-sort-text">A phone that unlocks when it recognises your face.</span>
+            <select aria-label="Category for: A phone that unlocks when it recognises your face."><option value="">Choose…</option><option value="ai">Uses AI</option><option value="rules">Fixed rules only</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="rules" data-why="Adding is a fixed calculation, not pattern-learning.">
+            <span class="nx-sort-text">A spreadsheet that adds up a column of numbers.</span>
+            <select aria-label="Category for: A spreadsheet that adds up a column of numbers."><option value="">Choose…</option><option value="ai">Uses AI</option><option value="rules">Fixed rules only</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="ai" data-why="Spam filters learn from millions of labelled emails.">
+            <span class="nx-sort-text">An email service that moves suspicious messages to spam.</span>
+            <select aria-label="Category for: An email service that moves suspicious messages to spam."><option value="">Choose…</option><option value="ai">Uses AI</option><option value="rules">Fixed rules only</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="rules" data-why="It runs on a fixed timer.">
+            <span class="nx-sort-text">A traffic light that changes colour every 60 seconds.</span>
+            <select aria-label="Category for: A traffic light that changes colour every 60 seconds."><option value="">Choose…</option><option value="ai">Uses AI</option><option value="rules">Fixed rules only</option></select>
+            <small data-item-note></small>
+          </li>
+          </ul>
+          <button type="submit" class="ai-card-button">Check my answers</button>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
+        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
+        <h2 id="quiz-title">Knowledge check</h2>
+        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <form data-quiz>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>1.</span> Which description best fits artificial intelligence?</legend>
+              <label><input type="radio" name="q1" value="A" required /> <span>Any device that uses electricity</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>Computer systems that do tasks linked with human thinking, such as recognising patterns and making predictions</span></label>
+              <label><input type="radio" name="q1" value="C" required /> <span>Robots that look like humans</span></label>
+              <label><input type="radio" name="q1" value="D" required /> <span>A program that only follows instructions typed by a user</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. AI is about tasks like perception, language, prediction and decision-making, not about looks or electricity.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>2.</span> What is the main difference between a traditional program and most modern AI?</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>Traditional programs are faster</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>AI never makes mistakes</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>Traditional programs follow hand-written rules, while AI learns patterns from examples</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>AI only runs on supercomputers</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Machine learning systems find patterns in data instead of relying only on rules written in advance.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>3.</span> Who first asked “Can machines think?” in a famous 1950 paper?</legend>
+              <label><input type="radio" name="q3" value="A" required /> <span>Alan Turing</span></label>
+              <label><input type="radio" name="q3" value="B" required /> <span>Ada Lovelace</span></label>
+              <label><input type="radio" name="q3" value="C" required /> <span>Steve Jobs</span></label>
+              <label><input type="radio" name="q3" value="D" required /> <span>Garry Kasparov</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Alan Turing&#x27;s 1950 paper “Computing Machinery and Intelligence” proposed the imitation game.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>4.</span> The term “artificial intelligence” was coined in a proposal for a workshop at which college?</legend>
+              <label><input type="radio" name="q4" value="A" required /> <span>MIT</span></label>
+              <label><input type="radio" name="q4" value="B" required /> <span>Stanford</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>Oxford</span></label>
+              <label><input type="radio" name="q4" value="D" required /> <span>Dartmouth</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. McCarthy, Minsky, Rochester and Shannon wrote the 1955 proposal for the 1956 Dartmouth workshop.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>5.</span> Which of these is an example of AI?</legend>
+              <label><input type="radio" name="q5" value="A" required /> <span>A calculator adding 2 + 2</span></label>
+              <label><input type="radio" name="q5" value="B" required /> <span>A light switch</span></label>
+              <label><input type="radio" name="q5" value="C" required /> <span>A photo app that groups pictures by the people in them</span></label>
+              <label><input type="radio" name="q5" value="D" required /> <span>A ruler</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Recognising faces needs a model that learned from examples.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>6.</span> In 1997, IBM&#x27;s Deep Blue defeated a world champion at which game?</legend>
+              <label><input type="radio" name="q6" value="A" required /> <span>Go</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>Chess</span></label>
+              <label><input type="radio" name="q6" value="C" required /> <span>Checkers</span></label>
+              <label><input type="radio" name="q6" value="D" required /> <span>Poker</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Deep Blue beat Garry Kasparov at chess in 1997.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>7.</span> Which of these is NOT one of the AI4K12 “five big ideas”?</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>Perception</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>Learning</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>Societal impact</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>Teleportation</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. The five big ideas are perception, representation &amp; reasoning, learning, natural interaction and societal impact.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>8.</span> NIST describes AI systems as producing outputs such as…</legend>
+              <label><input type="radio" name="q8" value="A" required /> <span>Content, predictions, recommendations or decisions</span></label>
+              <label><input type="radio" name="q8" value="B" required /> <span>Only images</span></label>
+              <label><input type="radio" name="q8" value="C" required /> <span>Only electricity</span></label>
+              <label><input type="radio" name="q8" value="D" required /> <span>Only random numbers</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Those four kinds of output are a quick way to spot an AI system.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>9.</span> ELIZA (1966) was an early example of what?</legend>
+              <label><input type="radio" name="q9" value="A" required /> <span>A self-driving car</span></label>
+              <label><input type="radio" name="q9" value="B" required /> <span>A chatbot</span></label>
+              <label><input type="radio" name="q9" value="C" required /> <span>A search engine</span></label>
+              <label><input type="radio" name="q9" value="D" required /> <span>A video game console</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. ELIZA imitated a therapist by matching patterns in what people typed.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>10.</span> Why is a spam filter a good example of machine learning?</legend>
+              <label><input type="radio" name="q10" value="A" required /> <span>It was programmed with every spam phrase in existence</span></label>
+              <label><input type="radio" name="q10" value="B" required /> <span>It deletes all emails</span></label>
+              <label><input type="radio" name="q10" value="C" required /> <span>It learns from many emails people have labelled as spam or not spam</span></label>
+              <label><input type="radio" name="q10" value="D" required /> <span>It only works on one computer</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. It learns the patterns of spam from labelled examples.</p>
+          </fieldset>
+          <button type="submit" class="ai-card-button">Submit answers</button>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
+          <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-sources">
+        <h2>Sources for this quest</h2>
+        <ul>
+          <li><a href="../../sources.html#nist-rmf">National Institute of Standards and Technology. (2023). <em>Artificial intelligence risk management framework (AI RMF 1.0)</em> (NIST AI 100-1). U.S. Department of Commerce.</a></li>
+          <li><a href="../../sources.html#turing-1950">Turing, A. M. (1950). Computing machinery and intelligence. <em>Mind, 59</em>(236), 433–460.</a></li>
+          <li><a href="../../sources.html#dartmouth-1955">McCarthy, J., Minsky, M. L., Rochester, N., &amp; Shannon, C. E. (2006). A proposal for the Dartmouth summer research project on artificial intelligence, August 31, 1955. <em>AI Magazine, 27</em>(4), 12–14. (Original work written 1955)</a></li>
+          <li><a href="../../sources.html#weizenbaum-1966">Weizenbaum, J. (1966). ELIZA—A computer program for the study of natural language communication between man and machine. <em>Communications of the ACM, 9</em>(1), 36–45.</a></li>
+          <li><a href="../../sources.html#ai4k12">Touretzky, D., Gardner-McCune, C., Martin, F., &amp; Seehorn, D. (2019). Envisioning AI for K-12: What should every child know about AI? <em>Proceedings of the AAAI Conference on Artificial Intelligence, 33</em>(01), 9795–9799.</a></li>
+          <li><a href="../../sources.html#russell-norvig">Russell, S., &amp; Norvig, P. (2021). <em>Artificial intelligence: A modern approach</em> (4th ed.). Pearson.</a></li>
+        </ul>
+      </section>
+
+      <nav class="nx-lesson-nav" aria-label="Quest navigation">
+        <a class="ai-card-button nx-secondary" href="../module-world-1.html">← Back to World 1</a>
+        <a class="ai-card-button" href="../../modules/world1/quest-world1-2.html">Next quest →</a>
+      </nav>
     </main>
+    <footer class="ai-footer">
+      <strong>✦ Nexora</strong>
+      <span>2026–27 AI learning portal • Made for curious minds •
+        <a href="../../sources.html">Cite sources</a></span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

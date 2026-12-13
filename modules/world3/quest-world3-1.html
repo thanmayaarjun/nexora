@@ -3,34 +3,238 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quest | World 3.1</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Nexora</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell">
+  <body class="page-shell" id="top">
     <header class="site-header">
-      <a class="site-logo" href="index.html">✦ Nexora</a>
+      <a class="site-logo" href="../../index.html">
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <span>Nexora</span>
+      </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="quest.html">Quest</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="sources.html">Sources</a>
+        <a href="../../index.html">Home</a>
+        <a class="active" aria-current="page" href="../../quest.html">Quest</a>
+        <a href="../../achievements.html">Achievements</a>
+        <a href="../../sources.html">Sources</a>
       </nav>
+      <a class="nav-xp" href="../../achievements.html" title="Your XP and rank">
+        <strong data-xp-total>0</strong> XP <span data-rank>Rookie</span>
+      </a>
     </header>
-    <main class="page-content">
+    <main class="page-content nx-lesson" data-lesson="3-1">
+      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-3.html">World 3: The Ethics Dimension</a> / Quest 1</p>
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 3 • QUEST 1</p>
         <h1>AI and Academic Integrity</h1>
-        <p>This is a connected placeholder lesson page for now.</p>
+        <p>Honesty, trust, fairness, respect, responsibility and courage, and what they mean when AI can write your essay in seconds.</p>
+        <p class="nx-meta">⏱ About 15 minutes • Up to 25 XP • <span data-lesson-status="3-1" class="nx-status">Not started</span></p>
       </section>
-      <section class="quest-placeholder">
-        <h2>Lesson placeholder</h2>
-        <p>Content for this lesson will be added in a future update.</p>
+
+      <section class="nx-panel nx-goals">
+        <h2>Quest goals</h2>
+        <ul>
+          <li>Explain the fundamental values of academic integrity.</li>
+          <li>Decide whether a use of AI is honest in a given situation.</li>
+          <li>Respond well when you&#x27;ve made a mistake with AI.</li>
+        </ul>
       </section>
-      <p style="margin-top: 22px;">
-        <a class="ai-card-button" href="module-world-3.html"
-          >Back to module →</a
-        >
-      </p>
+
+      <section class="nx-panel">
+        <h2>Why integrity matters</h2>
+<p>School grades are meant to show what <em>you</em> know and can do. When work isn't really yours, the grade stops meaning anything: to you, your teachers, or the colleges and employers who rely on it. Integrity also protects your learning. Skills you skip now are skills you won't have later.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>Six fundamental values</h2>
+<p>The International Center for Academic Integrity (ICAI) names six fundamental values:</p>
+<ul class="nx-values">
+<li><strong>Honesty:</strong> tell the truth about what is your work and what isn't.</li>
+<li><strong>Trust:</strong> act so that others can rely on your work.</li>
+<li><strong>Fairness:</strong> don't gain an advantage others don't have under the rules.</li>
+<li><strong>Respect:</strong> value others' ideas by crediting them.</li>
+<li><strong>Responsibility:</strong> own your choices and follow the rules.</li>
+<li><strong>Courage:</strong> do the right thing even when it's hard or no one is watching.</li>
+</ul>
+      </section>
+      <section class="nx-panel">
+        <h2>Applying the values to AI</h2>
+<p>Using AI isn't automatically cheating, and it isn't automatically fine. It depends on the <strong>rules for the assignment</strong> and whether you're <strong>honest about what you did</strong>. Ask yourself:</p>
+<ol>
+<li>Did my teacher allow this kind of AI use for this task?</li>
+<li>Would I be comfortable showing my teacher exactly how I used AI?</li>
+<li>Is the thinking in this work mine?</li>
+<li>Have I disclosed and credited AI help where required?</li>
+</ol>
+<p>A note on AI detectors: tools that claim to detect AI writing are known to make mistakes, including flagging human writing. Keeping drafts, notes and version history is the best way to show your process.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>If you get it wrong</h2>
+<p>Everyone makes mistakes. If you realise you used AI in a way that wasn't allowed, the <em>courage</em> value applies: talk to your teacher early. Owning a mistake is almost always better than hiding it, and it's a big part of building trust.</p>
+      </section>
+
+      <section class="nx-panel">
+        <h2>Key terms</h2>
+        <dl class="nx-terms">
+          <dt>Academic integrity</dt><dd>Acting honestly and responsibly in learning and research.</dd>
+          <dt>Plagiarism</dt><dd>Presenting someone else&#x27;s work or ideas, including AI output, as your own without credit.</dd>
+          <dt>Version history</dt><dd>Saved drafts showing how your work developed over time.</dd>
+        </dl>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="activity-title">
+        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <h2 id="activity-title">Which value is at stake?</h2>
+        <p>Match each situation to the integrity value it mostly concerns.</p>
+        <form data-activity>
+          <ul class="nx-sort">
+          <li data-answer="honesty" data-why="It&#x27;s about telling the truth.">
+            <span class="nx-sort-text">Saying &quot;I wrote this myself&quot; when AI wrote most of it.</span>
+            <select aria-label="Category for: Saying &quot;I wrote this myself&quot; when AI wrote most of it."><option value="">Choose…</option><option value="honesty">Honesty</option><option value="fairness">Fairness</option><option value="respect">Respect</option><option value="courage">Courage</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="fairness" data-why="You&#x27;d gain an advantage others didn&#x27;t have.">
+            <span class="nx-sort-text">Using AI on a take-home test when classmates followed the no-AI rule.</span>
+            <select aria-label="Category for: Using AI on a take-home test when classmates followed the no-AI rule."><option value="">Choose…</option><option value="honesty">Honesty</option><option value="fairness">Fairness</option><option value="respect">Respect</option><option value="courage">Courage</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="respect" data-why="Crediting others values their work.">
+            <span class="nx-sort-text">Crediting the author whose idea you built on.</span>
+            <select aria-label="Category for: Crediting the author whose idea you built on."><option value="">Choose…</option><option value="honesty">Honesty</option><option value="fairness">Fairness</option><option value="respect">Respect</option><option value="courage">Courage</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="courage" data-why="Owning a mistake takes courage.">
+            <span class="nx-sort-text">Telling your teacher you misused AI before anyone noticed.</span>
+            <select aria-label="Category for: Telling your teacher you misused AI before anyone noticed."><option value="">Choose…</option><option value="honesty">Honesty</option><option value="fairness">Fairness</option><option value="respect">Respect</option><option value="courage">Courage</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="honesty" data-why="Hiding AI help is a truth issue.">
+            <span class="nx-sort-text">Leaving out that an AI tool drafted your conclusion.</span>
+            <select aria-label="Category for: Leaving out that an AI tool drafted your conclusion."><option value="">Choose…</option><option value="honesty">Honesty</option><option value="fairness">Fairness</option><option value="respect">Respect</option><option value="courage">Courage</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="respect" data-why="You&#x27;re acknowledging their contribution.">
+            <span class="nx-sort-text">Quoting a classmate&#x27;s idea in a group project and naming them.</span>
+            <select aria-label="Category for: Quoting a classmate&#x27;s idea in a group project and naming them."><option value="">Choose…</option><option value="honesty">Honesty</option><option value="fairness">Fairness</option><option value="respect">Respect</option><option value="courage">Courage</option></select>
+            <small data-item-note></small>
+          </li>
+          </ul>
+          <button type="submit" class="ai-card-button">Check my answers</button>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
+        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
+        <h2 id="quiz-title">Knowledge check</h2>
+        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <form data-quiz>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>1.</span> Which is one of ICAI&#x27;s six fundamental values of academic integrity?</legend>
+              <label><input type="radio" name="q1" value="A" required /> <span>Speed</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>Popularity</span></label>
+              <label><input type="radio" name="q1" value="C" required /> <span>Honesty</span></label>
+              <label><input type="radio" name="q1" value="D" required /> <span>Luck</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. The six values are honesty, trust, fairness, respect, responsibility and courage.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>2.</span> Is using AI for schoolwork always cheating?</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>No, it depends on the assignment&#x27;s rules and honest disclosure</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>Yes, always</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>Only on Fridays</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>Only in English class</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Context and honesty decide it.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>3.</span> Presenting AI output as your own work without credit is…</legend>
+              <label><input type="radio" name="q3" value="A" required /> <span>research</span></label>
+              <label><input type="radio" name="q3" value="B" required /> <span>plagiarism</span></label>
+              <label><input type="radio" name="q3" value="C" required /> <span>fair use</span></label>
+              <label><input type="radio" name="q3" value="D" required /> <span>brainstorming</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. It misrepresents who did the work.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>4.</span> Why do grades lose meaning when work isn&#x27;t really yours?</legend>
+              <label><input type="radio" name="q4" value="A" required /> <span>Teachers stop grading</span></label>
+              <label><input type="radio" name="q4" value="B" required /> <span>Grades get higher</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>Computers break</span></label>
+              <label><input type="radio" name="q4" value="D" required /> <span>They no longer show what you know and can do</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Grades are meant to reflect your learning.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>5.</span> What is the best evidence of your own writing process?</legend>
+              <label><input type="radio" name="q5" value="A" required /> <span>An AI detector score</span></label>
+              <label><input type="radio" name="q5" value="B" required /> <span>Saved drafts, notes and version history</span></label>
+              <label><input type="radio" name="q5" value="C" required /> <span>A long word count</span></label>
+              <label><input type="radio" name="q5" value="D" required /> <span>A fancy font</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Process evidence is more reliable than detectors.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>6.</span> Are AI detection tools perfectly accurate?</legend>
+              <label><input type="radio" name="q6" value="A" required /> <span>Yes, always</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>Only for maths</span></label>
+              <label><input type="radio" name="q6" value="C" required /> <span>They are only wrong about AI text</span></label>
+              <label><input type="radio" name="q6" value="D" required /> <span>No, they can make mistakes, including flagging human writing</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Detectors have known error rates.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>7.</span> If you realise you misused AI on an assignment, the best step is to…</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>talk to your teacher early</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>hide it</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>blame a classmate</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>delete the file</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Courage and responsibility build trust.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>8.</span> Using AI on a test where classmates followed a no-AI rule mainly breaks which value?</legend>
+              <label><input type="radio" name="q8" value="A" required /> <span>Respect</span></label>
+              <label><input type="radio" name="q8" value="B" required /> <span>Fairness</span></label>
+              <label><input type="radio" name="q8" value="C" required /> <span>Courage</span></label>
+              <label><input type="radio" name="q8" value="D" required /> <span>Trust in technology</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. It gives you an unfair advantage.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>9.</span> Which question helps you decide if your AI use is honest?</legend>
+              <label><input type="radio" name="q9" value="A" required /> <span>Is the AI free?</span></label>
+              <label><input type="radio" name="q9" value="B" required /> <span>Is the AI popular?</span></label>
+              <label><input type="radio" name="q9" value="C" required /> <span>Would I be comfortable showing my teacher exactly how I used it?</span></label>
+              <label><input type="radio" name="q9" value="D" required /> <span>Does the AI have a nice logo?</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Transparency is a good test.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>10.</span> Crediting the source of an idea shows which value?</legend>
+              <label><input type="radio" name="q10" value="A" required /> <span>Respect</span></label>
+              <label><input type="radio" name="q10" value="B" required /> <span>Speed</span></label>
+              <label><input type="radio" name="q10" value="C" required /> <span>Luck</span></label>
+              <label><input type="radio" name="q10" value="D" required /> <span>Competition</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Credit respects others&#x27; contributions.</p>
+          </fieldset>
+          <button type="submit" class="ai-card-button">Submit answers</button>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
+          <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-sources">
+        <h2>Sources for this quest</h2>
+        <ul>
+          <li><a href="../../sources.html#icai-2021">International Center for Academic Integrity. (2021). <em>The fundamental values of academic integrity</em> (3rd ed.).</a></li>
+          <li><a href="../../sources.html#unesco-2023">UNESCO. (2023). <em>Guidance for generative AI in education and research</em>.</a></li>
+          <li><a href="../../sources.html#us-ed-2023">U.S. Department of Education, Office of Educational Technology. (2023). <em>Artificial intelligence and the future of teaching and learning: Insights and recommendations</em>.</a></li>
+        </ul>
+      </section>
+
+      <nav class="nx-lesson-nav" aria-label="Quest navigation">
+        <a class="ai-card-button nx-secondary" href="../module-world-3.html">← Back to World 3</a>
+        <a class="ai-card-button" href="../../modules/world3/quest-world3-2.html">Next quest →</a>
+      </nav>
     </main>
+    <footer class="ai-footer">
+      <strong>✦ Nexora</strong>
+      <span>2026–27 AI learning portal • Made for curious minds •
+        <a href="../../sources.html">Cite sources</a></span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

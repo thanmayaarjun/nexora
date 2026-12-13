@@ -3,34 +3,232 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quest | World 2.4</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Nexora</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell">
+  <body class="page-shell" id="top">
     <header class="site-header">
-      <a class="site-logo" href="index.html">✦ Nexora</a>
+      <a class="site-logo" href="../../index.html">
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <span>Nexora</span>
+      </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="quest.html">Quest</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="sources.html">Sources</a>
+        <a href="../../index.html">Home</a>
+        <a class="active" aria-current="page" href="../../quest.html">Quest</a>
+        <a href="../../achievements.html">Achievements</a>
+        <a href="../../sources.html">Sources</a>
       </nav>
+      <a class="nav-xp" href="../../achievements.html" title="Your XP and rank">
+        <strong data-xp-total>0</strong> XP <span data-rank>Rookie</span>
+      </a>
     </header>
-    <main class="page-content">
+    <main class="page-content nx-lesson" data-lesson="2-4">
+      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-2.html">World 2: The AI Toolbox</a> / Quest 4</p>
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 2 • QUEST 4</p>
         <h1>Can You Trust AI?</h1>
-        <p>This is a connected placeholder lesson page for now.</p>
+        <p>AI can sound certain and still be wrong. Learn to fact-check like a pro.</p>
+        <p class="nx-meta">⏱ About 17 minutes • Up to 25 XP • <span data-lesson-status="2-4" class="nx-status">Not started</span></p>
       </section>
-      <section class="quest-placeholder">
-        <h2>Lesson placeholder</h2>
-        <p>Content for this lesson will be added in a future update.</p>
+
+      <section class="nx-panel nx-goals">
+        <h2>Quest goals</h2>
+        <ul>
+          <li>Explain why AI tools hallucinate.</li>
+          <li>Use lateral reading to verify AI claims.</li>
+          <li>Recognise signs of AI-generated or manipulated media.</li>
+        </ul>
       </section>
-      <p style="margin-top: 22px;">
-        <a class="ai-card-button" href="module-world-2.html"
-          >Back to module →</a
-        >
-      </p>
+
+      <section class="nx-panel">
+        <h2>Why AI gets things wrong</h2>
+<p>A language model is trained to produce <em>likely-sounding</em> text, not to check truth. When it lacks information, it may fill the gap with something plausible but false. That is a <strong>hallucination</strong>. Researchers have documented hallucinations across many kinds of language-generation systems.</p>
+<p>Other causes of errors include training data that is <strong>out of date</strong>, data that contains <strong>mistakes or bias</strong>, and prompts that are <strong>ambiguous</strong>.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>A real-world warning</h2>
+<p>In 2023, two lawyers in New York filed a court brief that cited court cases invented by ChatGPT. The cases looked real, with names, quotes and citations, but they didn't exist. In <em>Mata v. Avianca, Inc.</em>, a federal judge sanctioned the lawyers and their firm and fined them $5,000. The lesson: <strong>fluent and confident doesn't mean correct.</strong></p>
+      </section>
+      <section class="nx-panel">
+        <h2>The verification toolkit</h2>
+<ol>
+<li><strong>Lateral reading:</strong> open new tabs and check what <em>other</em> reliable sources say about the claim.</li>
+<li><strong>Find the original:</strong> trace statistics and quotes back to the original study, report or speaker.</li>
+<li><strong>Check that sources exist:</strong> search for every title, author and link the AI provides.</li>
+<li><strong>Check the date:</strong> is the information current?</li>
+<li><strong>Use expert sources:</strong> government agencies, peer-reviewed research, established news outlets and reference works.</li>
+</ol>
+<div class="nx-callout"><strong>Rule of thumb:</strong> the higher the stakes (health, money, law, a graded assignment), the more you verify.</div>
+      </section>
+      <section class="nx-panel">
+        <h2>Spotting AI-generated media</h2>
+<p>AI images, voices and videos are getting very realistic, so visual clues (odd hands, garbled text, strange lighting) are becoming less reliable. Focus on <strong>the source</strong>: who posted it first? Do trusted news outlets confirm it? Is it designed to make you angry or afraid? Some companies now add <em>content credentials</em> or watermarks to show how media was made, but many images have none.</p>
+      </section>
+
+      <section class="nx-panel">
+        <h2>Key terms</h2>
+        <dl class="nx-terms">
+          <dt>Hallucination</dt><dd>False or made-up information produced by AI and presented as fact.</dd>
+          <dt>Lateral reading</dt><dd>Checking a claim by seeing what other trustworthy sources say about it.</dd>
+          <dt>Primary source</dt><dd>The original source of information, such as the study or document itself.</dd>
+        </dl>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="activity-title">
+        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <h2 id="activity-title">Trust, or verify first?</h2>
+        <p>An AI chatbot gave you each of these answers. Decide whether it&#x27;s fine to use as-is or must be verified.</p>
+        <form data-activity>
+          <ul class="nx-sort">
+          <li data-answer="ok" data-why="There&#x27;s no factual claim to get wrong.">
+            <span class="nx-sort-text">A list of five fun names for your study group.</span>
+            <select aria-label="Category for: A list of five fun names for your study group."><option value="">Choose…</option><option value="ok">Fine as-is (low stakes)</option><option value="verify">Verify first</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="verify" data-why="Statistics and citations must be traced to the original.">
+            <span class="nx-sort-text">&quot;A 2021 study by Dr. Lee found 73% of students…&quot; for your essay.</span>
+            <select aria-label="Category for: &quot;A 2021 study by Dr. Lee found 73% of students…&quot; for your essay."><option value="">Choose…</option><option value="ok">Fine as-is (low stakes)</option><option value="verify">Verify first</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="verify" data-why="Health information needs an expert or an official source.">
+            <span class="nx-sort-text">The dosage of a medicine.</span>
+            <select aria-label="Category for: The dosage of a medicine."><option value="">Choose…</option><option value="ok">Fine as-is (low stakes)</option><option value="verify">Verify first</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="ok" data-why="It&#x27;s a creative suggestion, not a fact.">
+            <span class="nx-sort-text">Three ideas for a poster colour scheme.</span>
+            <select aria-label="Category for: Three ideas for a poster colour scheme."><option value="">Choose…</option><option value="ok">Fine as-is (low stakes)</option><option value="verify">Verify first</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="verify" data-why="AI may have out-of-date information.">
+            <span class="nx-sort-text">The date and score of last night&#x27;s game.</span>
+            <select aria-label="Category for: The date and score of last night&#x27;s game."><option value="">Choose…</option><option value="ok">Fine as-is (low stakes)</option><option value="verify">Verify first</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="verify" data-why="Many quotes are misattributed. Find the original.">
+            <span class="nx-sort-text">A quote it says Abraham Lincoln said.</span>
+            <select aria-label="Category for: A quote it says Abraham Lincoln said."><option value="">Choose…</option><option value="ok">Fine as-is (low stakes)</option><option value="verify">Verify first</option></select>
+            <small data-item-note></small>
+          </li>
+          </ul>
+          <button type="submit" class="ai-card-button">Check my answers</button>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
+        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
+        <h2 id="quiz-title">Knowledge check</h2>
+        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <form data-quiz>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>1.</span> Why do language models hallucinate?</legend>
+              <label><input type="radio" name="q1" value="A" required /> <span>They are designed to lie</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>They generate likely-sounding text and don&#x27;t check truth</span></label>
+              <label><input type="radio" name="q1" value="C" required /> <span>Their screens are broken</span></label>
+              <label><input type="radio" name="q1" value="D" required /> <span>They copy one website exactly</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. They predict plausible text, which can be false.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>2.</span> In Mata v. Avianca (2023), what went wrong?</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>A robot gave evidence</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>AI won the case</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>Lawyers cited fake cases invented by ChatGPT</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>The court used AI as judge</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. The cited cases did not exist, and the lawyers were sanctioned.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>3.</span> What is lateral reading?</legend>
+              <label><input type="radio" name="q3" value="A" required /> <span>Checking what other reliable sources say about a claim</span></label>
+              <label><input type="radio" name="q3" value="B" required /> <span>Reading sideways</span></label>
+              <label><input type="radio" name="q3" value="C" required /> <span>Reading only the headline</span></label>
+              <label><input type="radio" name="q3" value="D" required /> <span>Reading faster</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Fact-checkers leave the page to verify.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>4.</span> Which AI answer most needs verification?</legend>
+              <label><input type="radio" name="q4" value="A" required /> <span>Names for a team</span></label>
+              <label><input type="radio" name="q4" value="B" required /> <span>A colour scheme idea</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>A list of fun emojis</span></label>
+              <label><input type="radio" name="q4" value="D" required /> <span>A statistic you&#x27;ll put in an essay</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Facts in graded work must be checked.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>5.</span> What is a primary source?</legend>
+              <label><input type="radio" name="q5" value="A" required /> <span>The first search result</span></label>
+              <label><input type="radio" name="q5" value="B" required /> <span>The original source, such as the study itself</span></label>
+              <label><input type="radio" name="q5" value="C" required /> <span>Any chatbot</span></label>
+              <label><input type="radio" name="q5" value="D" required /> <span>A social media comment</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Trace claims back to the original.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>6.</span> Which is a reason AI may give out-of-date answers?</legend>
+              <label><input type="radio" name="q6" value="A" required /> <span>Its training data has a cutoff date</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>It reads the news every second</span></label>
+              <label><input type="radio" name="q6" value="C" required /> <span>It is always connected to live data</span></label>
+              <label><input type="radio" name="q6" value="D" required /> <span>It never makes mistakes</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Models only know what was in their training data unless they search.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>7.</span> The best way to judge a viral image is to…</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>count the likes</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>trust it if it looks real</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>share it quickly</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>check who posted it first and whether trusted outlets confirm it</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Source checks beat visual clues.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>8.</span> “Fluent and confident” AI output means…</legend>
+              <label><input type="radio" name="q8" value="A" required /> <span>it is definitely correct</span></label>
+              <label><input type="radio" name="q8" value="B" required /> <span>it is definitely false</span></label>
+              <label><input type="radio" name="q8" value="C" required /> <span>nothing about accuracy, so you still need to check</span></label>
+              <label><input type="radio" name="q8" value="D" required /> <span>it came from an expert</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Confidence isn&#x27;t evidence.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>9.</span> Higher-stakes information (health, law, grades) should be…</legend>
+              <label><input type="radio" name="q9" value="A" required /> <span>verified more carefully</span></label>
+              <label><input type="radio" name="q9" value="B" required /> <span>trusted more</span></label>
+              <label><input type="radio" name="q9" value="C" required /> <span>ignored</span></label>
+              <label><input type="radio" name="q9" value="D" required /> <span>shared immediately</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Verify more as the stakes rise.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>10.</span> If an AI gives you a source, you should…</legend>
+              <label><input type="radio" name="q10" value="A" required /> <span>assume it exists</span></label>
+              <label><input type="radio" name="q10" value="B" required /> <span>search to confirm it exists and says what the AI claims</span></label>
+              <label><input type="radio" name="q10" value="C" required /> <span>copy it into your bibliography</span></label>
+              <label><input type="radio" name="q10" value="D" required /> <span>delete it</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. AI can invent realistic-looking citations.</p>
+          </fieldset>
+          <button type="submit" class="ai-card-button">Submit answers</button>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
+          <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-sources">
+        <h2>Sources for this quest</h2>
+        <ul>
+          <li><a href="../../sources.html#ji-2023">Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., Ishii, E., Bang, Y. J., Madotto, A., &amp; Fung, P. (2023). Survey of hallucination in natural language generation. <em>ACM Computing Surveys, 55</em>(12), 1–38.</a></li>
+          <li><a href="../../sources.html#mata-2023"><em>Mata v. Avianca, Inc.</em>, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (opinion and order on sanctions).</a></li>
+          <li><a href="../../sources.html#nist-rmf">National Institute of Standards and Technology. (2023). <em>Artificial intelligence risk management framework (AI RMF 1.0)</em> (NIST AI 100-1). U.S. Department of Commerce.</a></li>
+          <li><a href="../../sources.html#intl-safety-2025">Bengio, Y., et al. (2025). <em>International AI safety report</em>. arXiv.</a></li>
+        </ul>
+      </section>
+
+      <nav class="nx-lesson-nav" aria-label="Quest navigation">
+        <a class="ai-card-button nx-secondary" href="../module-world-2.html">← Back to World 2</a>
+        <a class="ai-card-button" href="../../modules/world3/quest-world3-1.html">Next quest →</a>
+      </nav>
     </main>
+    <footer class="ai-footer">
+      <strong>✦ Nexora</strong>
+      <span>2026–27 AI learning portal • Made for curious minds •
+        <a href="../../sources.html">Cite sources</a></span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

@@ -3,34 +3,239 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quest | World 2.3</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Nexora</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell">
+  <body class="page-shell" id="top">
     <header class="site-header">
-      <a class="site-logo" href="index.html">✦ Nexora</a>
+      <a class="site-logo" href="../../index.html">
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <span>Nexora</span>
+      </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="quest.html">Quest</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="sources.html">Sources</a>
+        <a href="../../index.html">Home</a>
+        <a class="active" aria-current="page" href="../../quest.html">Quest</a>
+        <a href="../../achievements.html">Achievements</a>
+        <a href="../../sources.html">Sources</a>
       </nav>
+      <a class="nav-xp" href="../../achievements.html" title="Your XP and rank">
+        <strong data-xp-total>0</strong> XP <span data-rank>Rookie</span>
+      </a>
     </header>
-    <main class="page-content">
+    <main class="page-content nx-lesson" data-lesson="2-3">
+      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-2.html">World 2: The AI Toolbox</a> / Quest 3</p>
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 2 • QUEST 3</p>
         <h1>Using AI for School</h1>
-        <p>This is a connected placeholder lesson page for now.</p>
+        <p>Use AI as a study partner that makes you think harder, not as a shortcut that thinks for you.</p>
+        <p class="nx-meta">⏱ About 16 minutes • Up to 25 XP • <span data-lesson-status="2-3" class="nx-status">Not started</span></p>
       </section>
-      <section class="quest-placeholder">
-        <h2>Lesson placeholder</h2>
-        <p>Content for this lesson will be added in a future update.</p>
+
+      <section class="nx-panel nx-goals">
+        <h2>Quest goals</h2>
+        <ul>
+          <li>Tell apart AI uses that support learning from uses that replace it.</li>
+          <li>Use AI study strategies such as self-quizzing and feedback.</li>
+          <li>Disclose AI use honestly and follow class rules.</li>
+        </ul>
       </section>
-      <p style="margin-top: 22px;">
-        <a class="ai-card-button" href="module-world-2.html"
-          >Back to module →</a
-        >
-      </p>
+
+      <section class="nx-panel">
+        <h2>Study partner, not shortcut</h2>
+<p>A Pew Research Center survey found that the share of U.S. teens who had used ChatGPT for schoolwork doubled from 13% in 2023 to 26% in 2024, and a 2025 Pew survey found more than half of teens had used AI chatbots for help with schoolwork. The question isn't <em>whether</em> students use AI but <em>how</em>.</p>
+<p>A simple test: <strong>after using AI, can you do the task better on your own?</strong> If yes, AI supported your learning. If you just handed in what it produced, it replaced your learning, and you'll feel that on the test.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>Smart ways to use AI for learning</h2>
+<ul>
+<li><strong>Explain it another way:</strong> "Explain mitosis with a cooking analogy."</li>
+<li><strong>Quiz me:</strong> "Give me 5 practice questions on quadratic equations, one at a time, and wait for my answer."</li>
+<li><strong>Feedback, not rewriting:</strong> "Point out unclear sentences in my paragraph, but don't rewrite it."</li>
+<li><strong>Plan:</strong> "Help me break this project into steps over two weeks."</li>
+<li><strong>Debate partner:</strong> "Give me the strongest argument against my thesis."</li>
+</ul>
+      </section>
+      <section class="nx-panel">
+        <h2>Lines not to cross</h2>
+<ul>
+<li>Submitting AI-generated work as your own when your teacher hasn't allowed it.</li>
+<li>Using AI during a test or assignment where it's banned.</li>
+<li>Copying AI-generated citations without checking that they exist.</li>
+<li>Uploading a classmate's work or private information.</li>
+</ul>
+<p>Rules differ from class to class. <strong>When in doubt, ask your teacher first.</strong></p>
+      </section>
+      <section class="nx-panel">
+        <h2>Disclose your AI use</h2>
+<p>If AI helped, say how. A simple note works:</p>
+<p class="nx-quote">"I used an AI chat assistant to brainstorm topic ideas and to get feedback on the clarity of my introduction. All writing and final decisions are my own."</p>
+<p>Many style guides, including APA and MLA, now publish advice on citing generative AI. Follow the format your teacher asks for.</p>
+      </section>
+
+      <section class="nx-panel">
+        <h2>Key terms</h2>
+        <dl class="nx-terms">
+          <dt>Disclosure</dt><dd>Being open about whether and how you used AI.</dd>
+          <dt>AI policy</dt><dd>Your school&#x27;s or teacher&#x27;s rules for when and how AI may be used.</dd>
+          <dt>Self-quizzing</dt><dd>Testing yourself, one of the most effective ways to study.</dd>
+        </dl>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="activity-title">
+        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <h2 id="activity-title">Supports or replaces learning?</h2>
+        <p>Decide whether each use of AI supports your learning or replaces it.</p>
+        <form data-activity>
+          <ul class="nx-sort">
+          <li data-answer="supports" data-why="Self-quizzing builds memory.">
+            <span class="nx-sort-text">Asking AI to quiz you on vocabulary before a test.</span>
+            <select aria-label="Category for: Asking AI to quiz you on vocabulary before a test."><option value="">Choose…</option><option value="supports">Supports learning</option><option value="replaces">Replaces learning</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="replaces" data-why="You skipped the thinking and broke integrity rules.">
+            <span class="nx-sort-text">Pasting the essay question and submitting the answer as your own.</span>
+            <select aria-label="Category for: Pasting the essay question and submitting the answer as your own."><option value="">Choose…</option><option value="supports">Supports learning</option><option value="replaces">Replaces learning</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="supports" data-why="You still do the revising.">
+            <span class="nx-sort-text">Asking for feedback on unclear sentences in your draft.</span>
+            <select aria-label="Category for: Asking for feedback on unclear sentences in your draft."><option value="">Choose…</option><option value="supports">Supports learning</option><option value="replaces">Replaces learning</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="replaces" data-why="You won&#x27;t be able to do it on the test.">
+            <span class="nx-sort-text">Having AI solve every maths homework problem for you.</span>
+            <select aria-label="Category for: Having AI solve every maths homework problem for you."><option value="">Choose…</option><option value="supports">Supports learning</option><option value="replaces">Replaces learning</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="supports" data-why="It helps you understand.">
+            <span class="nx-sort-text">Asking for a simpler explanation of a topic you&#x27;re stuck on.</span>
+            <select aria-label="Category for: Asking for a simpler explanation of a topic you&#x27;re stuck on."><option value="">Choose…</option><option value="supports">Supports learning</option><option value="replaces">Replaces learning</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="replaces" data-why="A reflection must be your own thinking.">
+            <span class="nx-sort-text">Getting AI to write your lab reflection about what you learned.</span>
+            <select aria-label="Category for: Getting AI to write your lab reflection about what you learned."><option value="">Choose…</option><option value="supports">Supports learning</option><option value="replaces">Replaces learning</option></select>
+            <small data-item-note></small>
+          </li>
+          </ul>
+          <button type="submit" class="ai-card-button">Check my answers</button>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
+        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
+        <h2 id="quiz-title">Knowledge check</h2>
+        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <form data-quiz>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>1.</span> Which use of AI best SUPPORTS learning?</legend>
+              <label><input type="radio" name="q1" value="A" required /> <span>Copying an AI essay</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>Having AI quiz you on a topic</span></label>
+              <label><input type="radio" name="q1" value="C" required /> <span>Using AI during a closed-book test</span></label>
+              <label><input type="radio" name="q1" value="D" required /> <span>Submitting AI answers as your own</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Self-quizzing builds understanding.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>2.</span> A good test of whether AI helped you learn is…</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>whether the answer was long</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>whether the AI was fast</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>whether you can now do the task better on your own</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>whether you saved time</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Learning means you can do it yourself afterward.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>3.</span> When rules about AI use are unclear, you should…</legend>
+              <label><input type="radio" name="q3" value="A" required /> <span>ask your teacher</span></label>
+              <label><input type="radio" name="q3" value="B" required /> <span>assume anything is allowed</span></label>
+              <label><input type="radio" name="q3" value="C" required /> <span>assume nothing is allowed and say nothing</span></label>
+              <label><input type="radio" name="q3" value="D" required /> <span>ask a friend to decide</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Teachers set the rules for their class.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>4.</span> What does disclosing AI use mean?</legend>
+              <label><input type="radio" name="q4" value="A" required /> <span>Hiding that you used AI</span></label>
+              <label><input type="radio" name="q4" value="B" required /> <span>Deleting your chat history</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>Paying for AI</span></label>
+              <label><input type="radio" name="q4" value="D" required /> <span>Being open about whether and how you used AI</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Disclosure is honest and builds trust.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>5.</span> According to Pew Research, the share of U.S. teens using ChatGPT for schoolwork from 2023 to 2024…</legend>
+              <label><input type="radio" name="q5" value="A" required /> <span>dropped to zero</span></label>
+              <label><input type="radio" name="q5" value="B" required /> <span>doubled, from 13% to 26%</span></label>
+              <label><input type="radio" name="q5" value="C" required /> <span>stayed exactly the same</span></label>
+              <label><input type="radio" name="q5" value="D" required /> <span>reached 100%</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Pew found it doubled to 26%.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>6.</span> Which prompt asks for feedback without replacing your work?</legend>
+              <label><input type="radio" name="q6" value="A" required /> <span>“Rewrite my essay to get an A.”</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>“Write my essay.”</span></label>
+              <label><input type="radio" name="q6" value="C" required /> <span>“Point out unclear sentences but don&#x27;t rewrite them.”</span></label>
+              <label><input type="radio" name="q6" value="D" required /> <span>“Finish my homework.”</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. You stay the author.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>7.</span> Why should you check AI-generated citations?</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>AI sometimes invents sources that don&#x27;t exist</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>They are always correct</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>Teachers like long lists</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>It isn&#x27;t necessary</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Fabricated citations are a known problem.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>8.</span> Which is a line NOT to cross?</legend>
+              <label><input type="radio" name="q8" value="A" required /> <span>Asking AI for a study plan</span></label>
+              <label><input type="radio" name="q8" value="B" required /> <span>Asking for a simpler explanation</span></label>
+              <label><input type="radio" name="q8" value="C" required /> <span>Practising with AI questions</span></label>
+              <label><input type="radio" name="q8" value="D" required /> <span>Using AI on a test where it&#x27;s banned</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. That breaks academic integrity rules.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>9.</span> Using AI as a debate partner means…</legend>
+              <label><input type="radio" name="q9" value="A" required /> <span>letting it argue for you in class</span></label>
+              <label><input type="radio" name="q9" value="B" required /> <span>asking it for the strongest arguments against your view</span></label>
+              <label><input type="radio" name="q9" value="C" required /> <span>ignoring other opinions</span></label>
+              <label><input type="radio" name="q9" value="D" required /> <span>copying its essay</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Counter-arguments strengthen your own thinking.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>10.</span> Do all classes have the same AI rules?</legend>
+              <label><input type="radio" name="q10" value="A" required /> <span>Yes, always</span></label>
+              <label><input type="radio" name="q10" value="B" required /> <span>Only in maths</span></label>
+              <label><input type="radio" name="q10" value="C" required /> <span>No, rules can differ between classes</span></label>
+              <label><input type="radio" name="q10" value="D" required /> <span>AI is banned everywhere</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Always check each class&#x27;s policy.</p>
+          </fieldset>
+          <button type="submit" class="ai-card-button">Submit answers</button>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
+          <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-sources">
+        <h2>Sources for this quest</h2>
+        <ul>
+          <li><a href="../../sources.html#pew-2025">Sidoti, O., Park, E., &amp; Gottfried, J. (2025, January 15). <em>About a quarter of U.S. teens have used ChatGPT for schoolwork – double the share in 2023</em>. Pew Research Center.</a></li>
+          <li><a href="../../sources.html#pew-2026">Pew Research Center. (2026, February 24). <em>How teens use and view AI</em>.</a></li>
+          <li><a href="../../sources.html#us-ed-2023">U.S. Department of Education, Office of Educational Technology. (2023). <em>Artificial intelligence and the future of teaching and learning: Insights and recommendations</em>.</a></li>
+          <li><a href="../../sources.html#unesco-2023">UNESCO. (2023). <em>Guidance for generative AI in education and research</em>.</a></li>
+        </ul>
+      </section>
+
+      <nav class="nx-lesson-nav" aria-label="Quest navigation">
+        <a class="ai-card-button nx-secondary" href="../module-world-2.html">← Back to World 2</a>
+        <a class="ai-card-button" href="../../modules/world2/quest-world2-4.html">Next quest →</a>
+      </nav>
     </main>
+    <footer class="ai-footer">
+      <strong>✦ Nexora</strong>
+      <span>2026–27 AI learning portal • Made for curious minds •
+        <a href="../../sources.html">Cite sources</a></span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>
