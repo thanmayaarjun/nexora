@@ -29,98 +29,96 @@
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 2 • QUEST 2</p>
         <h1>The Art of Prompt Engineering</h1>
-        <p>The way you ask shapes what you get. Learn to write prompts that get useful, accurate results.</p>
-        <p class="nx-meta">⏱ About 20 minutes • Up to 25 XP • <span data-lesson-status="2-2" class="nx-status">Not started</span></p>
+        <p>How you ask changes what you get back. A few habits will make your prompts a lot better.</p>
+        <p class="nx-meta">About 20 minutes, up to 25 XP. <span data-lesson-status="2-2" class="nx-status">Not started</span></p>
       </section>
 
       <section class="nx-panel nx-goals">
-        <h2>Quest goals</h2>
+        <h2>What you'll learn</h2>
         <ul>
-          <li>Use the parts of a strong prompt: role, task, context, format and constraints.</li>
-          <li>Improve weak prompts by adding detail and examples.</li>
-          <li>Refine results through follow-up prompts.</li>
+          <li>Build a prompt out of its five parts: role, task, context, format and constraints</li>
+          <li>Fix a vague prompt by adding details and examples</li>
+          <li>Use follow-up prompts to improve an answer</li>
         </ul>
       </section>
 
       <section class="nx-panel">
-        <h2>What is a prompt?</h2>
-<p>A <strong>prompt</strong> is the instruction or question you give an AI tool. <strong>Prompt engineering</strong> means writing prompts deliberately so the output is useful. AI can't read your mind; vague prompts get vague answers.</p>
+        <h2>What&#x27;s a prompt?</h2>
+<p>A prompt is whatever you type into an AI tool: a question, an instruction, sometimes a whole page of background. Prompt engineering is just a fancy name for writing prompts on purpose so you get something useful back. The AI can't read your mind. If you ask something vague, you'll get a vague answer.</p>
       </section>
       <section class="nx-panel">
-        <h2>The five parts of a strong prompt</h2>
+        <h2>The five parts of a good prompt</h2>
 <table class="nx-table">
 <thead><tr><th>Part</th><th>What it does</th><th>Example</th></tr></thead>
 <tbody>
-<tr><td><strong>Role</strong></td><td>Sets the point of view</td><td>"Act as a patient chemistry tutor."</td></tr>
-<tr><td><strong>Task</strong></td><td>Says exactly what to do</td><td>"Explain covalent bonds…"</td></tr>
-<tr><td><strong>Context</strong></td><td>Gives background</td><td>"…to a 10th grader who understands atoms but not electrons in shells."</td></tr>
-<tr><td><strong>Format</strong></td><td>Shapes the output</td><td>"Use 3 bullet points and one everyday analogy."</td></tr>
-<tr><td><strong>Constraints</strong></td><td>Sets limits</td><td>"Under 120 words. Don't give me the answers to my worksheet."</td></tr>
+<tr><td>Role</td><td>Tells the AI who to act as</td><td>"Act as a patient chemistry tutor."</td></tr>
+<tr><td>Task</td><td>Says exactly what you want done</td><td>"Explain covalent bonds..."</td></tr>
+<tr><td>Context</td><td>Gives background</td><td>"...to a 10th grader who knows what atoms are but hasn't learned about electron shells."</td></tr>
+<tr><td>Format</td><td>Says how the answer should look</td><td>"Use 3 bullet points and one everyday comparison."</td></tr>
+<tr><td>Constraints</td><td>Sets limits</td><td>"Keep it under 120 words. Don't give me the answers to my worksheet."</td></tr>
 </tbody></table>
+<p>You won't need all five every time. A quick question might only need the task. But when you're not happy with an answer, the missing piece is usually the context.</p>
       </section>
       <section class="nx-panel">
-        <h2>Weak vs. strong</h2>
+        <h2>A weak prompt and a better one</h2>
 <div class="nx-cols">
 <div><h4>Weak</h4><p class="nx-quote">"Tell me about the French Revolution."</p></div>
-<div><h4>Strong</h4><p class="nx-quote">"I'm a 9th grader studying for a test. Explain three main causes of the French Revolution in simple language. For each, give one specific example and a one-sentence summary. Then ask me two quiz questions to check my understanding."</p></div>
+<div><h4>Better</h4><p class="nx-quote">"I'm a 9th grader studying for a test. Explain three main causes of the French Revolution in simple language. Give one specific example for each, then a one-sentence summary. After that, ask me two quiz questions to see if I understood."</p></div>
 </div>
+<p>The second one is longer, but it tells the AI who you are, what you need and what the answer should look like. You'll get something you can actually study from.</p>
       </section>
       <section class="nx-panel">
-        <h2>Power techniques</h2>
-<ul>
-<li><strong>Give examples</strong> of what you want (called "few-shot" prompting).</li>
-<li><strong>Ask for step-by-step reasoning</strong> on problems with several steps. Researchers found this "chain-of-thought" prompting improves results on reasoning tasks.</li>
-<li><strong>Iterate:</strong> treat the first answer as a draft. Follow up: "Make it shorter", "Use an example from sports", "What did you assume?"</li>
-<li><strong>Ask it to question you:</strong> "Before answering, ask me any questions you need."</li>
-<li><strong>Ask for uncertainty:</strong> "Tell me which parts you're less sure about." Then verify those parts.</li>
-</ul>
-<div class="nx-callout"><strong>Safety tip:</strong> never put passwords, home addresses, phone numbers or other private information into a prompt.</div>
+        <h2>A few more tricks</h2>
+<p>Give an example of what you want. If you paste in one practice question you liked and ask for five more like it, you'll get much closer than if you just describe it. (This is called few-shot prompting.)</p>
+<p>For problems with several steps, ask the AI to work through it step by step. Researchers at Google found that this kind of "chain-of-thought" prompting makes language models do better on math and logic problems.</p>
+<p>Treat the first answer as a rough draft. Follow up with things like "make it shorter," "use a sports example" or "what are you assuming here?" You can also tell it to ask you questions before it answers, or to tell you which parts it's least sure about, so you know what to double-check.</p>
+<div class="nx-callout">Don't put passwords, your home address, phone numbers or anyone's private information in a prompt. Ever.</div>
       </section>
 
       <section class="nx-panel">
-        <h2>Key terms</h2>
+        <h2>Words to know</h2>
         <dl class="nx-terms">
-          <dt>Prompt</dt><dd>The input or instruction you give an AI system.</dd>
-          <dt>Few-shot prompting</dt><dd>Including examples of the output you want in your prompt.</dd>
-          <dt>Chain-of-thought</dt><dd>Asking a model to work through a problem step by step.</dd>
-          <dt>Iteration</dt><dd>Improving results through follow-up prompts.</dd>
+          <dt>Prompt</dt><dd>The question or instruction you give an AI tool.</dd>
+          <dt>Few-shot prompting</dt><dd>Putting a few examples of what you want into the prompt.</dd>
+          <dt>Chain-of-thought</dt><dd>Asking the AI to work through a problem one step at a time.</dd>
+          <dt>Iteration</dt><dd>Improving an answer by sending follow-up prompts.</dd>
         </dl>
       </section>
 
       <section class="nx-panel nx-activity" aria-labelledby="activity-title">
-        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <p class="ai-eyebrow">ACTIVITY (+5 XP)</p>
         <h2 id="activity-title">Name that prompt part</h2>
-        <p>Which part of a strong prompt is each phrase?</p>
+        <p>Which part of a prompt is each phrase?</p>
         <form data-activity>
           <ul class="nx-sort">
-          <li data-answer="role" data-why="It sets the AI&#x27;s point of view.">
+          <li data-answer="role" data-why="It tells the AI who to be.">
             <span class="nx-sort-text">&quot;Act as an encouraging writing coach.&quot;</span>
             <select aria-label="Category for: &quot;Act as an encouraging writing coach.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="task" data-why="It states the job to do.">
-            <span class="nx-sort-text">&quot;Summarise this article about coral reefs.&quot;</span>
-            <select aria-label="Category for: &quot;Summarise this article about coral reefs.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
+          <li data-answer="task" data-why="It says what to do.">
+            <span class="nx-sort-text">&quot;Summarize this article about coral reefs.&quot;</span>
+            <select aria-label="Category for: &quot;Summarize this article about coral reefs.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="context" data-why="It gives background about you and the purpose.">
+          <li data-answer="context" data-why="It&#x27;s background about you and why you&#x27;re asking.">
             <span class="nx-sort-text">&quot;I&#x27;m in 11th grade and this is for a biology presentation.&quot;</span>
             <select aria-label="Category for: &quot;I&#x27;m in 11th grade and this is for a biology presentation.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="format" data-why="It shapes how the output looks.">
-            <span class="nx-sort-text">&quot;Present it as a table with two columns.&quot;</span>
-            <select aria-label="Category for: &quot;Present it as a table with two columns.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
+          <li data-answer="format" data-why="It describes how the answer should look.">
+            <span class="nx-sort-text">&quot;Put it in a table with two columns.&quot;</span>
+            <select aria-label="Category for: &quot;Put it in a table with two columns.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="constraint" data-why="It sets a limit.">
+          <li data-answer="constraint" data-why="It&#x27;s a limit.">
             <span class="nx-sort-text">&quot;Keep it under 100 words.&quot;</span>
             <select aria-label="Category for: &quot;Keep it under 100 words.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="constraint" data-why="It limits what the AI should do.">
-            <span class="nx-sort-text">&quot;Don&#x27;t write the essay for me. Just give feedback.&quot;</span>
-            <select aria-label="Category for: &quot;Don&#x27;t write the essay for me. Just give feedback.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
+          <li data-answer="constraint" data-why="It limits what the AI is allowed to do.">
+            <span class="nx-sort-text">&quot;Don&#x27;t write the essay for me, just give feedback.&quot;</span>
+            <select aria-label="Category for: &quot;Don&#x27;t write the essay for me, just give feedback.&quot;"><option value="">Choose…</option><option value="role">Role</option><option value="task">Task</option><option value="context">Context</option><option value="format">Format</option><option value="constraint">Constraint</option></select>
             <small data-item-note></small>
           </li>
           </ul>
@@ -130,89 +128,89 @@
       </section>
 
       <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
-        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
-        <h2 id="quiz-title">Knowledge check</h2>
-        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <p class="ai-eyebrow">KNOWLEDGE CHECK (+20 XP)</p>
+        <h2 id="quiz-title">Check what you learned</h2>
+        <p>There are 10 questions. Get at least 7 right to pass. If you don't pass, read the explanations and try again; you can retake it as often as you want.</p>
         <form data-quiz>
           <fieldset class="nx-question" data-question data-answer="B">
             <legend><span>1.</span> What is a prompt?</legend>
               <label><input type="radio" name="q1" value="A" required /> <span>A type of computer chip</span></label>
-              <label><input type="radio" name="q1" value="B" required /> <span>The instruction or question you give an AI tool</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>The question or instruction you give an AI tool</span></label>
               <label><input type="radio" name="q1" value="C" required /> <span>An AI&#x27;s power source</span></label>
-              <label><input type="radio" name="q1" value="D" required /> <span>A website address</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Prompts are your input to the model.</p>
+              <label><input type="radio" name="q1" value="D" required /> <span>A web address</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. It&#x27;s your input to the AI.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="C">
-            <legend><span>2.</span> Which prompt is strongest?</legend>
-              <label><input type="radio" name="q2" value="A" required /> <span>“History.”</span></label>
-              <label><input type="radio" name="q2" value="B" required /> <span>“Tell me stuff.”</span></label>
-              <label><input type="radio" name="q2" value="C" required /> <span>“Explain three causes of WWI for a 10th grader, in bullet points, under 150 words.”</span></label>
-              <label><input type="radio" name="q2" value="D" required /> <span>“Write.”</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. It includes task, context, format and a constraint.</p>
+            <legend><span>2.</span> Which prompt is the strongest?</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>&quot;History.&quot;</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>&quot;Tell me stuff.&quot;</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>&quot;Explain three causes of World War I for a 10th grader, in bullet points, under 150 words.&quot;</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>&quot;Write.&quot;</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. It has a task, context, a format and a length limit.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>3.</span> “Act as a patient maths tutor” is an example of which prompt part?</legend>
+            <legend><span>3.</span> &quot;Act as a patient math tutor&quot; is which part of a prompt?</legend>
               <label><input type="radio" name="q3" value="A" required /> <span>Role</span></label>
               <label><input type="radio" name="q3" value="B" required /> <span>Format</span></label>
               <label><input type="radio" name="q3" value="C" required /> <span>Constraint</span></label>
               <label><input type="radio" name="q3" value="D" required /> <span>Context</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. It sets the role or point of view.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. It tells the AI who to act as.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="D">
-            <legend><span>4.</span> “Use a table with two columns” sets the…</legend>
+            <legend><span>4.</span> &quot;Use a table with two columns&quot; sets the...</legend>
               <label><input type="radio" name="q4" value="A" required /> <span>role</span></label>
               <label><input type="radio" name="q4" value="B" required /> <span>context</span></label>
-              <label><input type="radio" name="q4" value="C" required /> <span>constraint on length</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>length limit</span></label>
               <label><input type="radio" name="q4" value="D" required /> <span>format</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. It shapes how the output is laid out.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. It&#x27;s about how the answer looks.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
             <legend><span>5.</span> What is few-shot prompting?</legend>
-              <label><input type="radio" name="q5" value="A" required /> <span>Asking very short questions</span></label>
-              <label><input type="radio" name="q5" value="B" required /> <span>Including examples of the output you want</span></label>
+              <label><input type="radio" name="q5" value="A" required /> <span>Asking really short questions</span></label>
+              <label><input type="radio" name="q5" value="B" required /> <span>Putting examples of what you want in the prompt</span></label>
               <label><input type="radio" name="q5" value="C" required /> <span>Using a camera</span></label>
-              <label><input type="radio" name="q5" value="D" required /> <span>Sending a prompt a few times</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Examples show the model the pattern you want.</p>
+              <label><input type="radio" name="q5" value="D" required /> <span>Sending the same prompt a few times</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. The examples show the AI the pattern you&#x27;re after.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>6.</span> Asking a model to work through a problem step by step is called…</legend>
+            <legend><span>6.</span> Asking the AI to solve a problem one step at a time is called...</legend>
               <label><input type="radio" name="q6" value="A" required /> <span>chain-of-thought prompting</span></label>
-              <label><input type="radio" name="q6" value="B" required /> <span>hallucination</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>hallucinating</span></label>
               <label><input type="radio" name="q6" value="C" required /> <span>overfitting</span></label>
               <label><input type="radio" name="q6" value="D" required /> <span>transcription</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Chain-of-thought prompting can improve reasoning.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Researchers found it helps on math and logic problems.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="C">
-            <legend><span>7.</span> If the first answer isn&#x27;t quite right, you should…</legend>
-              <label><input type="radio" name="q7" value="A" required /> <span>give up on AI</span></label>
-              <label><input type="radio" name="q7" value="B" required /> <span>copy it anyway</span></label>
-              <label><input type="radio" name="q7" value="C" required /> <span>refine with follow-up prompts</span></label>
-              <label><input type="radio" name="q7" value="D" required /> <span>restart your computer</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Iteration is a core prompting skill.</p>
+            <legend><span>7.</span> The first answer isn&#x27;t quite right. What should you do?</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>Give up on AI</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>Copy it anyway</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>Ask follow-up questions to improve it</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>Restart your computer</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Most good results take a couple of rounds.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="D">
-            <legend><span>8.</span> Which should you NEVER include in a prompt?</legend>
+            <legend><span>8.</span> What should you never put in a prompt?</legend>
               <label><input type="radio" name="q8" value="A" required /> <span>Your grade level</span></label>
               <label><input type="radio" name="q8" value="B" required /> <span>The topic you&#x27;re studying</span></label>
               <label><input type="radio" name="q8" value="C" required /> <span>The format you want</span></label>
               <label><input type="radio" name="q8" value="D" required /> <span>Your password or home address</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Keep private information out of prompts.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Keep private information out of AI tools.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>9.</span> Why ask the AI which parts of its answer it is less sure about?</legend>
-              <label><input type="radio" name="q9" value="A" required /> <span>So you know what to verify</span></label>
+            <legend><span>9.</span> Why ask the AI which parts of its answer it&#x27;s least sure about?</legend>
+              <label><input type="radio" name="q9" value="A" required /> <span>So you know what to double-check</span></label>
               <label><input type="radio" name="q9" value="B" required /> <span>To make it run faster</span></label>
               <label><input type="radio" name="q9" value="C" required /> <span>To get a longer answer</span></label>
-              <label><input type="radio" name="q9" value="D" required /> <span>It has no purpose</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. It points you to what needs fact-checking.</p>
+              <label><input type="radio" name="q9" value="D" required /> <span>There&#x27;s no reason to</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. It points you to the parts most likely to be wrong.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>10.</span> Adding “I&#x27;m in 9th grade studying for a test” gives the AI…</legend>
+            <legend><span>10.</span> Adding &quot;I&#x27;m in 9th grade and studying for a test&quot; gives the AI...</legend>
               <label><input type="radio" name="q10" value="A" required /> <span>a role</span></label>
               <label><input type="radio" name="q10" value="B" required /> <span>context</span></label>
               <label><input type="radio" name="q10" value="C" required /> <span>a format</span></label>
               <label><input type="radio" name="q10" value="D" required /> <span>a password</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Background information is context.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Background about you and your purpose is context.</p>
           </fieldset>
           <button type="submit" class="ai-card-button">Submit answers</button>
           <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
@@ -221,7 +219,7 @@
       </section>
 
       <section class="nx-panel nx-sources">
-        <h2>Sources for this quest</h2>
+        <h2>Sources</h2>
         <ul>
           <li><a href="../../sources.html#white-2023">White, J., Fu, Q., Hays, S., Sandborn, M., Olea, C., Gilbert, H., Elnashar, A., Spencer-Smith, J., &amp; Schmidt, D. C. (2023). <em>A prompt pattern catalog to enhance prompt engineering with ChatGPT</em>. arXiv.</a></li>
           <li><a href="../../sources.html#wei-2022">Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E., Le, Q., &amp; Zhou, D. (2022). Chain-of-thought prompting elicits reasoning in large language models. <em>Advances in Neural Information Processing Systems, 35</em>.</a></li>
@@ -236,8 +234,8 @@
     </main>
     <footer class="ai-footer">
       <strong>✦ Nexora</strong>
-      <span>2026–27 AI learning portal • Made for curious minds •
-        <a href="../../sources.html">Cite sources</a></span>
+      <span>An AI learning site for high school students, 2026–27 •
+        <a href="../../sources.html">Sources</a></span>
       <a href="#top">Back to top ↑</a>
     </footer>
   </body>

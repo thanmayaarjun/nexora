@@ -1,5 +1,5 @@
 /*
- * Nexora — progress, XP, badges, activities and knowledge checks.
+ * Nexora: progress, XP, badges, activities and knowledge checks.
  * Progress is saved in this browser only (localStorage). No sign-in, no server.
  */
 (function () {
@@ -162,14 +162,14 @@
   function commit(data, before) {
     save(data);
     var gained = totalXp(data) - before.xp;
-    if (gained > 0) toast("+" + gained + " XP earned!", "xp");
+    if (gained > 0) toast("+" + gained + " XP", "xp");
     WORLDS.forEach(function (w) {
       if (worldComplete(data, w) && before.complete.indexOf(w.id) === -1) {
-        toast("Badge unlocked: " + w.badge + "!", "badge");
+        toast("You earned the " + w.badge + " badge", "badge");
       }
     });
     var newRank = rankFor(totalXp(data));
-    if (newRank !== before.rank) toast("New rank: " + newRank, "rank");
+    if (newRank !== before.rank) toast("Rank up: you're now " + (/^[AEIOU]/.test(newRank) ? "an " : "a ") + newRank, "rank");
     render();
   }
 
@@ -251,7 +251,7 @@
             el.textContent = "✓ Passed (" + s.best + "/10)";
             el.className = "nx-status is-passed";
           } else if (s && (s.best > 0 || s.activity)) {
-            el.textContent = s.best > 0 ? "Best " + s.best + "/10 — try again" : "In progress";
+            el.textContent = s.best > 0 ? "Best so far: " + s.best + "/10" : "In progress";
             el.className = "nx-status is-started";
           } else {
             el.textContent = "Not started";
@@ -270,7 +270,7 @@
     var feedback = form.querySelector("[data-activity-feedback]");
     var data = load();
     if (lessonState(data, lessonId).activity) {
-      feedback.textContent = "Activity complete. Nice work!";
+      feedback.textContent = "Done. You got them all right.";
       feedback.className = "nx-feedback is-good";
     }
 
@@ -291,10 +291,10 @@
         var ok = select.value === item.getAttribute("data-answer");
         if (ok) correct++;
         item.classList.add(ok ? "is-right" : "is-wrong");
-        if (note) note.textContent = ok ? "✓ " + item.getAttribute("data-why") : "✗ Not quite. Think again.";
+        if (note) note.textContent = ok ? "✓ " + item.getAttribute("data-why") : "✗ Not this one. Have another look.";
       });
       if (unanswered) {
-        feedback.textContent = "Sort every item first (" + unanswered + " left).";
+        feedback.textContent = "You still have " + unanswered + " left to sort.";
         feedback.className = "nx-feedback is-warn";
         return;
       }
@@ -302,11 +302,11 @@
         var d = load();
         var before = snapshot(d);
         lessonState(d, lessonId).activity = true;
-        feedback.textContent = "All " + correct + " correct! Activity complete.";
+        feedback.textContent = "All " + correct + " right. That's the activity done.";
         feedback.className = "nx-feedback is-good";
         commit(d, before);
       } else {
-        feedback.textContent = correct + " of " + items.length + " correct. Fix the red ones and check again.";
+        feedback.textContent = correct + " out of " + items.length + " right so far. Change the ones marked in red and check again.";
         feedback.className = "nx-feedback is-warn";
       }
     });
@@ -322,7 +322,7 @@
     var data = load();
     var state = data.lessons[lessonId];
     if (state && state.passed) {
-      result.textContent = "You passed this check (best score " + state.best + "/10). Retake it any time.";
+      result.textContent = "You've already passed this one (best score " + state.best + "/10). You can take it again if you want.";
       result.className = "nx-feedback is-good";
     }
 
@@ -335,7 +335,7 @@
         if (!q.querySelector("input:checked")) missing++;
       });
       if (missing) {
-        result.textContent = "Answer all 10 questions first (" + missing + " left).";
+        result.textContent = "You haven't answered " + missing + (missing === 1 ? " question" : " questions") + " yet.";
         result.className = "nx-feedback is-warn";
         return;
       }
@@ -348,7 +348,7 @@
         var explain = q.querySelector("[data-explain]");
         if (explain) {
           explain.hidden = false;
-          explain.firstChild.textContent = ok ? "✓ Correct. " : "✗ Incorrect. ";
+          explain.firstChild.textContent = ok ? "✓ Right. " : "✗ Not quite. ";
         }
         q.querySelectorAll("input").forEach(function (input) {
           input.disabled = true;
@@ -362,8 +362,8 @@
       var passed = score >= PASS_MARK;
       if (passed) s.passed = true;
       result.textContent = passed
-        ? "You scored " + score + "/10. Knowledge check passed!"
-        : "You scored " + score + "/10. You need " + PASS_MARK + " to pass. Review the explanations, then try again.";
+        ? "You got " + score + " out of 10. You passed."
+        : "You got " + score + " out of 10, and you need " + PASS_MARK + " to pass. Read the explanations under the questions you missed, then try again.";
       result.className = "nx-feedback " + (passed ? "is-good" : "is-warn");
       form.querySelector("[type=submit]").hidden = true;
       retry.hidden = false;
@@ -394,10 +394,10 @@
   function initReset() {
     document.querySelectorAll("[data-reset-progress]").forEach(function (button) {
       button.addEventListener("click", function () {
-        if (!window.confirm("Reset all XP, badges and quiz scores on this device?")) return;
+        if (!window.confirm("This deletes all your XP, badges and quiz scores in this browser. Are you sure?")) return;
         save({ lessons: {} });
         render();
-        toast("Progress reset.", "rank");
+        toast("Your progress has been reset", "rank");
       });
     });
   }

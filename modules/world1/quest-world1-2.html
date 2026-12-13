@@ -29,93 +29,93 @@
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 1 • QUEST 2</p>
         <h1>How Does AI Learn?</h1>
-        <p>Data in, patterns out: a look inside machine learning.</p>
-        <p class="nx-meta">⏱ About 18 minutes • Up to 25 XP • <span data-lesson-status="1-2" class="nx-status">Not started</span></p>
+        <p>You feed it examples, it finds the pattern. Here&#x27;s what actually happens in between.</p>
+        <p class="nx-meta">About 18 minutes, up to 25 XP. <span data-lesson-status="1-2" class="nx-status">Not started</span></p>
       </section>
 
       <section class="nx-panel nx-goals">
-        <h2>Quest goals</h2>
+        <h2>What you'll learn</h2>
         <ul>
-          <li>Describe the training process: data, model, feedback.</li>
-          <li>Tell apart supervised, unsupervised and reinforcement learning.</li>
-          <li>Explain why the quality of data matters so much.</li>
+          <li>Walk through how a model gets trained and tested</li>
+          <li>Explain supervised, unsupervised and reinforcement learning, with an example of each</li>
+          <li>Say why bad data leads to bad AI</li>
         </ul>
       </section>
 
       <section class="nx-panel">
         <h2>Learning from examples</h2>
-<p>Imagine teaching a younger sibling to recognise dogs. You don't hand them a rulebook. You point at many dogs (and some cats) and say which is which. Over time they figure out the pattern. Machine learning works in a similar way.</p>
+<p>Think about how a little kid learns what a dog is. Nobody gives them a rulebook. You point at a bunch of dogs (and a few cats) and tell them which is which, and eventually they get it. Machine learning works a lot like that, just with way more examples.</p>
 <ol>
-<li><strong>Collect data:</strong> gather lots of examples, such as photos.</li>
-<li><strong>Train a model:</strong> the computer adjusts millions of internal numbers (called <em>parameters</em>) so its guesses match the examples better and better.</li>
-<li><strong>Test it:</strong> check the model on examples it has <em>never seen</em>, to make sure it learned the pattern and didn't just memorise the answers.</li>
-<li><strong>Use it:</strong> the trained model makes predictions on new data. This step is called <em>inference</em>.</li>
+<li>Collect data. Say you want a model that spots dogs in photos. You'd need thousands of photos, ideally of all kinds of dogs.</li>
+<li>Train the model. The computer makes guesses and checks them against the examples. After every round it adjusts millions of internal numbers (its <em>parameters</em>) to get a little less wrong.</li>
+<li>Test it. You try the model on photos it has never seen. If it only does well on the training photos, it memorized them and didn't really learn anything.</li>
+<li>Use it. Once it works, the model makes predictions on new data. People call this step <em>inference</em>.</li>
 </ol>
       </section>
       <section class="nx-panel">
         <h2>Three ways machines learn</h2>
 <div class="nx-cols">
-<div><h4>Supervised learning</h4><p>The data comes with labels (the answers). <em>"This photo = cat."</em> The model learns to match inputs to labels. It's used for spam filters, medical image checks and price prediction.</p></div>
-<div><h4>Unsupervised learning</h4><p>No labels. The model looks for groups or structure on its own. It's used to group customers with similar shopping habits or to spot unusual bank transactions.</p></div>
-<div><h4>Reinforcement learning</h4><p>The model learns by trial and error, getting <em>rewards</em> for good actions and penalties for bad ones. AlphaGo and many game-playing and robot-control systems learned this way.</p></div>
+<div><h4>Supervised learning</h4><p>The data comes with the answers attached, like "this photo is a cat." The model learns to match inputs to those labels. Spam filters and medical scan checkers usually work this way.</p></div>
+<div><h4>Unsupervised learning</h4><p>There are no labels. The model looks for groups or patterns by itself. Stores use it to group customers who shop alike, and banks use it to spot strange transactions.</p></div>
+<div><h4>Reinforcement learning</h4><p>The model learns by trial and error. It gets a reward when it does something good and a penalty when it doesn't. AlphaGo got much of its skill this way, by playing millions of games against itself.</p></div>
 </div>
       </section>
       <section class="nx-panel">
         <h2>Neural networks and deep learning</h2>
-<p>Many modern AI systems use <strong>neural networks</strong>: layers of simple connected units, loosely inspired by brain cells. Each connection has a weight (a number). During training, the weights are nudged up or down to reduce errors. When there are many layers, we call it <strong>deep learning</strong>.</p>
-<p>Large language models (LLMs), the technology behind AI chatbots, are deep neural networks trained on huge amounts of text. They learn to predict the next word (more exactly, the next <em>token</em>) in a sequence. Doing that well across billions of examples lets them write, summarise and answer questions.</p>
+<p>A lot of modern AI uses neural networks. These are layers of simple connected units, very loosely based on how brain cells connect. Each connection has a weight, which is just a number, and training nudges those weights up or down until the errors shrink. A network with many layers is called a deep network, so this is where the term <em>deep learning</em> comes from.</p>
+<p>The large language models (LLMs) behind chatbots are huge neural networks trained on enormous amounts of text. Their basic job is to predict the next token, which is a word or piece of a word. That sounds simple. But when a model gets good at it across billions of examples, it can write, summarize and answer questions, and that surprised even a lot of researchers.</p>
       </section>
       <section class="nx-panel">
         <h2>Garbage in, garbage out</h2>
-<p>A model can only be as good as its data. If the training photos of doctors are mostly men, a model may wrongly learn that "doctor" means "man". If the data is outdated, the model's answers will be outdated too. Data that is <strong>incomplete, unbalanced or wrong</strong> leads to weak or unfair AI. You'll see real examples of this in World 3.</p>
-<div class="nx-callout"><strong>Remember:</strong> AI doesn't "understand" the way people do. It finds statistical patterns. That's powerful, but it means AI can be confidently wrong when a situation doesn't match its training data.</div>
+<p>A model is only as good as the data it learned from. If most of the training photos labeled "doctor" show men, the model may decide that doctors are men. If the data is five years old, the answers will be five years out of date. Missing, lopsided or just plain wrong data gives you an AI that's unreliable or unfair, and World 3 has some real examples.</p>
+<div class="nx-callout">An AI model doesn't understand things the way you do. It's matching statistical patterns, and that's why it can sound completely sure of itself and still be wrong when something doesn't fit what it saw in training.</div>
       </section>
 
       <section class="nx-panel">
-        <h2>Key terms</h2>
+        <h2>Words to know</h2>
         <dl class="nx-terms">
           <dt>Training data</dt><dd>The examples a model learns from.</dd>
-          <dt>Model</dt><dd>The trained system that turns new inputs into outputs.</dd>
-          <dt>Label</dt><dd>The correct answer attached to an example in supervised learning.</dd>
-          <dt>Neural network</dt><dd>Layers of connected units whose weights are adjusted during training.</dd>
-          <dt>Overfitting</dt><dd>When a model memorises its training data and does poorly on new data.</dd>
+          <dt>Model</dt><dd>The trained system that takes new inputs and produces outputs.</dd>
+          <dt>Label</dt><dd>The right answer attached to an example in supervised learning.</dd>
+          <dt>Neural network</dt><dd>Layers of connected units whose weights get adjusted during training.</dd>
+          <dt>Overfitting</dt><dd>When a model memorizes its training data and then does badly on anything new.</dd>
         </dl>
       </section>
 
       <section class="nx-panel nx-activity" aria-labelledby="activity-title">
-        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <p class="ai-eyebrow">ACTIVITY (+5 XP)</p>
         <h2 id="activity-title">Match the learning type</h2>
         <p>Which kind of machine learning fits each situation?</p>
         <form data-activity>
           <ul class="nx-sort">
-          <li data-answer="supervised" data-why="Each example has a label (the answer).">
-            <span class="nx-sort-text">Training on 10,000 X-rays, each marked &#x27;healthy&#x27; or &#x27;fracture&#x27;.</span>
-            <select aria-label="Category for: Training on 10,000 X-rays, each marked &#x27;healthy&#x27; or &#x27;fracture&#x27;."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
+          <li data-answer="supervised" data-why="Every X-ray comes with the answer.">
+            <span class="nx-sort-text">Training on 10,000 X-rays, each marked &#x27;healthy&#x27; or &#x27;fracture.&#x27;</span>
+            <select aria-label="Category for: Training on 10,000 X-rays, each marked &#x27;healthy&#x27; or &#x27;fracture.&#x27;"><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="unsupervised" data-why="The model finds groups without labels.">
-            <span class="nx-sort-text">Grouping songs into clusters with no genre tags.</span>
-            <select aria-label="Category for: Grouping songs into clusters with no genre tags."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
+          <li data-answer="unsupervised" data-why="Nobody told it the groups. It found them.">
+            <span class="nx-sort-text">Sorting songs into groups when none of them have genre tags.</span>
+            <select aria-label="Category for: Sorting songs into groups when none of them have genre tags."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="reinforcement" data-why="It learns from rewards through trial and error.">
-            <span class="nx-sort-text">A robot dog learning to walk by getting points for staying upright.</span>
-            <select aria-label="Category for: A robot dog learning to walk by getting points for staying upright."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
+          <li data-answer="reinforcement" data-why="The points are the reward.">
+            <span class="nx-sort-text">A robot dog that gets points for staying upright while it learns to walk.</span>
+            <select aria-label="Category for: A robot dog that gets points for staying upright while it learns to walk."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="supervised" data-why="Past prices act as labels.">
-            <span class="nx-sort-text">Predicting house prices from past sales with known prices.</span>
-            <select aria-label="Category for: Predicting house prices from past sales with known prices."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
+          <li data-answer="supervised" data-why="The old sale prices work as labels.">
+            <span class="nx-sort-text">Predicting house prices from past sales where the price is known.</span>
+            <select aria-label="Category for: Predicting house prices from past sales where the price is known."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="unsupervised" data-why="It spots patterns and outliers without labels.">
-            <span class="nx-sort-text">Finding unusual purchases in bank data that nobody has labelled.</span>
-            <select aria-label="Category for: Finding unusual purchases in bank data that nobody has labelled."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
+          <li data-answer="unsupervised" data-why="It&#x27;s spotting outliers without any answers given.">
+            <span class="nx-sort-text">Finding weird purchases in bank data that nobody has labeled.</span>
+            <select aria-label="Category for: Finding weird purchases in bank data that nobody has labeled."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
             <small data-item-note></small>
           </li>
-          <li data-answer="reinforcement" data-why="Winning is the reward signal.">
-            <span class="nx-sort-text">A game AI that improves by playing millions of games against itself.</span>
-            <select aria-label="Category for: A game AI that improves by playing millions of games against itself."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
+          <li data-answer="reinforcement" data-why="Winning is the reward.">
+            <span class="nx-sort-text">A game AI that gets better by playing itself millions of times.</span>
+            <select aria-label="Category for: A game AI that gets better by playing itself millions of times."><option value="">Choose…</option><option value="supervised">Supervised</option><option value="unsupervised">Unsupervised</option><option value="reinforcement">Reinforcement</option></select>
             <small data-item-note></small>
           </li>
           </ul>
@@ -125,9 +125,9 @@
       </section>
 
       <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
-        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
-        <h2 id="quiz-title">Knowledge check</h2>
-        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <p class="ai-eyebrow">KNOWLEDGE CHECK (+20 XP)</p>
+        <h2 id="quiz-title">Check what you learned</h2>
+        <p>There are 10 questions. Get at least 7 right to pass. If you don't pass, read the explanations and try again; you can retake it as often as you want.</p>
         <form data-quiz>
           <fieldset class="nx-question" data-question data-answer="A">
             <legend><span>1.</span> In machine learning, what is training data?</legend>
@@ -135,79 +135,79 @@
               <label><input type="radio" name="q1" value="B" required /> <span>The computer&#x27;s power cable</span></label>
               <label><input type="radio" name="q1" value="C" required /> <span>The final answer the AI gives</span></label>
               <label><input type="radio" name="q1" value="D" required /> <span>A list of rules a programmer writes</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Models learn patterns from training data.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. The model learns its patterns from the training data.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>2.</span> Which kind of learning uses labelled examples?</legend>
+            <legend><span>2.</span> Which kind of learning uses labeled examples?</legend>
               <label><input type="radio" name="q2" value="A" required /> <span>Unsupervised learning</span></label>
               <label><input type="radio" name="q2" value="B" required /> <span>Supervised learning</span></label>
               <label><input type="radio" name="q2" value="C" required /> <span>Reinforcement learning</span></label>
-              <label><input type="radio" name="q2" value="D" required /> <span>No learning at all</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Supervised learning matches inputs to known labels.</p>
+              <label><input type="radio" name="q2" value="D" required /> <span>None of them</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. In supervised learning, each example comes with the right answer.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="C">
-            <legend><span>3.</span> A model that groups customers by shopping habits, with no labels given, uses…</legend>
+            <legend><span>3.</span> A model groups customers by how they shop, and nobody gave it any labels. That&#x27;s...</legend>
               <label><input type="radio" name="q3" value="A" required /> <span>supervised learning</span></label>
               <label><input type="radio" name="q3" value="B" required /> <span>reinforcement learning</span></label>
               <label><input type="radio" name="q3" value="C" required /> <span>unsupervised learning</span></label>
               <label><input type="radio" name="q3" value="D" required /> <span>hand-written rules</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Finding structure without labels is unsupervised learning.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Finding groups without labels is unsupervised learning.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>4.</span> Learning by trial and error with rewards is called…</legend>
-              <label><input type="radio" name="q4" value="A" required /> <span>reinforcement learning</span></label>
-              <label><input type="radio" name="q4" value="B" required /> <span>supervised learning</span></label>
-              <label><input type="radio" name="q4" value="C" required /> <span>copying</span></label>
-              <label><input type="radio" name="q4" value="D" required /> <span>data labelling</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Reinforcement learning uses rewards and penalties.</p>
+            <legend><span>4.</span> What do we call learning by trial and error with rewards?</legend>
+              <label><input type="radio" name="q4" value="A" required /> <span>Reinforcement learning</span></label>
+              <label><input type="radio" name="q4" value="B" required /> <span>Supervised learning</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>Copying</span></label>
+              <label><input type="radio" name="q4" value="D" required /> <span>Data labeling</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Rewards and penalties are how reinforcement learning works.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="D">
             <legend><span>5.</span> Why do developers test a model on data it has never seen?</legend>
               <label><input type="radio" name="q5" value="A" required /> <span>To make training slower</span></label>
               <label><input type="radio" name="q5" value="B" required /> <span>To use up storage</span></label>
               <label><input type="radio" name="q5" value="C" required /> <span>Because new data is always more accurate</span></label>
-              <label><input type="radio" name="q5" value="D" required /> <span>To check it learned the pattern rather than memorising answers</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Testing on unseen data reveals overfitting.</p>
+              <label><input type="radio" name="q5" value="D" required /> <span>To make sure it learned the pattern and didn&#x27;t just memorize the answers</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. A model that only does well on its training data has overfit.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>6.</span> What does “garbage in, garbage out” mean for AI?</legend>
+            <legend><span>6.</span> What does &quot;garbage in, garbage out&quot; mean for AI?</legend>
               <label><input type="radio" name="q6" value="A" required /> <span>AI can recycle data</span></label>
-              <label><input type="radio" name="q6" value="B" required /> <span>Poor-quality data leads to poor-quality results</span></label>
-              <label><input type="radio" name="q6" value="C" required /> <span>AI deletes bad data automatically</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>Bad data leads to bad results</span></label>
+              <label><input type="radio" name="q6" value="C" required /> <span>AI deletes bad data on its own</span></label>
               <label><input type="radio" name="q6" value="D" required /> <span>Only small datasets work</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. A model reflects the quality and balance of its data.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. If the data is wrong, outdated or lopsided, the model will be too.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="C">
-            <legend><span>7.</span> What are neural networks loosely inspired by?</legend>
-              <label><input type="radio" name="q7" value="A" required /> <span>Spider webs</span></label>
-              <label><input type="radio" name="q7" value="B" required /> <span>The internet</span></label>
-              <label><input type="radio" name="q7" value="C" required /> <span>Brain cells (neurons)</span></label>
-              <label><input type="radio" name="q7" value="D" required /> <span>Fishing nets</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Their connected units are loosely modelled on neurons.</p>
+            <legend><span>7.</span> Neural networks are loosely based on...</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>spider webs</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>the internet</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>brain cells</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>fishing nets</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. The connected units are a (very rough) copy of how neurons connect.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>8.</span> Large language models are mainly trained to…</legend>
-              <label><input type="radio" name="q8" value="A" required /> <span>predict the next token (piece of a word) in text</span></label>
-              <label><input type="radio" name="q8" value="B" required /> <span>search a database of fixed answers</span></label>
+            <legend><span>8.</span> Large language models are mostly trained to...</legend>
+              <label><input type="radio" name="q8" value="A" required /> <span>predict the next token (a word or part of a word)</span></label>
+              <label><input type="radio" name="q8" value="B" required /> <span>look up answers in a fixed database</span></label>
               <label><input type="radio" name="q8" value="C" required /> <span>copy and paste websites</span></label>
-              <label><input type="radio" name="q8" value="D" required /> <span>draw pictures only</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Next-token prediction at huge scale gives LLMs their abilities.</p>
+              <label><input type="radio" name="q8" value="D" required /> <span>draw pictures</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Predicting the next token, at a huge scale, is what gives LLMs their abilities.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
             <legend><span>9.</span> What is overfitting?</legend>
               <label><input type="radio" name="q9" value="A" required /> <span>When a model is too small to run</span></label>
-              <label><input type="radio" name="q9" value="B" required /> <span>When a model memorises training data and does poorly on new data</span></label>
+              <label><input type="radio" name="q9" value="B" required /> <span>When a model memorizes its training data and does badly on new data</span></label>
               <label><input type="radio" name="q9" value="C" required /> <span>When a model uses too little electricity</span></label>
               <label><input type="radio" name="q9" value="D" required /> <span>When a model learns too slowly</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. An overfitted model hasn&#x27;t learned the general pattern.</p>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. An overfit model hasn&#x27;t learned the general pattern.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="D">
-            <legend><span>10.</span> If training photos of “doctors” show mostly men, what might the model learn?</legend>
-              <label><input type="radio" name="q10" value="A" required /> <span>Nothing at all</span></label>
+            <legend><span>10.</span> If most training photos of doctors show men, what might the model learn?</legend>
+              <label><input type="radio" name="q10" value="A" required /> <span>Nothing</span></label>
               <label><input type="radio" name="q10" value="B" required /> <span>That only nurses exist</span></label>
-              <label><input type="radio" name="q10" value="C" required /> <span>To ignore gender</span></label>
-              <label><input type="radio" name="q10" value="D" required /> <span>A false link between being a doctor and being a man</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Unbalanced data creates biased patterns.</p>
+              <label><input type="radio" name="q10" value="C" required /> <span>To ignore gender completely</span></label>
+              <label><input type="radio" name="q10" value="D" required /> <span>That being a doctor goes with being a man</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Lopsided data teaches lopsided patterns.</p>
           </fieldset>
           <button type="submit" class="ai-card-button">Submit answers</button>
           <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
@@ -216,7 +216,7 @@
       </section>
 
       <section class="nx-panel nx-sources">
-        <h2>Sources for this quest</h2>
+        <h2>Sources</h2>
         <ul>
           <li><a href="../../sources.html#russell-norvig">Russell, S., &amp; Norvig, P. (2021). <em>Artificial intelligence: A modern approach</em> (4th ed.). Pearson.</a></li>
           <li><a href="../../sources.html#ai4k12">Touretzky, D., Gardner-McCune, C., Martin, F., &amp; Seehorn, D. (2019). Envisioning AI for K-12: What should every child know about AI? <em>Proceedings of the AAAI Conference on Artificial Intelligence, 33</em>(01), 9795–9799.</a></li>
@@ -232,8 +232,8 @@
     </main>
     <footer class="ai-footer">
       <strong>✦ Nexora</strong>
-      <span>2026–27 AI learning portal • Made for curious minds •
-        <a href="../../sources.html">Cite sources</a></span>
+      <span>An AI learning site for high school students, 2026–27 •
+        <a href="../../sources.html">Sources</a></span>
       <a href="#top">Back to top ↑</a>
     </footer>
   </body>
