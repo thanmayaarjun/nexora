@@ -3,34 +3,237 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quest | World 2.1</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Nexora</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell">
+  <body class="page-shell" id="top">
     <header class="site-header">
-      <a class="site-logo" href="index.html">✦ Nexora</a>
+      <a class="site-logo" href="../../index.html">
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <span>Nexora</span>
+      </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="quest.html">Quest</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="sources.html">Sources</a>
+        <a href="../../index.html">Home</a>
+        <a class="active" aria-current="page" href="../../quest.html">Quest</a>
+        <a href="../../achievements.html">Achievements</a>
+        <a href="../../sources.html">Sources</a>
       </nav>
+      <a class="nav-xp" href="../../achievements.html" title="Your XP and rank">
+        <strong data-xp-total>0</strong> XP <span data-rank>Rookie</span>
+      </a>
     </header>
-    <main class="page-content">
+    <main class="page-content nx-lesson" data-lesson="2-1">
+      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-2.html">World 2: The AI Toolbox</a> / Quest 1</p>
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 2 • QUEST 1</p>
         <h1>Exploring AI Tools</h1>
-        <p>This is a connected placeholder lesson page for now.</p>
+        <p>Chatbots, image makers, transcription, coding helpers: what each kind of tool is good at, and where it falls short.</p>
+        <p class="nx-meta">⏱ About 15 minutes • Up to 25 XP • <span data-lesson-status="2-1" class="nx-status">Not started</span></p>
       </section>
-      <section class="quest-placeholder">
-        <h2>Lesson placeholder</h2>
-        <p>Content for this lesson will be added in a future update.</p>
+
+      <section class="nx-panel nx-goals">
+        <h2>Quest goals</h2>
+        <ul>
+          <li>Name the main categories of AI tools and what they do.</li>
+          <li>Choose a suitable tool for a task.</li>
+          <li>Check a tool&#x27;s age rules, privacy settings and limits before using it.</li>
+        </ul>
       </section>
-      <p style="margin-top: 22px;">
-        <a class="ai-card-button" href="module-world-2.html"
-          >Back to module →</a
-        >
-      </p>
+
+      <section class="nx-panel">
+        <h2>The main tool families</h2>
+<div class="nx-cols">
+<div><h4>Chat assistants</h4><p>They answer questions, explain ideas, brainstorm, draft and summarise text. They're built on large language models.</p></div>
+<div><h4>Image &amp; video generators</h4><p>They create pictures or clips from text descriptions, or edit existing ones.</p></div>
+<div><h4>Speech &amp; audio</h4><p>They turn speech into text (transcription), text into speech, and translate spoken language.</p></div>
+<div><h4>Coding assistants</h4><p>They suggest, explain and debug code inside programming tools.</p></div>
+<div><h4>Search &amp; research helpers</h4><p>They combine web search with AI summaries and usually show links to sources.</p></div>
+<div><h4>Built-in features</h4><p>AI inside apps you already use: grammar checkers, photo editors, smart replies.</p></div>
+</div>
+      </section>
+      <section class="nx-panel">
+        <h2>Strengths and weaknesses</h2>
+<p>AI tools are fast, patient and available at any hour. They're great at <strong>first drafts, explanations at different levels, brainstorming, reformatting and practice questions</strong>.</p>
+<p>They are weaker at <strong>exact facts, recent events, maths without tools, citing real sources, and anything needing personal judgment</strong>. Language models can produce fluent text that is simply wrong. This is called a <em>hallucination</em>, and you'll study it in Quest 2.4.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>Before you use a new tool</h2>
+<ol>
+<li><strong>Check the age rules.</strong> Many AI services require users to be at least 13, and some require parental permission until 18. UNESCO's guidance suggests 13 as a minimum age for classroom use of generative AI.</li>
+<li><strong>Check your school's policy.</strong> Some classes allow AI for brainstorming but not for final writing. Ask if you're unsure.</li>
+<li><strong>Check privacy settings.</strong> Find out whether your conversations are stored or used to train the model, and turn that off if you can.</li>
+<li><strong>Check where answers come from.</strong> Tools that link to sources are easier to verify.</li>
+</ol>
+      </section>
+      <section class="nx-panel">
+        <h2>Pick the right tool</h2>
+<p>Match the tool to the job. Need a quick explanation of photosynthesis at a simpler level? Use a chat assistant. Need a transcript of an interview you recorded (with permission)? Use a transcription tool. Need a current statistic? Use search and go to the original source. No single AI tool is best at everything.</p>
+      </section>
+
+      <section class="nx-panel">
+        <h2>Key terms</h2>
+        <dl class="nx-terms">
+          <dt>Large language model (LLM)</dt><dd>An AI model trained on lots of text to understand and generate language.</dd>
+          <dt>Transcription</dt><dd>Turning spoken audio into written text.</dd>
+          <dt>Hallucination</dt><dd>When an AI produces confident-sounding information that is false or made up.</dd>
+        </dl>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="activity-title">
+        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <h2 id="activity-title">Pick the best tool</h2>
+        <p>Choose the most suitable kind of AI tool for each task.</p>
+        <form data-activity>
+          <ul class="nx-sort">
+          <li data-answer="chat" data-why="Chat assistants are good at explaining at different levels.">
+            <span class="nx-sort-text">Getting a simpler explanation of how vaccines work.</span>
+            <select aria-label="Category for: Getting a simpler explanation of how vaccines work."><option value="">Choose…</option><option value="chat">Chat assistant</option><option value="image">Image generator</option><option value="speech">Speech / transcription</option><option value="search">Search with sources</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="speech" data-why="Transcription tools convert audio to text.">
+            <span class="nx-sort-text">Turning a recorded interview into text.</span>
+            <select aria-label="Category for: Turning a recorded interview into text."><option value="">Choose…</option><option value="chat">Chat assistant</option><option value="image">Image generator</option><option value="speech">Speech / transcription</option><option value="search">Search with sources</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="search" data-why="Current facts need a real, linked source.">
+            <span class="nx-sort-text">Finding this year&#x27;s official population figure for your city.</span>
+            <select aria-label="Category for: Finding this year&#x27;s official population figure for your city."><option value="">Choose…</option><option value="chat">Chat assistant</option><option value="image">Image generator</option><option value="speech">Speech / transcription</option><option value="search">Search with sources</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="image" data-why="Image generators create visuals from descriptions.">
+            <span class="nx-sort-text">Making a concept sketch of a poster idea.</span>
+            <select aria-label="Category for: Making a concept sketch of a poster idea."><option value="">Choose…</option><option value="chat">Chat assistant</option><option value="image">Image generator</option><option value="speech">Speech / transcription</option><option value="search">Search with sources</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="chat" data-why="Brainstorming is a chat assistant strength.">
+            <span class="nx-sort-text">Brainstorming 10 possible science fair topics.</span>
+            <select aria-label="Category for: Brainstorming 10 possible science fair topics."><option value="">Choose…</option><option value="chat">Chat assistant</option><option value="image">Image generator</option><option value="speech">Speech / transcription</option><option value="search">Search with sources</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="speech" data-why="Speech-to-text creates captions.">
+            <span class="nx-sort-text">Adding captions to a class video for a classmate who is hard of hearing.</span>
+            <select aria-label="Category for: Adding captions to a class video for a classmate who is hard of hearing."><option value="">Choose…</option><option value="chat">Chat assistant</option><option value="image">Image generator</option><option value="speech">Speech / transcription</option><option value="search">Search with sources</option></select>
+            <small data-item-note></small>
+          </li>
+          </ul>
+          <button type="submit" class="ai-card-button">Check my answers</button>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
+        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
+        <h2 id="quiz-title">Knowledge check</h2>
+        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <form data-quiz>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>1.</span> Which AI tool is best for turning a recorded speech into text?</legend>
+              <label><input type="radio" name="q1" value="A" required /> <span>An image generator</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>A transcription tool</span></label>
+              <label><input type="radio" name="q1" value="C" required /> <span>A spreadsheet</span></label>
+              <label><input type="radio" name="q1" value="D" required /> <span>A calculator</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Transcription tools convert audio into text.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>2.</span> Chat assistants are built on…</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>large language models</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>weather satellites</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>paper encyclopaedias</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>barcode scanners</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. LLMs power chat assistants.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>3.</span> Which task are AI chat tools generally WEAK at?</legend>
+              <label><input type="radio" name="q3" value="A" required /> <span>Brainstorming ideas</span></label>
+              <label><input type="radio" name="q3" value="B" required /> <span>Explaining a concept simply</span></label>
+              <label><input type="radio" name="q3" value="C" required /> <span>Reliably giving exact, up-to-date facts and real citations</span></label>
+              <label><input type="radio" name="q3" value="D" required /> <span>Rewording a paragraph</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Facts and citations must be checked.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>4.</span> What is an AI hallucination?</legend>
+              <label><input type="radio" name="q4" value="A" required /> <span>A screen glitch</span></label>
+              <label><input type="radio" name="q4" value="B" required /> <span>A virus</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>A dream feature</span></label>
+              <label><input type="radio" name="q4" value="D" required /> <span>Confident-sounding output that is false or made up</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Hallucinations can look completely believable.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>5.</span> UNESCO&#x27;s 2023 guidance suggests what minimum age for classroom use of generative AI?</legend>
+              <label><input type="radio" name="q5" value="A" required /> <span>13</span></label>
+              <label><input type="radio" name="q5" value="B" required /> <span>5</span></label>
+              <label><input type="radio" name="q5" value="C" required /> <span>21</span></label>
+              <label><input type="radio" name="q5" value="D" required /> <span>There is no age guidance</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. UNESCO proposes 13 as a minimum age.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>6.</span> Before using a new AI tool for homework, you should check…</legend>
+              <label><input type="radio" name="q6" value="A" required /> <span>only the colour scheme</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>your school&#x27;s AI policy</span></label>
+              <label><input type="radio" name="q6" value="C" required /> <span>how many emojis it supports</span></label>
+              <label><input type="radio" name="q6" value="D" required /> <span>nothing</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Policies differ between schools and classes.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>7.</span> Why is it useful when an AI tool links to sources?</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>It makes answers longer</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>It means the answer is always correct</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>It lets you verify the information</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>It removes the need to think</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Links let you check the original evidence.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>8.</span> Which privacy setting is worth checking?</legend>
+              <label><input type="radio" name="q8" value="A" required /> <span>Font size</span></label>
+              <label><input type="radio" name="q8" value="B" required /> <span>Whether your chats are used to train the model</span></label>
+              <label><input type="radio" name="q8" value="C" required /> <span>Dark mode</span></label>
+              <label><input type="radio" name="q8" value="D" required /> <span>Keyboard language</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Many tools let you opt out of training on your data.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>9.</span> For an official, current statistic, the best approach is…</legend>
+              <label><input type="radio" name="q9" value="A" required /> <span>ask an image generator</span></label>
+              <label><input type="radio" name="q9" value="B" required /> <span>trust the first chatbot answer</span></label>
+              <label><input type="radio" name="q9" value="C" required /> <span>guess</span></label>
+              <label><input type="radio" name="q9" value="D" required /> <span>use search and go to the original source</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Current facts should come from primary sources.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>10.</span> Which statement is TRUE?</legend>
+              <label><input type="radio" name="q10" value="A" required /> <span>No single AI tool is best at everything</span></label>
+              <label><input type="radio" name="q10" value="B" required /> <span>One AI tool can do everything perfectly</span></label>
+              <label><input type="radio" name="q10" value="C" required /> <span>AI tools never need checking</span></label>
+              <label><input type="radio" name="q10" value="D" required /> <span>Image generators are best for maths</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. Match the tool to the job.</p>
+          </fieldset>
+          <button type="submit" class="ai-card-button">Submit answers</button>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
+          <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-sources">
+        <h2>Sources for this quest</h2>
+        <ul>
+          <li><a href="../../sources.html#unesco-2023">UNESCO. (2023). <em>Guidance for generative AI in education and research</em>.</a></li>
+          <li><a href="../../sources.html#us-ed-2023">U.S. Department of Education, Office of Educational Technology. (2023). <em>Artificial intelligence and the future of teaching and learning: Insights and recommendations</em>.</a></li>
+          <li><a href="../../sources.html#ji-2023">Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., Ishii, E., Bang, Y. J., Madotto, A., &amp; Fung, P. (2023). Survey of hallucination in natural language generation. <em>ACM Computing Surveys, 55</em>(12), 1–38.</a></li>
+          <li><a href="../../sources.html#pew-2025">Sidoti, O., Park, E., &amp; Gottfried, J. (2025, January 15). <em>About a quarter of U.S. teens have used ChatGPT for schoolwork – double the share in 2023</em>. Pew Research Center.</a></li>
+        </ul>
+      </section>
+
+      <nav class="nx-lesson-nav" aria-label="Quest navigation">
+        <a class="ai-card-button nx-secondary" href="../module-world-2.html">← Back to World 2</a>
+        <a class="ai-card-button" href="../../modules/world2/quest-world2-2.html">Next quest →</a>
+      </nav>
     </main>
+    <footer class="ai-footer">
+      <strong>✦ Nexora</strong>
+      <span>2026–27 AI learning portal • Made for curious minds •
+        <a href="../../sources.html">Cite sources</a></span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

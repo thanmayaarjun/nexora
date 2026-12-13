@@ -3,34 +3,239 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quest | World 1.4</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Nexora</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell">
+  <body class="page-shell" id="top">
     <header class="site-header">
-      <a class="site-logo" href="index.html">✦ Nexora</a>
+      <a class="site-logo" href="../../index.html">
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <span>Nexora</span>
+      </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="quest.html">Quest</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="sources.html">Sources</a>
+        <a href="../../index.html">Home</a>
+        <a class="active" aria-current="page" href="../../quest.html">Quest</a>
+        <a href="../../achievements.html">Achievements</a>
+        <a href="../../sources.html">Sources</a>
       </nav>
+      <a class="nav-xp" href="../../achievements.html" title="Your XP and rank">
+        <strong data-xp-total>0</strong> XP <span data-rank>Rookie</span>
+      </a>
     </header>
-    <main class="page-content">
+    <main class="page-content nx-lesson" data-lesson="1-4">
+      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-1.html">World 1: AI Foundations</a> / Quest 4</p>
       <section class="page-hero">
         <p class="ai-eyebrow">WORLD 1 • QUEST 4</p>
         <h1>AI in the Real World</h1>
-        <p>This is a connected placeholder lesson page for now.</p>
+        <p>AI is already in your pocket, your classroom and your hospital. Let&#x27;s look at where, and at what it costs.</p>
+        <p class="nx-meta">⏱ About 16 minutes • Up to 25 XP • <span data-lesson-status="1-4" class="nx-status">Not started</span></p>
       </section>
-      <section class="quest-placeholder">
-        <h2>Lesson placeholder</h2>
-        <p>Content for this lesson will be added in a future update.</p>
+
+      <section class="nx-panel nx-goals">
+        <h2>Quest goals</h2>
+        <ul>
+          <li>Give examples of AI in everyday life, health, science and transport.</li>
+          <li>Weigh the benefits of an AI application against its risks.</li>
+          <li>Explain why humans should stay “in the loop” for high-stakes decisions.</li>
+        </ul>
       </section>
-      <p style="margin-top: 22px;">
-        <a class="ai-card-button" href="module-world-1.html"
-          >Back to module →</a
-        >
-      </p>
+
+      <section class="nx-panel">
+        <h2>AI you use every day</h2>
+<ul>
+<li><strong>Phones:</strong> face unlock, voice assistants, photo search, predictive text and auto-captions.</li>
+<li><strong>Feeds:</strong> social media, video and music apps rank what you see using recommendation systems.</li>
+<li><strong>Maps:</strong> navigation apps predict traffic and suggest faster routes.</li>
+<li><strong>Accessibility:</strong> live captions, screen readers that describe images, and real-time translation help millions of people.</li>
+</ul>
+      </section>
+      <section class="nx-panel">
+        <h2>AI in science and health</h2>
+<p>In 2020–21, DeepMind's <strong>AlphaFold</strong> showed it could predict the 3D shape of proteins with accuracy close to lab experiments. Solving that problem used to take months or years per protein. The work helped Demis Hassabis and John Jumper share the 2024 Nobel Prize in Chemistry. Today AI also helps doctors read medical scans, helps scientists find new materials, and improves weather forecasts.</p>
+      </section>
+      <section class="nx-panel">
+        <h2>The other side of the ledger</h2>
+<p>Every AI application brings trade-offs:</p>
+<ul>
+<li><strong>Errors:</strong> a wrong medical or legal prediction can seriously harm someone.</li>
+<li><strong>Bias:</strong> systems can work better for some groups than others.</li>
+<li><strong>Privacy:</strong> many tools need lots of personal data.</li>
+<li><strong>Jobs:</strong> some tasks get automated, and new kinds of work appear.</li>
+<li><strong>Environment:</strong> training and running large models uses a lot of electricity and water for data centres.</li>
+<li><strong>Misinformation:</strong> generative AI can make realistic fake images, audio and video (deepfakes).</li>
+</ul>
+      </section>
+      <section class="nx-panel">
+        <h2>Keep a human in the loop</h2>
+<p>Responsible organisations keep people involved in decisions that seriously affect others: medical diagnoses, hiring, loans, school discipline and policing. The <a href="https://doi.org/10.6028/NIST.AI.100-1" target="_blank" rel="noopener">NIST AI Risk Management Framework</a> asks organisations to map, measure and manage these risks instead of trusting AI blindly.</p>
+<div class="nx-callout"><strong>Ask these questions about any AI system:</strong> Who benefits? Who could be harmed? What happens when it's wrong? Can a human check or override it?</div>
+      </section>
+
+      <section class="nx-panel">
+        <h2>Key terms</h2>
+        <dl class="nx-terms">
+          <dt>Recommendation system</dt><dd>AI that ranks content or products to match your predicted interests.</dd>
+          <dt>Deepfake</dt><dd>Realistic fake audio, image or video made with AI.</dd>
+          <dt>Human in the loop</dt><dd>A design in which a person reviews or approves an AI&#x27;s output before it is acted on.</dd>
+        </dl>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="activity-title">
+        <p class="ai-eyebrow">ACTIVITY • +5 XP</p>
+        <h2 id="activity-title">How risky is it?</h2>
+        <p>Decide whether a human should check each AI output before it&#x27;s acted on.</p>
+        <form data-activity>
+          <ul class="nx-sort">
+          <li data-answer="low" data-why="A bad suggestion costs you only a skip.">
+            <span class="nx-sort-text">Suggesting the next song in a playlist.</span>
+            <select aria-label="Category for: Suggesting the next song in a playlist."><option value="">Choose…</option><option value="low">Low stakes: OK to automate</option><option value="high">High stakes: human must review</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="high" data-why="Health decisions need a qualified human.">
+            <span class="nx-sort-text">Recommending whether a patient needs surgery.</span>
+            <select aria-label="Category for: Recommending whether a patient needs surgery."><option value="">Choose…</option><option value="low">Low stakes: OK to automate</option><option value="high">High stakes: human must review</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="low" data-why="Mistakes are easy to fix and harmless.">
+            <span class="nx-sort-text">Auto-sorting your holiday photos into albums.</span>
+            <select aria-label="Category for: Auto-sorting your holiday photos into albums."><option value="">Choose…</option><option value="low">Low stakes: OK to automate</option><option value="high">High stakes: human must review</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="high" data-why="Hiring decisions affect people&#x27;s lives and can be biased.">
+            <span class="nx-sort-text">Screening job applications and rejecting candidates.</span>
+            <select aria-label="Category for: Screening job applications and rejecting candidates."><option value="">Choose…</option><option value="low">Low stakes: OK to automate</option><option value="high">High stakes: human must review</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="high" data-why="Financial decisions need fairness checks and appeal.">
+            <span class="nx-sort-text">Deciding whether to grant someone a loan.</span>
+            <select aria-label="Category for: Deciding whether to grant someone a loan."><option value="">Choose…</option><option value="low">Low stakes: OK to automate</option><option value="high">High stakes: human must review</option></select>
+            <small data-item-note></small>
+          </li>
+          <li data-answer="low" data-why="You choose whether to accept it.">
+            <span class="nx-sort-text">Suggesting the next word as you type a text.</span>
+            <select aria-label="Category for: Suggesting the next word as you type a text."><option value="">Choose…</option><option value="low">Low stakes: OK to automate</option><option value="high">High stakes: human must review</option></select>
+            <small data-item-note></small>
+          </li>
+          </ul>
+          <button type="submit" class="ai-card-button">Check my answers</button>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
+        <p class="ai-eyebrow">KNOWLEDGE CHECK • +20 XP</p>
+        <h2 id="quiz-title">Knowledge check</h2>
+        <p>Answer all 10 questions. Score 7 or more to pass and earn XP. You can retake it as many times as you like.</p>
+        <form data-quiz>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>1.</span> Which is an everyday example of AI?</legend>
+              <label><input type="radio" name="q1" value="A" required /> <span>A paper map</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>A light bulb</span></label>
+              <label><input type="radio" name="q1" value="C" required /> <span>A wooden chair</span></label>
+              <label><input type="radio" name="q1" value="D" required /> <span>Your phone&#x27;s face unlock</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Face unlock relies on a trained recognition model.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>2.</span> What did AlphaFold become famous for?</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>Predicting protein structures</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>Winning at chess</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>Driving cars</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>Writing music</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. AlphaFold predicts 3D protein shapes with high accuracy.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>3.</span> Recommendation systems are used to…</legend>
+              <label><input type="radio" name="q3" value="A" required /> <span>charge your battery</span></label>
+              <label><input type="radio" name="q3" value="B" required /> <span>rank content to match your predicted interests</span></label>
+              <label><input type="radio" name="q3" value="C" required /> <span>make your screen brighter</span></label>
+              <label><input type="radio" name="q3" value="D" required /> <span>block all ads</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. They predict what you&#x27;ll want to see next.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>4.</span> Which is a real environmental concern about AI?</legend>
+              <label><input type="radio" name="q4" value="A" required /> <span>AI plants trees</span></label>
+              <label><input type="radio" name="q4" value="B" required /> <span>AI makes the sun hotter</span></label>
+              <label><input type="radio" name="q4" value="C" required /> <span>Data centres use a lot of electricity and water</span></label>
+              <label><input type="radio" name="q4" value="D" required /> <span>AI has no environmental effects</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Training and running large models needs significant energy.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>5.</span> What is a deepfake?</legend>
+              <label><input type="radio" name="q5" value="A" required /> <span>A deep-sea fishing tool</span></label>
+              <label><input type="radio" name="q5" value="B" required /> <span>A very long password</span></label>
+              <label><input type="radio" name="q5" value="C" required /> <span>A type of encryption</span></label>
+              <label><input type="radio" name="q5" value="D" required /> <span>Realistic fake media made with AI</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Deepfakes can spread misinformation.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="A">
+            <legend><span>6.</span> What does “human in the loop” mean?</legend>
+              <label><input type="radio" name="q6" value="A" required /> <span>A person reviews or approves an AI output before action</span></label>
+              <label><input type="radio" name="q6" value="B" required /> <span>A human is replaced by AI</span></label>
+              <label><input type="radio" name="q6" value="C" required /> <span>AI runs in a loop forever</span></label>
+              <label><input type="radio" name="q6" value="D" required /> <span>Humans write every rule</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. It keeps human judgment in important decisions.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>7.</span> Which decision MOST needs human review?</legend>
+              <label><input type="radio" name="q7" value="A" required /> <span>Choosing a playlist</span></label>
+              <label><input type="radio" name="q7" value="B" required /> <span>Approving a medical treatment</span></label>
+              <label><input type="radio" name="q7" value="C" required /> <span>Sorting photos</span></label>
+              <label><input type="radio" name="q7" value="D" required /> <span>Suggesting emojis</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Health decisions are high-stakes.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="C">
+            <legend><span>8.</span> The NIST AI Risk Management Framework encourages organisations to…</legend>
+              <label><input type="radio" name="q8" value="A" required /> <span>trust AI blindly</span></label>
+              <label><input type="radio" name="q8" value="B" required /> <span>ban all AI</span></label>
+              <label><input type="radio" name="q8" value="C" required /> <span>map, measure and manage AI risks</span></label>
+              <label><input type="radio" name="q8" value="D" required /> <span>hide AI from users</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Its core functions are Govern, Map, Measure and Manage.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="D">
+            <legend><span>9.</span> How can AI help with accessibility?</legend>
+              <label><input type="radio" name="q9" value="A" required /> <span>By hiding captions</span></label>
+              <label><input type="radio" name="q9" value="B" required /> <span>By making websites slower</span></label>
+              <label><input type="radio" name="q9" value="C" required /> <span>By removing subtitles</span></label>
+              <label><input type="radio" name="q9" value="D" required /> <span>Through live captions and image descriptions</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. AI-powered captions and descriptions support many people.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="B">
+            <legend><span>10.</span> Which question helps judge an AI system responsibly?</legend>
+              <label><input type="radio" name="q10" value="A" required /> <span>What colour is the logo?</span></label>
+              <label><input type="radio" name="q10" value="B" required /> <span>Who could be harmed if it&#x27;s wrong?</span></label>
+              <label><input type="radio" name="q10" value="C" required /> <span>How many ads does it show?</span></label>
+              <label><input type="radio" name="q10" value="D" required /> <span>Is it new?</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Thinking about possible harm is key to responsible use.</p>
+          </fieldset>
+          <button type="submit" class="ai-card-button">Submit answers</button>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
+          <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-sources">
+        <h2>Sources for this quest</h2>
+        <ul>
+          <li><a href="../../sources.html#jumper-2021">Jumper, J., Evans, R., Pritzel, A., et al. (2021). Highly accurate protein structure prediction with AlphaFold. <em>Nature, 596</em>, 583–589.</a></li>
+          <li><a href="../../sources.html#nobel-2024">The Royal Swedish Academy of Sciences. (2024, October 9). <em>The Nobel Prize in Chemistry 2024</em> [Press release]. NobelPrize.org.</a></li>
+          <li><a href="../../sources.html#nist-rmf">National Institute of Standards and Technology. (2023). <em>Artificial intelligence risk management framework (AI RMF 1.0)</em> (NIST AI 100-1). U.S. Department of Commerce.</a></li>
+          <li><a href="../../sources.html#ai-index-2025">Stanford Institute for Human-Centered Artificial Intelligence. (2025). <em>The AI index 2025 annual report</em>. Stanford University.</a></li>
+          <li><a href="../../sources.html#intl-safety-2025">Bengio, Y., et al. (2025). <em>International AI safety report</em>. arXiv.</a></li>
+        </ul>
+      </section>
+
+      <nav class="nx-lesson-nav" aria-label="Quest navigation">
+        <a class="ai-card-button nx-secondary" href="../module-world-1.html">← Back to World 1</a>
+        <a class="ai-card-button" href="../../modules/world2/quest-world2-1.html">Next quest →</a>
+      </nav>
     </main>
+    <footer class="ai-footer">
+      <strong>✦ Nexora</strong>
+      <span>2026–27 AI learning portal • Made for curious minds •
+        <a href="../../sources.html">Cite sources</a></span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

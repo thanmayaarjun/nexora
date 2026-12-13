@@ -1,3 +1,32 @@
+/* Self-hosted fonts (SIL Open Font License): Mulish, Pixelify Sans, Press Start 2P */
+@font-face {
+  font-family: Mulish;
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/mulish.woff2") format("woff2");
+}
+@font-face {
+  font-family: Mulish;
+  font-style: italic;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/mulish-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Pixelify Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("assets/fonts/pixelify-sans.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Press Start 2P";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/press-start-2p.woff2") format("woff2");
+}
 .ImIdo .bNrMNL {
   width: 100%;
   height: 100%;
@@ -15,7 +44,7 @@
 .ai-hero-title {
   margin: 0px;
   color: rgb(255, 255, 255);
-  font-family: PixelGridM, monospace;
+  font-family: "Pixelify Sans", monospace;
   font-size: clamp(40px, 7vw, 74px);
   line-height: 1.15;
   letter-spacing: 2px;
@@ -79,7 +108,7 @@
 }
 .ai-portal h2 {
   font:
-    700 clamp(26px, 3vw, 36px) / 1.4 PixelGridM,
+    700 clamp(26px, 3vw, 36px) / 1.4 "Pixelify Sans",
     monospace;
   letter-spacing: 0.03em;
 }
@@ -154,7 +183,7 @@
 }
 .ai-xp strong {
   font:
-    700 38px PixelGridM,
+    700 38px "Pixelify Sans",
     monospace;
 }
 .ai-xp span {
@@ -321,7 +350,7 @@
   box-shadow: rgb(161, 98, 7) 0px 4px;
   padding: 11px 18px;
   font:
-    700 16px PixelGridS,
+    700 16px "Pixelify Sans",
     sans-serif;
   text-decoration: none;
 }
@@ -369,7 +398,7 @@
 .ai-footer strong {
   color: rgb(255, 255, 255);
   font:
-    700 22px PixelGridM,
+    700 22px "Pixelify Sans",
     monospace;
 }
 .ai-footer a {
@@ -543,453 +572,6 @@ button {
       14 0,
     pointer;
 }
-@font-face {
-  font-family: "Press Start 2P";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/pressstart2p/v14/e3t4euO8T-267oIAQAu6jDQyK3nYivN04w.woff2")
-    format("woff2");
-  unicode-range:
-    U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-@font-face {
-  font-family: "Press Start 2P";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/pressstart2p/v14/e3t4euO8T-267oIAQAu6jDQyK3nRivN04w.woff2")
-    format("woff2");
-  unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
-}
-@font-face {
-  font-family: "Press Start 2P";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/pressstart2p/v14/e3t4euO8T-267oIAQAu6jDQyK3nWivN04w.woff2")
-    format("woff2");
-  unicode-range: U+370-3FF;
-}
-@font-face {
-  font-family: "Press Start 2P";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/pressstart2p/v14/e3t4euO8T-267oIAQAu6jDQyK3nbivN04w.woff2")
-    format("woff2");
-  unicode-range:
-    U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113,
-    U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Press Start 2P";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/pressstart2p/v14/e3t4euO8T-267oIAQAu6jDQyK3nVivM.woff2")
-    format("woff2");
-  unicode-range:
-    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F,
-    U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexZNR8amvG547LTdNwPak.woff2")
-    format("woff2");
-  unicode-range:
-    U+100-2AF, U+304, U+308, U+329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
-    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexZNR8aevG547LTdNwA.woff2")
-    format("woff2");
-  unicode-range:
-    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
-    U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
-    U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: italic;
-  font-weight: 500;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSG-OfF5Q6DzNVwd6kWSA.woff2")
-    format("woff2");
-  unicode-range:
-    U+100-2AF, U+304, U+308, U+329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
-    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: italic;
-  font-weight: 500;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSG-OfGZQ6DzNVwd6k.woff2")
-    format("woff2");
-  unicode-range:
-    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
-    U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
-    U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexaFR8amvG547LTdNwPak.woff2")
-    format("woff2");
-  unicode-range:
-    U+100-2AF, U+304, U+308, U+329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
-    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexaFR8aevG547LTdNwA.woff2")
-    format("woff2");
-  unicode-range:
-    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
-    U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
-    U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexU1W8amvG547LTdNwPak.woff2")
-    format("woff2");
-  unicode-range:
-    U+100-2AF, U+304, U+308, U+329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
-    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexU1W8aevG547LTdNwA.woff2")
-    format("woff2");
-  unicode-range:
-    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
-    U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
-    U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexXRW8amvG547LTdNwPak.woff2")
-    format("woff2");
-  unicode-range:
-    U+100-2AF, U+304, U+308, U+329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
-    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexXRW8aevG547LTdNwA.woff2")
-    format("woff2");
-  unicode-range:
-    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
-    U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
-    U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: italic;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSqeSfFJQ6DzNVwd6kWSA.woff2")
-    format("woff2");
-  unicode-range:
-    U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: italic;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSqeSfHZQ6DzNVwd6kWSA.woff2")
-    format("woff2");
-  unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: italic;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSqeSfFpQ6DzNVwd6kWSA.woff2")
-    format("woff2");
-  unicode-range:
-    U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
-    U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: italic;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSqeSfF5Q6DzNVwd6kWSA.woff2")
-    format("woff2");
-  unicode-range:
-    U+100-2AF, U+304, U+308, U+329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
-    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: italic;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSqeSfGZQ6DzNVwd6k.woff2")
-    format("woff2");
-  unicode-range:
-    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
-    U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
-    U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexRNW8aqvG547LTdNwPak.woff2")
-    format("woff2");
-  unicode-range:
-    U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexRNW8aOvG547LTdNwPak.woff2")
-    format("woff2");
-  unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexRNW8aivG547LTdNwPak.woff2")
-    format("woff2");
-  unicode-range:
-    U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
-    U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexRNW8amvG547LTdNwPak.woff2")
-    format("woff2");
-  unicode-range:
-    U+100-2AF, U+304, U+308, U+329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
-    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: Mulish;
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url("https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexRNW8aevG547LTdNwA.woff2")
-    format("woff2");
-  unicode-range:
-    U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308,
-    U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
-    U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: PixelGridS;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2")
-      format("woff2");
-  font-weight: 100;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridS;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2")
-      format("woff2");
-  font-weight: 200;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridS;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2")
-      format("woff2");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridS;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2")
-      format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridS;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2")
-      format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridS;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2")
-      format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridS;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2")
-      format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridS;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2")
-      format("woff2");
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridM;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2")
-      format("woff2");
-  font-weight: 100;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridM;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2")
-      format("woff2");
-  font-weight: 200;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridM;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2")
-      format("woff2");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridM;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2")
-      format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridM;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2")
-      format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridM;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2")
-      format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridM;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2")
-      format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: PixelGridM;
-  src:
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff")
-      format("woff"),
-    url("https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2")
-      format("woff2");
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
 a {
   text-decoration: none;
 }
@@ -1020,7 +602,7 @@ img,
 picture {
   max-width: 100%;
   display: block;
-  font-family: PixelGridM, monospace;
+  font-family: "Pixelify Sans", monospace;
 }
 button,
 input,
@@ -1449,7 +1031,7 @@ body {
   transition: transform 0.1s;
   user-select: none;
   color: rgb(0, 0, 0);
-  font-family: PixelGridS, sans-serif;
+  font-family: "Pixelify Sans", sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.4;
@@ -1863,7 +1445,7 @@ body {
   transition: transform 0.1s;
   user-select: none;
   color: rgb(0, 0, 0);
-  font-family: PixelGridS, sans-serif;
+  font-family: "Pixelify Sans", sans-serif;
   font-weight: 400;
   font-size: 18px;
   line-height: 1.4;
@@ -1900,7 +1482,7 @@ body {
   gap: 12px;
   color: rgb(248, 250, 252);
   text-decoration: none;
-  font-family: PixelGridM;
+  font-family: "Pixelify Sans";
   font-size: 24px;
   transition: color 0.6s;
   margin-top: 1px;
@@ -2179,7 +1761,7 @@ body {
 }
 .cvSoGY {
   color: rgb(4, 45, 77);
-  font-family: PixelGridM;
+  font-family: "Pixelify Sans";
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -2291,7 +1873,7 @@ body {
 }
 .site-logo {
   color: rgb(248, 250, 252);
-  font-family: PixelGridM, monospace;
+  font-family: "Pixelify Sans", monospace;
   font-size: 20px;
 }
 .page-shell {
@@ -2310,7 +1892,7 @@ body {
 .page-hero h1 {
   margin: 8px 0 12px;
   color: rgb(255, 255, 255);
-  font-family: PixelGridM, monospace;
+  font-family: "Pixelify Sans", monospace;
   font-size: clamp(26px, 4vw, 44px);
 }
 .page-hero p {
@@ -2371,4 +1953,614 @@ body {
   .page-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* =========================================================
+   Nexora additions: shared header, lessons, activities,
+   knowledge checks, progress and toasts
+   ========================================================= */
+.page-shell {
+  font-family: Mulish, sans-serif;
+  line-height: 1.6;
+}
+.page-shell .ImIdo {
+  margin-top: 0;
+}
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  text-decoration: none;
+}
+.site-logo img {
+  width: 36px;
+  height: 24px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+.site-logo:hover {
+  color: rgb(250, 204, 21);
+  text-decoration: none;
+}
+.site-header .ai-nav-links {
+  flex: 1;
+  justify-content: center;
+}
+.nav-xp {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 2px solid rgb(161, 98, 7);
+  background: rgb(15, 23, 42);
+  color: rgb(250, 204, 21);
+  font: 700 13px Mulish, sans-serif;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+.nav-xp strong {
+  font: 700 18px "Pixelify Sans", monospace;
+}
+.nav-xp span {
+  color: rgb(203, 213, 225);
+  font-weight: 800;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+.nav-xp:hover {
+  color: rgb(253, 224, 71);
+  text-decoration: none;
+  border-color: rgb(250, 204, 21);
+}
+@media (max-width: 767px) {
+  .site-header {
+    flex-wrap: wrap;
+    padding: 12px 16px;
+  }
+  .site-header .ai-nav-links {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: flex-start;
+  }
+  .site-header .ai-nav-links a {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+}
+.nx-signin-note {
+  padding: 20px 24px;
+  text-align: center;
+}
+.nx-signin-note p {
+  margin: 4px 0 0;
+}
+.nx-rank-line {
+  display: block;
+  margin-top: 4px;
+  color: rgb(203, 213, 225);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+a.ai-badge {
+  text-decoration: none;
+}
+a.ai-badge:hover {
+  border-color: rgb(125, 211, 252);
+  text-decoration: none;
+}
+.ai-badge.is-earned {
+  border-color: rgb(250, 204, 21);
+  color: rgb(250, 204, 21);
+  background: rgb(66, 32, 6);
+}
+.ai-badge.is-earned strong {
+  color: rgb(255, 255, 255);
+}
+.is-complete {
+  color: rgb(163, 230, 53);
+}
+
+/* status pills */
+.nx-status {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid rgb(71, 85, 105);
+  color: rgb(148, 163, 184);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.nx-status.is-started {
+  border-color: rgb(250, 204, 21);
+  color: rgb(250, 204, 21);
+}
+.nx-status.is-passed {
+  border-color: rgb(163, 230, 53);
+  color: rgb(163, 230, 53);
+}
+.quest-item-list .nx-status {
+  margin-left: 6px;
+  font-size: 10px;
+}
+
+/* module & quest pages */
+.nx-crumbs {
+  margin: 0 0 18px;
+  color: rgb(148, 163, 184);
+  font-size: 13px;
+}
+.nx-crumbs a {
+  color: rgb(125, 211, 252);
+}
+.nx-module-hero {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.nx-module-badge {
+  width: 140px;
+  height: 140px;
+  flex-shrink: 0;
+}
+.nx-world-progress {
+  margin-top: 18px;
+  max-width: 520px;
+  color: rgb(203, 213, 225);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+.nx-world-progress .ai-progress-track {
+  margin-top: 8px;
+}
+.nx-lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.nx-lesson-card p + p {
+  margin-top: 12px;
+}
+@media (max-width: 767px) {
+  .nx-module-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nx-lesson-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* lesson pages */
+.nx-lesson {
+  max-width: 880px;
+}
+.nx-meta {
+  margin-top: 14px !important;
+  color: rgb(148, 163, 184) !important;
+  font-size: 14px;
+}
+.nx-panel {
+  border: 2px solid rgb(51, 65, 85);
+  background: rgb(15, 23, 42);
+  box-shadow: rgb(30, 41, 59) 4px 4px;
+  padding: 26px 28px;
+  margin-top: 24px;
+  color: rgb(226, 232, 240);
+  font-size: 17px;
+}
+.nx-panel h2 {
+  margin: 0 0 14px;
+  color: rgb(255, 255, 255);
+  font: 700 26px/1.3 "Pixelify Sans", monospace;
+}
+.nx-panel h4 {
+  margin: 0 0 6px;
+  color: rgb(125, 211, 252);
+  font-size: 16px;
+}
+.nx-panel p,
+.nx-panel li {
+  color: rgb(203, 213, 225);
+}
+.nx-panel li + li {
+  margin-top: 6px;
+}
+.nx-panel a {
+  color: rgb(125, 211, 252);
+  text-decoration: underline;
+}
+.nx-panel strong {
+  color: rgb(255, 255, 255);
+}
+.nx-goals {
+  border-color: rgb(56, 189, 248);
+}
+.nx-callout {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-left: 4px solid rgb(250, 204, 21);
+  background: rgb(30, 41, 59);
+  color: rgb(226, 232, 240);
+}
+.nx-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.nx-cols > div,
+.nx-case {
+  padding: 16px;
+  background: rgb(30, 41, 59);
+  border: 1px solid rgb(51, 65, 85);
+}
+.nx-cols p,
+.nx-case p {
+  margin: 0;
+  font-size: 15px;
+}
+.nx-case + .nx-case {
+  margin-top: 12px;
+}
+.nx-quote {
+  font-style: italic;
+  padding-left: 14px;
+  border-left: 3px solid rgb(71, 85, 105);
+}
+.nx-timeline {
+  list-style: none;
+  padding-left: 0;
+  border-left: 3px solid rgb(56, 189, 248);
+}
+.nx-timeline li {
+  padding-left: 16px;
+}
+.nx-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.nx-table th,
+.nx-table td {
+  padding: 10px;
+  border: 1px solid rgb(51, 65, 85);
+  text-align: left;
+  vertical-align: top;
+  color: rgb(203, 213, 225);
+}
+.nx-table th {
+  background: rgb(30, 41, 59);
+  color: rgb(255, 255, 255);
+}
+.nx-terms {
+  display: grid;
+  grid-template-columns: minmax(140px, 220px) 1fr;
+  gap: 10px 18px;
+  margin: 0;
+}
+.nx-terms dt {
+  color: rgb(250, 204, 21);
+  font-weight: 800;
+}
+.nx-terms dd {
+  margin: 0;
+  color: rgb(203, 213, 225);
+}
+@media (max-width: 600px) {
+  .nx-panel {
+    padding: 20px;
+  }
+  .nx-terms {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .nx-terms dd {
+    margin-bottom: 10px;
+  }
+}
+
+/* activity */
+.nx-activity {
+  border-color: rgb(168, 85, 247);
+}
+.nx-sort {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
+.nx-sort li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 14px;
+  align-items: center;
+  padding: 12px 14px;
+  background: rgb(30, 41, 59);
+  border: 2px solid rgb(51, 65, 85);
+}
+.nx-sort li + li {
+  margin-top: 10px;
+}
+.nx-sort select {
+  min-width: 190px;
+  padding: 8px 10px;
+  background: rgb(2, 6, 23);
+  color: rgb(248, 250, 252);
+  border: 2px solid rgb(71, 85, 105);
+  font-size: 14px;
+}
+.nx-sort small {
+  grid-column: 1 / -1;
+  font-size: 13px;
+}
+.nx-sort li.is-right {
+  border-color: rgb(163, 230, 53);
+}
+.nx-sort li.is-right small {
+  color: rgb(163, 230, 53);
+}
+.nx-sort li.is-wrong {
+  border-color: rgb(248, 113, 113);
+}
+.nx-sort li.is-wrong small {
+  color: rgb(248, 113, 113);
+}
+@media (max-width: 600px) {
+  .nx-sort li {
+    grid-template-columns: 1fr;
+  }
+  .nx-sort select {
+    width: 100%;
+  }
+}
+
+/* knowledge check */
+.nx-quiz {
+  border-color: rgb(250, 204, 21);
+}
+.nx-question {
+  margin: 18px 0 0;
+  padding: 16px 18px;
+  border: 2px solid rgb(51, 65, 85);
+  background: rgb(30, 41, 59);
+}
+.nx-question legend {
+  float: left;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 0;
+  color: rgb(255, 255, 255);
+  font-weight: 800;
+  font-size: 17px;
+}
+.nx-question legend span {
+  color: rgb(250, 204, 21);
+}
+.nx-question label {
+  clear: both;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 10px;
+  margin-top: 4px;
+  color: rgb(203, 213, 225);
+  font-size: 15px;
+  cursor: pointer;
+}
+.nx-question label:hover {
+  background: rgb(51, 65, 85);
+}
+.nx-question input {
+  margin-top: 5px;
+  accent-color: rgb(250, 204, 21);
+}
+.nx-question.is-right {
+  border-color: rgb(163, 230, 53);
+}
+.nx-question.is-wrong {
+  border-color: rgb(248, 113, 113);
+}
+.nx-explain {
+  clear: both;
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  background: rgb(2, 6, 23);
+  font-size: 14px;
+}
+.is-right .nx-explain strong {
+  color: rgb(163, 230, 53);
+}
+.is-wrong .nx-explain strong {
+  color: rgb(248, 113, 113);
+}
+.nx-quiz .ai-card-button,
+.nx-activity .ai-card-button {
+  cursor: pointer;
+}
+.nx-secondary {
+  background: rgb(51, 65, 85);
+  color: rgb(248, 250, 252);
+  box-shadow: rgb(15, 23, 42) 0px 4px;
+}
+.nx-secondary:hover {
+  background: rgb(71, 85, 105);
+  color: rgb(255, 255, 255);
+}
+.nx-feedback {
+  min-height: 1.6em;
+  margin: 14px 0 0;
+  font-weight: 800;
+}
+.nx-feedback.is-good {
+  color: rgb(163, 230, 53) !important;
+}
+.nx-feedback.is-warn {
+  color: rgb(250, 204, 21) !important;
+}
+.nx-sources ul {
+  font-size: 14px;
+}
+.nx-sources a {
+  text-decoration: none;
+}
+.nx-lesson-nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+.nx-lesson-nav .ai-card-button {
+  margin-top: 0;
+}
+
+/* achievements */
+.nx-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.nx-stat strong {
+  display: block;
+  color: rgb(250, 204, 21);
+  font: 700 30px/1.2 "Pixelify Sans", monospace;
+}
+.nx-stat span {
+  color: rgb(148, 163, 184);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.nx-ranks {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: rgb(148, 163, 184);
+  font-size: 13px;
+}
+.nx-badge-card .achievement-badge-image {
+  filter: grayscale(1) brightness(0.55);
+  transition: filter 0.4s;
+}
+.nx-badge-card.is-earned .achievement-badge-image {
+  filter: none;
+}
+.nx-badge-card .ai-progress-track {
+  margin-top: 14px;
+}
+.nx-badge-card .achievement-status {
+  background: rgb(51, 65, 85);
+  color: rgb(203, 213, 225);
+}
+.nx-badge-card.is-earned {
+  border-color: rgb(250, 204, 21);
+}
+.nx-badge-card.is-earned .achievement-status {
+  background: rgb(250, 204, 21);
+  color: rgb(2, 6, 23);
+}
+.nx-badge-link {
+  display: block;
+  margin-top: 14px;
+  font-size: 14px;
+}
+.nx-quest-log {
+  margin-bottom: 20px;
+}
+@media (max-width: 767px) {
+  .nx-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* sources */
+.nx-reference-list {
+  margin: 0;
+  padding-left: 22px;
+  color: rgb(203, 213, 225);
+}
+.nx-reference-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgb(30, 41, 59);
+  scroll-margin-top: 90px;
+}
+.nx-reference-list li:target {
+  background: rgb(30, 41, 59);
+}
+.nx-reference-list p {
+  margin: 0 0 4px;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+.nx-reference-list a {
+  color: rgb(125, 211, 252);
+  word-break: break-all;
+}
+.nx-reference-list small {
+  color: rgb(148, 163, 184);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+.nx-credits {
+  margin-top: 24px;
+}
+
+/* footer on subpages */
+.page-shell > .ai-footer {
+  margin-top: 40px;
+}
+
+/* toasts */
+.nx-toasts {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+.nx-toast {
+  padding: 12px 16px;
+  background: rgb(15, 23, 42);
+  border: 2px solid rgb(56, 189, 248);
+  box-shadow: rgb(2, 6, 23) 4px 4px;
+  color: rgb(255, 255, 255);
+  font: 700 16px "Pixelify Sans", monospace;
+  animation: nx-pop 0.3s ease-out;
+  transition:
+    opacity 0.4s,
+    transform 0.4s;
+}
+.nx-toast-xp {
+  border-color: rgb(250, 204, 21);
+  color: rgb(250, 204, 21);
+}
+.nx-toast-badge {
+  border-color: rgb(163, 230, 53);
+  color: rgb(163, 230, 53);
+}
+.nx-toast-out {
+  opacity: 0;
+  transform: translateY(10px);
+}
+@keyframes nx-pop {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+[hidden] {
+  display: none !important;
 }
