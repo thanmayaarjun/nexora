@@ -20,11 +20,11 @@ from content import LESSONS as CONTENT
 
 WORLDS = [
     dict(id=1, name="AI Foundations", tagline="What AI actually is, and how a machine can learn from examples.",
-         cover="world1-cover.jpeg", cover_alt="A robot hand and a human hand reaching toward glowing AI letters", badge_img="badge-world1.png"),
+         cover="world1-cover.jpeg", cover_alt="A robot hand and a human hand reaching toward glowing AI letters"),
     dict(id=2, name="The AI Toolbox", tagline="Chatbots, prompts, and using AI for school without getting burned.",
-         cover="world2-cover.jpeg", cover_alt="A laptop screen showing a chatbot asking “What can I help with?”", badge_img="badge-world2.png"),
+         cover="world2-cover.jpeg", cover_alt="A laptop screen showing a chatbot asking “What can I help with?”"),
     dict(id=3, name="The Ethics Dimension", tagline="Bias, privacy, cheating, and who gets to make the rules.",
-         cover="world3-cover.jpeg", cover_alt="A glowing network of dots and lines shaped like a brain on a pedestal", badge_img="badge-world3.png"),
+         cover="world3-cover.jpeg", cover_alt="A glowing network of dots and lines shaped like a brain on a pedestal"),
 ]
 for w in WORLDS:
     w["module_title"] = next(m["title"] for m in DATA["modules"] if m["num"] == w["id"])
@@ -242,7 +242,6 @@ def build_module(w):
     <main class="page-content">
       <p class="nx-crumbs"><a href="{prefix}quest.html">Quest</a> / World {w['id']}</p>
       <section class="page-hero nx-module-hero">
-        <img class="nx-module-badge" src="{prefix}assets/images/{w['badge_img']}" width="140" height="140" alt="{esc(w['name'])} badge" />
         <div>
           <p class="ai-eyebrow">WORLD {w['id']}: {esc(w['name']).upper()} • 4 LESSONS • 100 XP</p>
           <h1>{esc(w['module_title'])}</h1>
@@ -316,7 +315,6 @@ def build_quest():
 def build_achievements():
     badges = "\n".join(f"""        <article class="achievement-card nx-badge-card" data-badge="{w['id']}">
           <p class="ai-eyebrow">BADGE 0{w['id']}</p>
-          <img class="achievement-badge-image" src="assets/images/{w['badge_img']}" width="220" height="220" alt="{esc(w['name'])} badge" />
           <h3>World {w['id']}: {esc(w['name'])}</h3>
           <p>Pass the quiz in all four lessons of {esc(w['module_title'])}.</p>
           <div class="ai-progress-track" data-world-bar="{w['id']}"><div style="width: 0%"></div></div>
