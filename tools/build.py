@@ -395,14 +395,6 @@ def build_sources():
       </section>
 
       <section class="source-card nx-source-group">
-        <h3>Project documents (PDF)</h3>
-        <ul class="nx-reference-list">
-          <li><a href="docs/resources-and-ai-reflection.pdf">Resources and AI Reflection</a>: our tech stack, full Works Cited, and how we used AI to build Nexora (4 pages).</li>
-          <li><a href="docs/student-copyright-checklist.pdf">Student Copyright Checklist</a>: every image, font and piece of content, with its source and permission (2 pages).</li>
-        </ul>
-      </section>
-
-      <section class="source-card nx-source-group">
         <h3>Works Cited</h3>
         <ul class="nx-reference-list nx-mla">
 {works}
@@ -424,8 +416,8 @@ def build_sources():
           <li><strong>Plain JavaScript</strong> (no frameworks or libraries): quizzes with instant feedback, activities, XP, ranks and badges.</li>
           <li><strong>Browser localStorage</strong>: saves progress on your own device. No accounts, cookies or tracking.</li>
           <li><strong>Inline SVG</strong>: the lesson diagrams, with text descriptions for screen readers.</li>
-          <li><strong>Python 3</strong>: a small script in the “tools” folder that builds the lesson pages from one content file.</li>
           <li><strong>Git and GitHub</strong>: version control.</li>
+          <li><strong>Vercel</strong>: hosts the live website.</li>
         </ul>
       </section>
 
