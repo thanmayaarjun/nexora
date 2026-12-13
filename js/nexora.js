@@ -5,10 +5,10 @@
 (function () {
   "use strict";
 
-  var STORAGE_KEY = "nexora-progress-v1";
-  var QUIZ_XP = 20; // passing a lesson's knowledge check
-  var ACTIVITY_XP = 5; // finishing a lesson's activity
-  var PASS_MARK = 7; // out of 10
+  var STORAGE_KEY = "nexora-progress-v2";
+  var QUIZ_XP = 25; // passing a lesson's quiz
+  var ACTIVITY_XP = 0; // lessons no longer have a separate activity
+  var PASS_RATIO = 0.7; // share of questions needed to pass (3 out of 4)
 
   var WORLDS = [
     {
@@ -248,10 +248,10 @@
         var s = data.lessons[l[0]];
         document.querySelectorAll('[data-lesson-status="' + l[0] + '"]').forEach(function (el) {
           if (s && s.passed) {
-            el.textContent = "✓ Passed (" + s.best + "/10)";
+            el.textContent = "✓ Passed (" + s.best + "/" + (s.total || 4) + ")";
             el.className = "nx-status is-passed";
           } else if (s && (s.best > 0 || s.activity)) {
-            el.textContent = s.best > 0 ? "Best so far: " + s.best + "/10" : "In progress";
+            el.textContent = s.best > 0 ? "Best so far: " + s.best + "/" + (s.total || 4) : "In progress";
             el.className = "nx-status is-started";
           } else {
             el.textContent = "Not started";
@@ -322,7 +322,7 @@
     var data = load();
     var state = data.lessons[lessonId];
     if (state && state.passed) {
-      result.textContent = "You've already passed this one (best score " + state.best + "/10). You can take it again if you want.";
+      result.textContent = "You've already passed this one (best score " + state.best + "/" + (state.total || 4) + "). You can take it again if you want.";
       result.className = "nx-feedback is-good";
     }
 
@@ -359,11 +359,14 @@
       var before = snapshot(d);
       var s = lessonState(d, lessonId);
       s.best = Math.max(s.best, score);
-      var passed = score >= PASS_MARK;
+      var total = questions.length;
+      var needed = Math.ceil(total * PASS_RATIO);
+      s.total = total;
+      var passed = score >= needed;
       if (passed) s.passed = true;
       result.textContent = passed
-        ? "You got " + score + " out of 10. You passed."
-        : "You got " + score + " out of 10, and you need " + PASS_MARK + " to pass. Read the explanations under the questions you missed, then try again.";
+        ? "You got " + score + " out of " + total + ". You passed."
+        : "You got " + score + " out of " + total + ", and you need " + needed + " to pass. Check the answers under the questions you missed, then try again.";
       result.className = "nx-feedback " + (passed ? "is-good" : "is-warn");
       form.querySelector("[type=submit]").hidden = true;
       retry.hidden = false;

@@ -2564,3 +2564,10 @@ a.ai-badge:hover {
 [hidden] {
   display: none !important;
 }
+
+/* Lesson reading text */
+.nx-based-on{font-style:italic;opacity:.85;margin-top:.5rem}
+.nx-reading p{line-height:1.7;margin:0 0 1rem}
+.nx-reading p:last-child{margin-bottom:0}
+.nx-source-group h3{margin-top:0}
+.nx-source-group li{margin-bottom:.9rem;line-height:1.55}

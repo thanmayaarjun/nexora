@@ -25,179 +25,52 @@
       </a>
     </header>
     <main class="page-content nx-lesson" data-lesson="3-2">
-      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-3.html">World 3: The Ethics Dimension</a> / Quest 2</p>
+      <p class="nx-crumbs"><a href="../../quest.html">Quest</a> / <a href="../module-world-3.html">Module 3: Ethics, Safety, and the Future of AI</a> / Lesson 3.2</p>
       <section class="page-hero">
-        <p class="ai-eyebrow">WORLD 3 • QUEST 2</p>
+        <p class="ai-eyebrow">WORLD 3 • LESSON 3.2</p>
         <h1>Understanding AI Bias</h1>
-        <p>AI learns from data that people made, and people aren&#x27;t always fair. This quest looks at how bias gets into AI and what people do about it.</p>
-        <p class="nx-meta">About 18 minutes, up to 25 XP. <span data-lesson-status="3-2" class="nx-status">Not started</span></p>
+        <p class="nx-based-on">Based on NIST – Towards a Standard for Identifying and Managing Bias in AI &amp; Algorithmic Justice League – Research &amp; Impact</p>
+        <p class="nx-meta">Pass the quiz to earn 25 XP. <span data-lesson-status="3-2" class="nx-status">Not started</span></p>
       </section>
 
-      <section class="nx-panel nx-goals">
-        <h2>What you'll learn</h2>
-        <ul>
-          <li>Explain where AI bias comes from</li>
-          <li>Describe real cases where AI systems were biased</li>
-          <li>Suggest ways to make an AI system fairer</li>
-        </ul>
-      </section>
-
-      <section class="nx-panel">
-        <h2>What is AI bias?</h2>
-<p>AI bias is when a system keeps treating certain people or groups unfairly. Maybe it's less accurate for darker skin tones, or it keeps picking men over women. Hardly anyone programs this in on purpose. It usually sneaks in through the data or through choices the builders made without thinking them through.</p>
-      </section>
-      <section class="nx-panel">
-        <h2>Where it comes from</h2>
-<p>The most common cause is data that doesn't represent everyone. If one group barely shows up in the training data, the model won't learn much about them. Data can also carry old unfairness forward: if a company mostly hired men for ten years and you train a model on those hiring decisions, it'll learn to prefer men.</p>
-<p>Sometimes a piece of data looks neutral but isn't. In some cities, a ZIP code says a lot about someone's race, so a model using ZIP codes can end up treating people differently by race without ever being told anyone's race. That's called a proxy variable. Bias can also come from the people labeling the data, or from using a system somewhere it was never tested (a skin-cancer app tested only on light skin, say).</p>
-      </section>
-      <section class="nx-panel">
-        <h2>Three real cases</h2>
-<div class="nx-case"><h4>Gender Shades (2018)</h4><p>Joy Buolamwini and Timnit Gebru tested face-analysis products from big tech companies. When the systems tried to guess gender, they got it wrong up to 34.7% of the time for darker-skinned women. For lighter-skinned men, the error rate was 0.8% at most. The datasets these systems were built and tested on had far fewer darker-skinned faces.</p></div>
-<div class="nx-case"><h4>A hiring tool (reported 2018)</h4><p>Reuters reported that Amazon dropped an experimental tool for screening résumés after finding it marked down résumés that included the word "women's" (as in "women's chess club captain"). It had learned from ten years of résumés sent to the company, most of them from men.</p></div>
-<div class="nx-case"><h4>Hospital risk scores (2019)</h4><p>A study in <em>Science</em> looked at an algorithm hospitals used to decide which patients got extra care. It used how much money had been spent on a patient's health care as a stand-in for how sick they were. Less money had historically been spent on Black patients who were just as sick, so the algorithm said they were healthier than they really were.</p></div>
-      </section>
-      <section class="nx-panel">
-        <h2>Making AI fairer</h2>
-<p>There's no single fix, but a few things help a lot. Collect data that covers everyone the system will be used on, and write down where it came from. Test how well the system works for each group separately, both before it launches and after. Get people with different backgrounds involved in building and testing it, since they'll notice different problems. For big decisions, keep a person involved and give people a way to appeal. NIST's AI Risk Management Framework lists being "fair with harmful bias managed" as one of the things that make an AI system trustworthy.</p>
-<div class="nx-callout">Try this: ask an image generator for "a scientist," "a nurse" or "a CEO" a few times each. Look at who shows up, and who doesn't.</div>
-      </section>
-
-      <section class="nx-panel">
-        <h2>Words to know</h2>
-        <dl class="nx-terms">
-          <dt>AI bias</dt><dd>When an AI system keeps producing unfair results for certain people or groups.</dd>
-          <dt>Proxy variable</dt><dd>A piece of data that indirectly stands in for something sensitive, like race.</dd>
-          <dt>Representative data</dt><dd>Data that fairly covers all the groups a system will be used on.</dd>
-        </dl>
-      </section>
-
-      <section class="nx-panel nx-activity" aria-labelledby="activity-title">
-        <p class="ai-eyebrow">ACTIVITY (+5 XP)</p>
-        <h2 id="activity-title">Where did the bias come from?</h2>
-        <p>What&#x27;s the main source of bias in each case?</p>
-        <form data-activity>
-          <ul class="nx-sort">
-          <li data-answer="data" data-why="Other accents barely showed up in training.">
-            <span class="nx-sort-text">A speech recognizer trained mostly on one accent has trouble with others.</span>
-            <select aria-label="Category for: A speech recognizer trained mostly on one accent has trouble with others."><option value="">Choose…</option><option value="data">Data that leaves people out</option><option value="history">Unfair history in the data</option><option value="proxy">Proxy variable</option><option value="deploy">Used where it wasn&#x27;t tested</option></select>
-            <small data-item-note></small>
-          </li>
-          <li data-answer="history" data-why="It&#x27;s copying past decisions.">
-            <span class="nx-sort-text">A hiring model trained on 10 years of mostly-male hires prefers men.</span>
-            <select aria-label="Category for: A hiring model trained on 10 years of mostly-male hires prefers men."><option value="">Choose…</option><option value="data">Data that leaves people out</option><option value="history">Unfair history in the data</option><option value="proxy">Proxy variable</option><option value="deploy">Used where it wasn&#x27;t tested</option></select>
-            <small data-item-note></small>
-          </li>
-          <li data-answer="proxy" data-why="ZIP code is standing in for race.">
-            <span class="nx-sort-text">A loan model uses ZIP code, which closely tracks race in some cities.</span>
-            <select aria-label="Category for: A loan model uses ZIP code, which closely tracks race in some cities."><option value="">Choose…</option><option value="data">Data that leaves people out</option><option value="history">Unfair history in the data</option><option value="proxy">Proxy variable</option><option value="deploy">Used where it wasn&#x27;t tested</option></select>
-            <small data-item-note></small>
-          </li>
-          <li data-answer="deploy" data-why="It&#x27;s being used on people it was never tested on.">
-            <span class="nx-sort-text">A skin-check app tested in one country gets released worldwide.</span>
-            <select aria-label="Category for: A skin-check app tested in one country gets released worldwide."><option value="">Choose…</option><option value="data">Data that leaves people out</option><option value="history">Unfair history in the data</option><option value="proxy">Proxy variable</option><option value="deploy">Used where it wasn&#x27;t tested</option></select>
-            <small data-item-note></small>
-          </li>
-          <li data-answer="proxy" data-why="Spending stood in for need, and spending was unequal.">
-            <span class="nx-sort-text">A health algorithm uses past spending to estimate how sick someone is.</span>
-            <select aria-label="Category for: A health algorithm uses past spending to estimate how sick someone is."><option value="">Choose…</option><option value="data">Data that leaves people out</option><option value="history">Unfair history in the data</option><option value="proxy">Proxy variable</option><option value="deploy">Used where it wasn&#x27;t tested</option></select>
-            <small data-item-note></small>
-          </li>
-          <li data-answer="data" data-why="Some people are missing from the data.">
-            <span class="nx-sort-text">A face dataset has far fewer darker-skinned faces.</span>
-            <select aria-label="Category for: A face dataset has far fewer darker-skinned faces."><option value="">Choose…</option><option value="data">Data that leaves people out</option><option value="history">Unfair history in the data</option><option value="proxy">Proxy variable</option><option value="deploy">Used where it wasn&#x27;t tested</option></select>
-            <small data-item-note></small>
-          </li>
-          </ul>
-          <button type="submit" class="ai-card-button">Check my answers</button>
-          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
-        </form>
+      <section class="nx-panel nx-reading">
+        <p>Although computers are often thought to be perfectly impartial (as they use maths to make decisions), AI can learn to discriminate, creating what is known as AI bias. If AI is trained using data produced by people and this data excludes particular sections of society (for example) or includes discriminatory information, then the AI will replicate these biases. For instance, some face recognition software was found to recognise light skinned faces well, but performed much less well when analysing dark skinned faces. Again, this was due to unbalanced training data.</p>
+        <p>As mentioned above, AI bias can also result from the way people develop, evaluate and deploy AI. Various standard setting bodies (such as NIST – National Institute of Standards and Technology) assist in helping to detect AI bias. They do this by evaluating AI systems with a wide range of people, using more representative data for AI training and continuing to involve people to identify and avoid discriminatory decisions made by AI. Recognising AI bias encourages us to challenge AI outputs, rather than blindly accepting that computers always deliver impartial results.</p>
       </section>
 
       <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
-        <p class="ai-eyebrow">KNOWLEDGE CHECK (+20 XP)</p>
-        <h2 id="quiz-title">Check what you learned</h2>
-        <p>There are 10 questions. Get at least 7 right to pass. If you don't pass, read the explanations and try again; you can retake it as often as you want.</p>
-        <form data-quiz>
-          <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>1.</span> What is AI bias?</legend>
-              <label><input type="radio" name="q1" value="A" required /> <span>Preferring one programming language</span></label>
-              <label><input type="radio" name="q1" value="B" required /> <span>When a system keeps producing unfair results for certain groups</span></label>
-              <label><input type="radio" name="q1" value="C" required /> <span>A computer running slowly</span></label>
-              <label><input type="radio" name="q1" value="D" required /> <span>An AI&#x27;s favorite color</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. It&#x27;s about unfair outcomes for some people.</p>
-          </fieldset>
+        <p class="ai-eyebrow">QUIZ (+25 XP)</p>
+        <h2 id="quiz-title">Lesson 3.2 Quiz</h2>
+        <form data-quiz data-total="4">
           <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>2.</span> How does bias usually get into an AI system?</legend>
-              <label><input type="radio" name="q2" value="A" required /> <span>Through the data and the builders&#x27; choices</span></label>
-              <label><input type="radio" name="q2" value="B" required /> <span>Through the power supply</span></label>
-              <label><input type="radio" name="q2" value="C" required /> <span>Programmers always add it on purpose</span></label>
-              <label><input type="radio" name="q2" value="D" required /> <span>It can&#x27;t happen</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. It&#x27;s rarely deliberate.</p>
-          </fieldset>
-          <fieldset class="nx-question" data-question data-answer="D">
-            <legend><span>3.</span> The Gender Shades study found face-analysis systems were least accurate for...</legend>
-              <label><input type="radio" name="q3" value="A" required /> <span>lighter-skinned men</span></label>
-              <label><input type="radio" name="q3" value="B" required /> <span>people wearing hats</span></label>
-              <label><input type="radio" name="q3" value="C" required /> <span>children&#x27;s drawings</span></label>
-              <label><input type="radio" name="q3" value="D" required /> <span>darker-skinned women</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Error rates went as high as 34.7% for darker-skinned women.</p>
-          </fieldset>
-          <fieldset class="nx-question" data-question data-answer="C">
-            <legend><span>4.</span> Why did the hiring tool Reuters reported on prefer men?</legend>
-              <label><input type="radio" name="q4" value="A" required /> <span>It was told to</span></label>
-              <label><input type="radio" name="q4" value="B" required /> <span>Men typed faster</span></label>
-              <label><input type="radio" name="q4" value="C" required /> <span>It learned from years of résumés, mostly from men</span></label>
-              <label><input type="radio" name="q4" value="D" required /> <span>It was random</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. It picked up the pattern in its training data.</p>
+            <legend><span>1.</span> Where does AI bias usually come from?</legend>
+              <label><input type="radio" name="q1" value="A" required /> <span>A. Unbalanced training data or unfair patterns created by humans</span></label>
+              <label><input type="radio" name="q1" value="B" required /> <span>B. Computer screens getting dusty</span></label>
+              <label><input type="radio" name="q1" value="C" required /> <span>C. Wi-Fi signals moving too fast</span></label>
+              <label><input type="radio" name="q1" value="D" required /> <span>D. Computers feeling angry at users</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>The answer is A.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>5.</span> In the 2019 Science study, what did the algorithm use as a stand-in for how sick patients were?</legend>
-              <label><input type="radio" name="q5" value="A" required /> <span>Height</span></label>
-              <label><input type="radio" name="q5" value="B" required /> <span>How much had been spent on their health care</span></label>
-              <label><input type="radio" name="q5" value="C" required /> <span>Favorite food</span></label>
-              <label><input type="radio" name="q5" value="D" required /> <span>Shoe size</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Spending reflected unequal access to care, not how sick people actually were.</p>
-          </fieldset>
-          <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>6.</span> What is a proxy variable?</legend>
-              <label><input type="radio" name="q6" value="A" required /> <span>A piece of data that indirectly stands in for something sensitive</span></label>
-              <label><input type="radio" name="q6" value="B" required /> <span>A backup server</span></label>
-              <label><input type="radio" name="q6" value="C" required /> <span>A type of password</span></label>
-              <label><input type="radio" name="q6" value="D" required /> <span>The AI&#x27;s name</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. ZIP code standing in for race is a common example.</p>
-          </fieldset>
-          <fieldset class="nx-question" data-question data-answer="D">
-            <legend><span>7.</span> Which of these helps reduce AI bias?</legend>
-              <label><input type="radio" name="q7" value="A" required /> <span>Using less data</span></label>
-              <label><input type="radio" name="q7" value="B" required /> <span>Hiding the results</span></label>
-              <label><input type="radio" name="q7" value="C" required /> <span>Taking people out of the process completely</span></label>
-              <label><input type="radio" name="q7" value="D" required /> <span>Testing how well it works for each group separately</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: D. Testing group by group shows gaps that an overall average hides.</p>
-          </fieldset>
-          <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>8.</span> Using a system somewhere it was never tested can cause...</legend>
-              <label><input type="radio" name="q8" value="A" required /> <span>deployment bias</span></label>
-              <label><input type="radio" name="q8" value="B" required /> <span>faster results</span></label>
-              <label><input type="radio" name="q8" value="C" required /> <span>better accuracy</span></label>
-              <label><input type="radio" name="q8" value="D" required /> <span>no problems at all</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: A. A system that works in one place can fail in another.</p>
-          </fieldset>
-          <fieldset class="nx-question" data-question data-answer="C">
-            <legend><span>9.</span> NIST&#x27;s AI Risk Management Framework says trustworthy AI should be...</legend>
-              <label><input type="radio" name="q9" value="A" required /> <span>expensive</span></label>
-              <label><input type="radio" name="q9" value="B" required /> <span>secret</span></label>
-              <label><input type="radio" name="q9" value="C" required /> <span>fair, with harmful bias managed</span></label>
-              <label><input type="radio" name="q9" value="D" required /> <span>fully automated</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: C. Fairness is on its list of trustworthy characteristics.</p>
+            <legend><span>2.</span> What did researchers at the Algorithmic Justice League discover about some facial-recognition systems?</legend>
+              <label><input type="radio" name="q2" value="A" required /> <span>A. They worked equally well on every single person on Earth</span></label>
+              <label><input type="radio" name="q2" value="B" required /> <span>B. They made more mistakes on darker-skinned faces because the training data lacked diversity</span></label>
+              <label><input type="radio" name="q2" value="C" required /> <span>C. They could only recognize cartoon characters</span></label>
+              <label><input type="radio" name="q2" value="D" required /> <span>D. They worked without cameras</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>10.</span> Why get people with different backgrounds involved in building AI?</legend>
-              <label><input type="radio" name="q10" value="A" required /> <span>It slows things down</span></label>
-              <label><input type="radio" name="q10" value="B" required /> <span>They can catch problems other people miss</span></label>
-              <label><input type="radio" name="q10" value="C" required /> <span>It doesn&#x27;t help</span></label>
-              <label><input type="radio" name="q10" value="D" required /> <span>It makes the AI bigger</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: B. Different people notice different things.</p>
+            <legend><span>3.</span> How can engineers reduce bias in AI systems, according to NIST guidelines?</legend>
+              <label><input type="radio" name="q3" value="A" required /> <span>A. By never testing the AI before releasing it</span></label>
+              <label><input type="radio" name="q3" value="B" required /> <span>B. By using balanced, representative data and testing AI carefully across diverse groups</span></label>
+              <label><input type="radio" name="q3" value="C" required /> <span>C. By hiding errors from users</span></label>
+              <label><input type="radio" name="q3" value="D" required /> <span>D. By turning off human oversight</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+          </fieldset>
+          <fieldset class="nx-question" data-question data-answer="F">
+            <legend><span>4.</span> True or False: Because AI uses math and code, it is impossible for AI to ever be biased.</legend>
+              <label><input type="radio" name="q4" value="T" required /> <span>True</span></label>
+              <label><input type="radio" name="q4" value="F" required /> <span>False</span></label>
+            <p class="nx-explain" data-explain hidden><strong></strong>Answer: False - AI learns from human data and choices, so it can repeat human biases.</p>
           </fieldset>
           <button type="submit" class="ai-card-button">Submit answers</button>
           <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
@@ -205,19 +78,9 @@
         </form>
       </section>
 
-      <section class="nx-panel nx-sources">
-        <h2>Sources</h2>
-        <ul>
-          <li><a href="../../sources.html#buolamwini-2018">Buolamwini, J., &amp; Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. <em>Proceedings of Machine Learning Research, 81</em>, 77–91.</a></li>
-          <li><a href="../../sources.html#dastin-2018">Dastin, J. (2018, October 10). Amazon scraps secret AI recruiting tool that showed bias against women. <em>Reuters</em>.</a></li>
-          <li><a href="../../sources.html#obermeyer-2019">Obermeyer, Z., Powers, B., Vogeli, C., &amp; Mullainathan, S. (2019). Dissecting racial bias in an algorithm used to manage the health of populations. <em>Science, 366</em>(6464), 447–453.</a></li>
-          <li><a href="../../sources.html#nist-rmf">National Institute of Standards and Technology. (2023). <em>Artificial intelligence risk management framework (AI RMF 1.0)</em> (NIST AI 100-1). U.S. Department of Commerce.</a></li>
-        </ul>
-      </section>
-
-      <nav class="nx-lesson-nav" aria-label="Quest navigation">
+      <nav class="nx-lesson-nav" aria-label="Lesson navigation">
         <a class="ai-card-button nx-secondary" href="../module-world-3.html">← Back to World 3</a>
-        <a class="ai-card-button" href="../../modules/world3/quest-world3-3.html">Next quest →</a>
+        <a class="ai-card-button" href="../../modules/world3/quest-world3-3.html">Next lesson →</a>
       </nav>
     </main>
     <footer class="ai-footer">
