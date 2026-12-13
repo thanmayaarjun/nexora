@@ -2571,3 +2571,6 @@ a.ai-badge:hover {
 .nx-reading p:last-child{margin-bottom:0}
 .nx-source-group h3{margin-top:0}
 .nx-source-group li{margin-bottom:.9rem;line-height:1.55}
+.nx-mla{list-style:none;padding-left:0}
+.nx-mla li{padding-left:2.5rem;text-indent:-2.5rem;overflow-wrap:anywhere}
+.nx-cite-tag{display:inline-block;text-indent:0;margin-left:.4rem;padding:0 .45rem;font-size:.75rem;border:1px solid currentColor;border-radius:3px;opacity:.7;white-space:nowrap}
