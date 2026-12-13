@@ -1,0 +1,20 @@
+@page { size: Letter; margin: 0.75in; }
+body { font-family: "Mulish", Arial, sans-serif; font-size: 10pt; line-height: 1.38; color: #111; }
+@font-face { font-family: "Mulish"; src: url("../assets/fonts/mulish.woff2") format("woff2"); font-weight: 200 1000; }
+@font-face { font-family: "Mulish"; font-style: italic; src: url("../assets/fonts/mulish-italic.woff2") format("woff2"); font-weight: 200 1000; }
+h1 { font-size: 20pt; margin: 0 0 2pt; }
+.sub { color: #555; margin: 0 0 14pt; }
+h2 { font-size: 13pt; margin: 12pt 0 5pt; border-bottom: 1.5pt solid #6d28d9; padding-bottom: 2pt; break-after: avoid; }
+h3 { font-size: 11pt; margin: 10pt 0 3pt; break-after: avoid; }
+p, li { margin: 0 0 5pt; }
+ul { padding-left: 16pt; margin: 0 0 6pt; }
+table { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 4pt 0 8pt; }
+th, td { border: 0.75pt solid #999; padding: 4pt 5pt; text-align: left; vertical-align: top; }
+th { background: #ede9fe; }
+tr { break-inside: avoid; }
+table.keep { break-inside: avoid; }
+.mla p { padding-left: 0.5in; text-indent: -0.5in; }
+.box { border: 1pt solid #6d28d9; background: #f5f3ff; padding: 6pt 8pt; margin: 6pt 0; }
+.check { font-size: 12pt; }
+a { color: #4c1d95; }
+.mla p { margin-bottom: 3pt; }

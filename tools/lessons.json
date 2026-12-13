@@ -1,0 +1,646 @@
+{
+ "modules": [
+  {
+   "num": 1,
+   "title": "Module 1: Foundations of Artificial Intelligence"
+  },
+  {
+   "num": 2,
+   "title": "Module 2: Using AI Tools Smartly and Safely"
+  },
+  {
+   "num": 3,
+   "title": "Module 3: Ethics, Safety, and the Future of AI"
+  }
+ ],
+ "lessons": [
+  {
+   "num": "1.1",
+   "title": "What Exactly Is Artificial Intelligence?",
+   "heading": "Lesson 1.1: What Exactly Is Artificial Intelligence?",
+   "based_on": "Based on IBM and the Stanford AI Index Report",
+   "paragraphs": [
+    "Many computer programmes are based on a set of instructions, which are written by a ‘programmer’. Computers then perform these instructions in exactly the same way each time. Problems can occur if something happens which wasn’t anticipated by the programmer as computers are unable to solve problems for themselves.",
+    "Artificial Intelligence (AI) does things differently. Machines use AI to perform activities which would usually require people to use their minds: for example, analysing speech, identifying faces in pictures, and suggesting new videos to watch. Alongside setting out specific rules (as with conventional computer programmes), advanced AI analyses vast amounts of information (known as data) to recognise trends and make intelligent assumptions. According to Stanford’s AI Index Report, AI has made significant advances in recent years helped by computers becoming both much quicker and having access to vastly increased volumes of data to analyse."
+   ],
+   "quiz_heading": "Lesson 1.1 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "How is AI different from a regular computer program?",
+     "options": [
+      "Regular programs use electricity, and AI does not",
+      "AI learns patterns from examples instead of only following strict, step-by-step rules",
+      "AI never needs data or a computer to work",
+      "Regular programs can think like humans"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "Which of these is an everyday example of AI?",
+     "options": [
+      "Turning on a bedroom lamp with a wall switch",
+      "Your phone unlocking when it recognizes your face",
+      "A regular toaster popping up bread",
+      "A bicycle chain spinning"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "According to Stanford’s AI research, why has AI improved so quickly?",
+     "options": [
+      "Computers are faster and have huge amounts of data to learn from",
+      "Screens have gotten brighter",
+      "Keyboards have more buttons",
+      "People stopped using the internet"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: AI is just one single app on a smartphone.",
+     "answer": "F",
+     "answer_text": "False - AI is a whole branch of computer science that powers many different apps and tools."
+    }
+   ]
+  },
+  {
+   "num": "1.2",
+   "title": "How Does AI Learn?",
+   "heading": "Lesson 1.2: How Does AI Learn?",
+   "based_on": "Based on MIT Sloan – Machine Learning, Explained & Google Cloud – What is Machine Learning?",
+   "paragraphs": [
+    "How can we train computers to recognise (for example) a golden retriever versus a blueberry muffin? Rather than analysing each pixel manually, which would be impractical, scientists utilise Machine Learning: a sub-set of artificial intelligence to allow computers to self teach new skills using data.",
+    "There are three types of Machine Learning. Supervised learning involves providing an AI with numerous ‘examples’, pre-tagged with correct information (such as images tagged as either ‘Dog’ or ‘Muffin,’) so that the AI can analyse and work out for itself what defines each category. Unsupervised learning sees machines analysing large sets of unlabelled data and then organising items into groups based on similarities (for instance, identifying which pieces of music share common rhythms, without being provided with information about music types). Finally, reinforcement learning operates similarly to rewarding a dog for performing behaviours correctly (or playing computer games to progress through levels). Points are awarded to the AI for correctly performing tasks whilst points are deducted for incorrect actions. Eventually the AI identifies the optimal approach to undertake a task. Once trained, engineers check how well an AI has performed by presenting it with completely new (unseen) examples to confirm that it has learnt, rather than simply recalled, how to perform a task."
+   ],
+   "quiz_heading": "Lesson 1.2 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "Which type of learning is most like studying with labeled flashcards?",
+     "options": [
+      "Supervised learning",
+      "Unsupervised learning",
+      "Reinforcement learning",
+      "Reactive memory"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "An AI learning how to win a video game by earning points for good moves is using:",
+     "options": [
+      "Supervised learning",
+      "Unsupervised learning",
+      "Reinforcement learning",
+      "Spell-checking"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "mc",
+     "q": "What happens during unsupervised learning?",
+     "options": [
+      "A human types out every answer for the computer",
+      "The AI groups similar items together from data that has no labels",
+      "The AI deletes all old files",
+      "The computer turns off its screen"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: Machine learning allows a computer to get better at a task through practice with data.",
+     "answer": "T",
+     "answer_text": "True!"
+    }
+   ]
+  },
+  {
+   "num": "1.3",
+   "title": "Types of Artificial Intelligence",
+   "heading": "Lesson 1.3: Types of Artificial Intelligence",
+   "based_on": "Based on IBM – Understanding the Different Types of Artificial Intelligence & Britannica – Artificial Intelligence – Narrow vs. General AI",
+   "paragraphs": [
+    "Within films and computer games robots are able to ‘chat’, experience feelings and control space crafts, whilst also solving problems. However, real life AI doesn’t operate in this way. Specialists recognise two key types of AI. Firstly there is Narrow AI (or Weak AI), which has been designed to perform (or perform a limited number of) particular tasks extremely effectively. All current AI such as virtual assistants, computerised chess players and email recognising programmes fall into this category. Whilst a chess playing AI can outperform the worlds’ most skilled players at this game, it cannot for instance drive a vehicle and/or produce a school essay. Artificial General Intelligence (AGI) represents a proposed form of future AI which would be able to learn and adapt to perform any task, just as humans can. To date scientists have not created AGI, it remains purely theoretical and is also featured within fictional works.",
+    "Separately, experts analyse the amount of information that AI can store. Reactive AI only analyses information at a given point in time, for instance a basic computer game programme which responds to your last action – without storing any previous information. Limited memory AI analyses both historical and up-to-date information to help make more informed decisions. For instance self-driving vehicles analyse the speeds of surrounding vehicles over a short period of time. Similarly chat programmes can recall information from two messages ago."
+   ],
+   "quiz_heading": "Lesson 1.3 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "Every real-world AI app and tool used today belongs to which category?",
+     "options": [
+      "Narrow AI",
+      "Artificial General Intelligence (AGI)",
+      "Emotional robot AI",
+      "Self-aware AI"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "Why can’t a world-champion chess AI also drive a school bus?",
+     "options": [
+      "Because it is Narrow AI built for one specific task",
+      "Because chess programs only work at night",
+      "Because buses do not have screens",
+      "Because it forgot how to count"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "Which statement about Artificial General Intelligence (AGI) is true?",
+     "options": [
+      "It is already installed on every laptop",
+      "It is a theoretical future goal that does not exist yet",
+      "It is a simple calculator app",
+      "It only sorts junk email"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "How is \"limited memory\" AI different from a \"reactive machine\"?",
+     "options": [
+      "Limited memory AI uses recent context or past data to guide its choices",
+      "Reactive machines have human feelings",
+      "Limited memory AI needs zero electricity",
+      "Reactive machines can do every human job"
+     ],
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "num": "1.4",
+   "title": "AI in the Real World",
+   "heading": "Lesson 1.4: AI in the Real World",
+   "based_on": "Based on World Economic Forum – How AI is Transforming Industries & National Institutes of Health (NIH) – Artificial Intelligence in Medicine",
+   "paragraphs": [
+    "Apart from mobile phones and computer games, AI is also being used to support many adults’ jobs. Within the health sector for example, AI supports doctors and researchers – effectively operating as a smart ‘computer assistant’. It can analyse medical data (for example x-rays) to spot early signs of ill health. AI also helps researchers to rapidly test new medicines. Apart from health care, AI is used in many other industries. Farmers use AI to recognise (for example) weeds in large fields. They can then specifically water and/or treat particular sections of land. Transport companies use AI to analyse traffic flow to find best routes – thereby minimising travel time and saving fuel costs. Once again banks use AI to analyse customers’ spending patterns. If banks identify anything which looks unusual they can swiftly prevent customers using their credit cards. In each case humans still manage these processes. As AI can only analyse data (to recognise patterns) it can on occasions misunderstand information – leading to incorrect conclusions. Doctors, motorists and staff for example, always double check AI results to verify them prior to making important decisions."
+   ],
+   "quiz_heading": "Lesson 1.4 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "According to the NIH, how does AI help doctors in hospitals?",
+     "options": [
+      "By replacing all doctors and nurses forever",
+      "By helping scan medical images and spot clues of illness early",
+      "By cleaning hospital hallways",
+      "By turning off X-ray machines"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "How do delivery companies use AI in the real world?",
+     "options": [
+      "To predict traffic and find faster driving routes",
+      "To stop rainstorms",
+      "To fold cardboard boxes by hand",
+      "To paint delivery vans"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "Why must humans always stay in charge when using AI at work?",
+     "options": [
+      "Because AI can make mistakes or get confused by unusual situations",
+      "Because computers refuse to work on weekends",
+      "Because AI cannot read numbers",
+      "Because doctors have nothing else to do"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: Once a hospital uses AI, doctors no longer need to check the results.",
+     "answer": "F",
+     "answer_text": "False - doctors always review AI findings before making medical decisions."
+    }
+   ]
+  },
+  {
+   "num": "2.1",
+   "title": "Exploring AI Tools",
+   "heading": "Lesson 2.1: Exploring AI Tools",
+   "based_on": "Based on Harvard Business Review – How Generative AI Tools Work & Google AI – Understanding Multimodal Models",
+   "paragraphs": [
+    "Traditionally AI has been able to analyse information and make predictions. A more recent innovation is Generative AI which enables new information to be created (such as text, images, audio and software). Rather than accessing ‘pre-cooked’ information (like from a big storage cupboard), generative AI builds up information step by step to predict what should come next (for example the next word in a phrase and/or further elements of an image) using knowledge obtained from analysing vast amounts of information.",
+    "Many AI’s can also handle multiple types of information, referred to as ‘multi-modal’. For example, you could show an AI an image (of, say, a mathematical problem or some plants in a garden) and then speak to it to pose a question. The AI can then provide a text reply to answer that question. Multi-modal AI thus significantly extends the ways in which AI can support us in numerous aspects of life."
+   ],
+   "quiz_heading": "Lesson 2.1 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "What makes generative AI different from older AI tools that only sort or recommend things?",
+     "options": [
+      "Generative AI can create brand-new text, images, audio, or code",
+      "Generative AI never uses training data",
+      "Older AI tools could write full novels on their own",
+      "Generative AI only works without electricity"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "How does a generative text AI write a response?",
+     "options": [
+      "By copying and pasting full pages from an encyclopedia",
+      "By predicting the most likely next word or piece of text based on patterns it learned",
+      "By asking a human typist behind the screen",
+      "By picking random letters out of a hat"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "What does it mean when an AI model is \"multimodal\"?",
+     "options": [
+      "It only works on desktop computers",
+      "It can understand and work with multiple types of input, like text, images, and audio",
+      "It can only answer yes-or-no questions",
+      "It runs on three batteries at once"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: Generative AI stores every possible answer inside a giant filing cabinet and just copies them out word for word.",
+     "answer": "F",
+     "answer_text": "False - it generates new responses pattern by pattern based on what it learned during training."
+    }
+   ]
+  },
+  {
+   "num": "2.2",
+   "title": "The Art of Prompt Engineering",
+   "heading": "Lesson 2.2: The Art of Prompt Engineering",
+   "based_on": "Based on OpenAI – Prompt Engineering Guide & Google Cloud – What is Prompt Engineering?",
+   "paragraphs": [
+    "A prompt can be text (or speech) that you enter into an AI system to request information or ask questions. Prompt engineers know how to create good quality prompts so that they can accurately obtain from an AI, the particular assistance they require. Often, if you provide a generic prompt (for example: ‘tell me about space’) the AI will produce a long (and often very dull) list of random information in an attempt to work out what you need.",
+    "Well-constructed prompts typically specify for whom (or what) information is required, what information is needed and any restrictions (for example maximum number of words, or suitable age group for children – and/or sample information). For example: ‘Please explain in 2 short paragraphs how black holes are created. ‘Provide an everyday analogy. This information should be suitable for 7th grade Science students.’ Again, if necessary, prompt engineering involves re-visiting the AI to further refine responses (for example requesting that it provides more/less detailed information) to ensure that the response meets your requirements."
+   ],
+   "quiz_heading": "Lesson 2.2 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "What is \"prompt engineering\"?",
+     "options": [
+      "Building computer microchips by hand",
+      "Crafting clear, specific instructions so an AI gives better, more useful answers",
+      "Fixing broken Wi-Fi routers",
+      "Deleting old apps from a tablet"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "Why does a vague prompt like \"Write about dogs\" often produce a mediocre answer?",
+     "options": [
+      "Because the AI does not know what length, style, or specific details you want",
+      "Because AI tools do not know what dogs are",
+      "Because short prompts break the keyboard",
+      "Because AI refuses to answer questions under five words"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "Which of these is the strongest, clearest prompt?",
+     "options": [
+      "\"History stuff\"",
+      "\"Help me\"",
+      "\"Summarize the causes of the American Revolution in 5 bullet points for a 7th grader.\"",
+      "\"Tell me everything ever\""
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: Adding details like reading level, format, or length helps AI give a better response.",
+     "answer": "T",
+     "answer_text": "True!"
+    }
+   ]
+  },
+  {
+   "num": "2.3",
+   "title": "Using AI for School",
+   "heading": "Lesson 2.3: Using AI for School",
+   "based_on": "Based on Common Sense Education – AI Literacy Lessons for Grades 6–12 & Stanford Graduate School of Education – AI in Education Research",
+   "paragraphs": [
+    "AI can be used to provide a ‘virtual’ teaching assistant, always on hand to help students understand difficult material. Rather than allowing AI to complete your work for you, students gain significantly greater knowledge by using AI tools to support them to analyse complex information (in plain language), test themselves with exercises and develop ideas for assignments. According to education experts at Stanford University, true learning occurs when students undertake mental processing and compose their own work.",
+    "Copying AI produced answers (for example essays or school work) avoids providing your brain with the opportunity to practise (and so develop new skills). You may then struggle to perform well during assessments (when AI is unavailable to help). As a good general principle, use AI to support your learning, for example to request explanations about how to complete mathematical calculations and suggestions to improve your wording, but always complete and solve problems yourself."
+   ],
+   "quiz_heading": "Lesson 2.3 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "Which of these is a smart, helpful way to use AI for school?",
+     "options": [
+      "Copying an AI essay word-for-word and turning it in as your own",
+      "Asking AI to quiz you on vocabulary words before a test",
+      "Letting AI complete your entire math worksheet while you watch TV",
+      "Pasting AI answers without reading them"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "According to education research, why is copying AI homework harmful to students?",
+     "options": [
+      "It skips the brain practice you need to actually learn the material",
+      "It makes your computer screen turn blue",
+      "Teachers never give tests anymore",
+      "AI always gets 100% on every assignment"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "What does \"using AI as a coach, not a shortcut\" mean?",
+     "options": [
+      "Letting AI run gym class",
+      "Using AI for hints, explanations, and practice while doing the actual work yourself",
+      "Only using AI during sports practice",
+      "Asking AI to email your teacher for you"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: Asking AI to explain a tricky science concept in simpler words is a good way to study.",
+     "answer": "T",
+     "answer_text": "True!"
+    }
+   ]
+  },
+  {
+   "num": "2.4",
+   "title": "Can You Trust AI?",
+   "heading": "Lesson 2.4: Can You Trust AI?",
+   "based_on": "Based on MIT Sloan – When AI Gets It Wrong – Addressing AI Hallucinations & Stanford History Education Group (Civic Online Reasoning) – Lateral Reading",
+   "paragraphs": [
+    "Even ‘smart’ AI can create its own information – known as AI hallucinations. Rather than checking information against up-to-date sources, these AIs independently decide which information they think will produce a good set of text.",
+    "To assist in avoiding being fooled by AI created information, academics at Stanford University have devised a technique which enables users (both on computers and smart phones) to open a further browser window to look up additional information from recognised sources (for example books, interesting websites and well established web pages). This additional information can then be used to double check key information (for instance important facts, dates and figures). Users continue to control which verified information they access using AI to aid their own research."
+   ],
+   "quiz_heading": "Lesson 2.4 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "What is an \"AI hallucination\"?",
+     "options": [
+      "When a computer monitor needs new glasses",
+      "When an AI confidently states false facts, fake quotes, or made-up sources",
+      "When an AI shuts down to save battery",
+      "When an AI translates English into French"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "Why do AI hallucinations happen?",
+     "options": [
+      "Because AI predicts words that sound plausible rather than verifying facts like a human researcher",
+      "Because AI tries to play pranks on students",
+      "Because the internet runs out of numbers",
+      "Because keyboards have typos"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "What is \"lateral reading\"?",
+     "options": [
+      "Reading a book sideways on a couch",
+      "Opening new tabs to check reliable outside sources to verify if an AI claim is true",
+      "Reading only the very last sentence of an article",
+      "Trusting an answer just because it sounds confident"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: If an AI writes in a confident, formal tone, its facts are guaranteed to be 100% accurate.",
+     "answer": "F",
+     "answer_text": "False—AI can sound very confident even when it is completely wrong."
+    }
+   ]
+  },
+  {
+   "num": "3.1",
+   "title": "AI and Academic Integrity",
+   "heading": "Lesson 3.1: AI and Academic Integrity",
+   "based_on": "Based on International Center for Academic Integrity (ICAI) – Fundamental Values & MLA Style Center – How Do I Cite Generative AI?",
+   "paragraphs": [
+    "Academic honesty refers to completing school work (both in and out of school) in a truthful manner. Teachers expect students to submit work which demonstrates their own thoughts and work. Falsely claiming that AI produced work (either text or images) is solely your own creation is also considered to be unethical, along with copying work from other students and/or copying text from books such as encyclopaedias without acknowledging sources.",
+    "When permitted by teachers to use AI to assist with thinking up ideas, checking spelling and researching information – students should truthfully disclose details of how they have used AI. There are established guidelines provided by groups such as the MLA Style Centre which detail how to reference AI, including specifying the question(s) you input into AI, the name of the AI programme and the organisation responsible for producing it together with the date that you accessed it. Before using AI to support work for school, always check what is acceptable practice with your teacher. Acknowledge any assistance provided by AI relating to your school projects."
+   ],
+   "quiz_heading": "Lesson 3.1 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "What does \"academic integrity\" mean when using AI for school?",
+     "options": [
+      "Using AI secretly so nobody ever finds out",
+      "Being honest, fair, and transparent about your own work and any AI help you used",
+      "Letting AI complete every assignment for you",
+      "Never reading your teacher's instructions"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "Why is turning in an AI-written essay as your own work a problem?",
+     "options": [
+      "It misrepresents AI's work as your own thinking and breaks trust",
+      "It makes the printer run out of ink faster",
+      "AI essays are always only two words long",
+      "Teachers never read essays"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "According to the MLA Style Center, what should you include when citing generative AI?",
+     "options": [
+      "Only your favorite color",
+      "Details like the prompt used, the AI tool's name, its creator, and the date",
+      "Your home address and phone number",
+      "Nothing, AI never needs credit"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: If your teacher allows AI for brainstorming, you should still be honest about how you used it.",
+     "answer": "T",
+     "answer_text": "True!"
+    }
+   ]
+  },
+  {
+   "num": "3.2",
+   "title": "Understanding AI Bias",
+   "heading": "Lesson 3.2: Understanding AI Bias",
+   "based_on": "Based on NIST – Towards a Standard for Identifying and Managing Bias in AI & Algorithmic Justice League – Research & Impact",
+   "paragraphs": [
+    "Although computers are often thought to be perfectly impartial (as they use maths to make decisions), AI can learn to discriminate, creating what is known as AI bias. If AI is trained using data produced by people and this data excludes particular sections of society (for example) or includes discriminatory information, then the AI will replicate these biases. For instance, some face recognition software was found to recognise light skinned faces well, but performed much less well when analysing dark skinned faces. Again, this was due to unbalanced training data.",
+    "As mentioned above, AI bias can also result from the way people develop, evaluate and deploy AI. Various standard setting bodies (such as NIST – National Institute of Standards and Technology) assist in helping to detect AI bias. They do this by evaluating AI systems with a wide range of people, using more representative data for AI training and continuing to involve people to identify and avoid discriminatory decisions made by AI. Recognising AI bias encourages us to challenge AI outputs, rather than blindly accepting that computers always deliver impartial results."
+   ],
+   "quiz_heading": "Lesson 3.2 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "Where does AI bias usually come from?",
+     "options": [
+      "Unbalanced training data or unfair patterns created by humans",
+      "Computer screens getting dusty",
+      "Wi-Fi signals moving too fast",
+      "Computers feeling angry at users"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "What did researchers at the Algorithmic Justice League discover about some facial-recognition systems?",
+     "options": [
+      "They worked equally well on every single person on Earth",
+      "They made more mistakes on darker-skinned faces because the training data lacked diversity",
+      "They could only recognize cartoon characters",
+      "They worked without cameras"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "How can engineers reduce bias in AI systems, according to NIST guidelines?",
+     "options": [
+      "By never testing the AI before releasing it",
+      "By using balanced, representative data and testing AI carefully across diverse groups",
+      "By hiding errors from users",
+      "By turning off human oversight"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: Because AI uses math and code, it is impossible for AI to ever be biased.",
+     "answer": "F",
+     "answer_text": "False - AI learns from human data and choices, so it can repeat human biases."
+    }
+   ]
+  },
+  {
+   "num": "3.3",
+   "title": "Privacy and AI Safety",
+   "heading": "Lesson 3.3: Privacy and AI Safety",
+   "based_on": "Based on Federal Trade Commission (FTC) – Consumer Advice on AI Voice Cloning Scams & Electronic Frontier Foundation (EFF) – AI and Privacy",
+   "paragraphs": [
+    "Each time you enter text, upload images and/or speak into an AI service,your data is sent to somewhere. Many AI services then analyse this data to help build new AI systems. As such, you should never disclose sensitive information (including address, telephone number, login details, school timetable and images) to AI ‘public’ services.",
+    "Additionally, unscrupulous individuals can exploit AI technology to defraud people. For example, the Federal Trade Commission (FTC) has highlighted how fraudsters can use AI to create realistic sounding ‘spoof’ phone calls – using only a short section of a person’s voice (obtained from say a social media post) to remotely convince somebody’s family that they are in need of financial assistance. To protect yourself, keep social media settings private, and consider carefully whether to post audio and/or video onto online platforms. Establish a confidential ‘family code word’ which can be used to confirm when genuine urgent situations arise."
+   ],
+   "quiz_heading": "Lesson 3.3 Quiz (5 Questions)",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "Which type of information should you NEVER type into a public AI chatbot?",
+     "options": [
+      "A question about how photosynthesis works",
+      "Your home address, passwords, or private personal details",
+      "A request for soccer practice drills",
+      "Ideas for a science fair project"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "How do AI voice cloning scams work, according to the FTC?",
+     "options": [
+      "Scammers use short audio clips to copy someone's voice and fake an emergency call",
+      "Scammers mail broken cell phones to random houses",
+      "Scammers turn off cellular towers across the country",
+      "Scammers guess passwords using a dictionary"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "What is a smart way families can protect themselves against fake emergency voice calls?",
+     "options": [
+      "Never answering the phone ever again",
+      "Agreeing on a private family safe word to verify real emergencies",
+      "Posting more public videos online",
+      "Sharing passwords in group chats"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: Anything you type into a public AI chatbot disappears forever the second you close the tab.",
+     "answer": "F",
+     "answer_text": "False - many services log or store prompts on their servers."
+    }
+   ]
+  },
+  {
+   "num": "3.4",
+   "title": "The Future of Artificial Intelligence",
+   "heading": "Lesson 3.4: The Future of Artificial Intelligence",
+   "based_on": "Based on International Energy Agency (IEA): Electricity and AI Data Centers & UNESCO – Recommendation on the Ethics of Artificial Intelligence",
+   "paragraphs": [
+    "As AI is increasingly integrated into society, analyses are being undertaken into how best to manage both its environmental footprint and ensure that it is available ‘fair’. Data centres – buildings which house computers – are used to both train and run AI. And according to the International Energy Agency (IEA) these centres use huge amounts of electricity (and water for temperature control). To address this, companies and countries are seeking ways to obtain ‘green’ energy and produce improved computer equipment.",
+    "At the same time, organisations including UNESCO have produced world-wide advice to ensure that AI benefits – rather than negatively impacts – people. This advice promotes preserving people’s rights, transparently communicating about AI, protecting our planet and ensuring that (rather than AI) people are accountable for making key decisions. Whilst there is no set destination for AI, informed and considered decisions (from a range of people including scientists and members of the general public such as yourself) are being made to help shape AI’s future."
+   ],
+   "quiz_heading": "Lesson 3.4 Quiz",
+   "quiz": [
+    {
+     "type": "mc",
+     "q": "Why do AI data centers use so much electricity, according to the International Energy Agency (IEA)?",
+     "options": [
+      "Because they leave office lights on all night",
+      "Because training and running large AI models requires thousands of powerful computers working constantly",
+      "Because every AI user plugs into a data center directly",
+      "Because data centers run on giant wind-up toys"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "mc",
+     "q": "Besides electricity, what else do large AI data centers often need to keep computers from overheating?",
+     "options": [
+      "Water for cooling systems",
+      "Boxes of ice cubes from grocery stores",
+      "Heavy winter blankets",
+      "Extra printer paper"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "mc",
+     "q": "What is the main goal of UNESCO’s Recommendation on the Ethics of Artificial Intelligence?",
+     "options": [
+      "To ban all computers in schools",
+      "To guide countries in keeping AI safe, fair, transparent, and respectful of human rights",
+      "To make video games harder to beat",
+      "To sell more smartphones"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "tf",
+     "q": "True or False: Humans remain responsible for the decisions made with AI tools.",
+     "answer": "T",
+     "answer_text": "True!"
+    }
+   ]
+  }
+ ]
+}

@@ -2574,3 +2574,23 @@ a.ai-badge:hover {
 .nx-mla{list-style:none;padding-left:0}
 .nx-mla li{padding-left:2.5rem;text-indent:-2.5rem;overflow-wrap:anywhere}
 .nx-cite-tag{display:inline-block;text-indent:0;margin-left:.4rem;padding:0 .45rem;font-size:.75rem;border:1px solid currentColor;border-radius:3px;opacity:.7;white-space:nowrap}
+
+/* Lesson extras: diagrams, examples, activities, instant feedback */
+.nx-figure{margin:24px 0 0}
+.nx-diagram{display:block;width:100%;height:auto}
+.nx-figure figcaption{margin-top:12px;font-size:.9rem;color:rgb(148,163,184)}
+.nx-callout h3{margin:0 0 6px;font-size:1rem;color:rgb(250,204,21)}
+.nx-callout p{margin:0;line-height:1.6}
+.nx-small{font-size:.875rem;color:rgb(148,163,184)}
+.nx-small a{color:rgb(125,211,252)}
+.nx-weak-prompt q{color:rgb(252,165,165)}
+.nx-prompt-label{display:block;font-weight:700;margin:12px 0 6px}
+.nx-activity textarea{width:100%;box-sizing:border-box;padding:12px;font:inherit;color:rgb(226,232,240);background:rgb(30,41,59);border:2px solid rgb(71,85,105);border-radius:6px;resize:vertical}
+.nx-activity textarea:focus{outline:3px solid rgb(250,204,21);outline-offset:2px}
+.nx-checklist{list-style:none;padding:0;margin:14px 0}
+.nx-checklist li{padding:4px 0;color:rgb(148,163,184)}
+.nx-checklist li.is-done{color:rgb(134,239,172)}
+.nx-question label.is-answer span{color:rgb(134,239,172);font-weight:700}
+.is-wrong label.is-chosen span{color:rgb(252,165,165);text-decoration:line-through}
+.nx-question input:disabled{cursor:default}
+@media (max-width: 640px){.nx-figure{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:16px}.nx-diagram{min-width:620px}.nx-figure figcaption{position:sticky;left:0}}

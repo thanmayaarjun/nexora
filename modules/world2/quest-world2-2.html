@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../style.css" />
     <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell" id="top">
+  <body class="page-shell">
+    <span id="top" class="nx-top-anchor"></span>
     <header class="site-header">
       <a class="site-logo" href="../../index.html">
-        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="Nexora logo: a pixel-art laptop" />
         <span>Nexora</span>
       </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
@@ -30,51 +31,89 @@
         <p class="ai-eyebrow">WORLD 2 • LESSON 2.2</p>
         <h1>The Art of Prompt Engineering</h1>
         <p class="nx-based-on">Based on OpenAI – Prompt Engineering Guide &amp; Google Cloud – What is Prompt Engineering?</p>
-        <p class="nx-meta">Pass the quiz to earn 25 XP. <span data-lesson-status="2-2" class="nx-status">Not started</span></p>
+        <p class="nx-meta">Activity 5 XP + quiz 20 XP. <span data-lesson-status="2-2" class="nx-status">Not started</span></p>
       </section>
 
       <section class="nx-panel nx-reading">
-        <p>A prompt can be text (or speech) that you enter into an AI system to request information or ask questions. Prompt engineers know how to create good quality prompts so that they can accurately obtain from an AI, the particular assistance they require. Often, if you provide a generic prompt (for example: ‘tell me about space’) the AI will produce a long (and often very dull) list of random information in an attempt to work out what you need.</p>
-        <p>Well-constructed prompts typically specify for whom (or what) information is required, what information is needed and any restrictions (for example maximum number of words, or suitable age group for children – and/or sample information). For example: ‘Please explain in 2 short paragraphs how black holes are created. ‘Provide an everyday analogy. This information should be suitable for 7th grade Science students.’ Again, if necessary, prompt engineering involves re-visiting the AI to further refine responses (for example requesting that it provides more/less detailed information) to ensure that the response meets your requirements.</p>
+        <p>A prompt is the text (or speech) that you enter into an AI system to request information or ask questions. Prompt engineers know how to write good prompts so they get exactly the help they need from an AI. Often, if you give a generic prompt (for example: ‘tell me about space’), the AI will produce a long (and often very dull) list of random facts as it tries to guess what you need.</p>
+        <p>Well-constructed prompts usually say who the information is for, what information is needed and any limits (for example, a maximum number of words, a suitable age group, or sample information). For example: ‘Please explain in 2 short paragraphs how black holes are created. Provide an everyday analogy. This information should be suitable for 7th grade science students.’ If needed, prompt engineering also means going back to the AI to refine its response (for example, asking for more or less detail) until the answer meets your needs.</p>
       </section>
 
-      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
-        <p class="ai-eyebrow">QUIZ (+25 XP)</p>
-        <h2 id="quiz-title">Lesson 2.2 Quiz</h2>
+      <figure class="nx-panel nx-figure">
+        <svg class="nx-diagram" viewBox="0 0 720 185" role="img" aria-label="The black hole prompt split into four parts: task, format, extra and audience." font-family="Mulish, sans-serif"><title>The black hole prompt split into four parts: task, format, extra and audience.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7dd3fc"/></marker></defs><text x="100" y="26" text-anchor="middle" font-size="13" fill="#facc15" font-weight="700">TASK</text><rect x="20" y="36" width="160" height="70" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2"/><text x="100.0" y="67.0" text-anchor="middle" font-size="13" fill="#e2e8f0">Explain how black holes</text><text x="100.0" y="84.0" text-anchor="middle" font-size="13" fill="#e2e8f0">are created</text><text x="272" y="26" text-anchor="middle" font-size="13" fill="#7dd3fc" font-weight="700">FORMAT</text><rect x="192" y="36" width="160" height="70" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="272.0" y="67.0" text-anchor="middle" font-size="13" fill="#e2e8f0">2 short</text><text x="272.0" y="84.0" text-anchor="middle" font-size="13" fill="#e2e8f0">paragraphs</text><text x="444" y="26" text-anchor="middle" font-size="13" fill="#7dd3fc" font-weight="700">EXTRA</text><rect x="364" y="36" width="160" height="70" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="444.0" y="67.0" text-anchor="middle" font-size="13" fill="#e2e8f0">an everyday</text><text x="444.0" y="84.0" text-anchor="middle" font-size="13" fill="#e2e8f0">analogy</text><text x="616" y="26" text-anchor="middle" font-size="13" fill="#86efac" font-weight="700">AUDIENCE</text><rect x="536" y="36" width="160" height="70" rx="8" fill="#1e293b" stroke="#86efac" stroke-width="2"/><text x="616.0" y="67.0" text-anchor="middle" font-size="13" fill="#e2e8f0">7th grade</text><text x="616.0" y="84.0" text-anchor="middle" font-size="13" fill="#e2e8f0">science students</text><text x="360" y="140" text-anchor="middle" font-size="15" fill="#fca5a5">Weak: “tell me about space”</text><text x="360" y="168" text-anchor="middle" font-size="15" fill="#86efac">Strong: names the task, format, extras and audience</text></svg>
+        <figcaption>The parts of the black hole prompt from the lesson.</figcaption>
+      </figure>
+
+      <section class="nx-panel nx-examples" aria-labelledby="ex-2-2">
+        <p class="ai-eyebrow">IN THE REAL WORLD</p>
+        <h2 id="ex-2-2">Real-world examples</h2>
+        <div class="nx-callout">
+          <h3>Advice from the people who build the AI</h3>
+          <p>OpenAI’s own guide to prompting suggests writing clear instructions, giving the model reference text to work from, and splitting a complex task into smaller steps (“Prompt Engineering”).</p>
+        </div>
+        <div class="nx-callout">
+          <h3>Context makes the difference</h3>
+          <p>Google Cloud calls prompt engineering “the art and science of designing and optimizing prompts” and says that giving the model context and examples helps it understand what you want (“Prompt Engineering: Overview and Guide”).</p>
+        </div>
+        <p class="nx-small">Full citations are on the <a href="../../sources.html">Sources</a> page.</p>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="act-2-2">
+        <p class="ai-eyebrow">TRY IT (+5 XP)</p>
+        <h2 id="act-2-2">Hands-on activity</h2>
+        <form data-activity data-activity-type="prompt">
+          <p>Rewrite this weak prompt so an AI would give a useful answer: “tell me about space”. The checklist updates as you type. Hit 3 of the 4 parts to finish the activity.</p>
+          <p class="nx-weak-prompt">Weak prompt: <q>tell me about space</q></p>
+          <label class="nx-prompt-label" for="prompt-box">Your better prompt</label>
+          <textarea id="prompt-box" rows="4" data-prompt-input placeholder="Example start: Explain…"></textarea>
+          <ul class="nx-checklist" aria-live="polite">
+            <li data-check="task"><span aria-hidden="true">○</span> Says exactly what to do (explain, describe, compare, list…)</li>
+            <li data-check="audience"><span aria-hidden="true">○</span> Says who it’s for (a grade, an age, beginners…)</li>
+            <li data-check="format"><span aria-hidden="true">○</span> Sets a length or format (2 paragraphs, 5 bullets, 100 words…)</li>
+            <li data-check="extra"><span aria-hidden="true">○</span> Adds a detail that shapes the answer (an example, an analogy, a tone…)</li>
+          </ul>
+          <button type="submit" class="ai-card-button">Check my prompt</button>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-2-2">
+        <p class="ai-eyebrow">QUIZ (+20 XP)</p>
+        <h2 id="quiz-2-2">Lesson 2.2 Quiz</h2>
+        <p class="nx-small">Pick an answer and you’ll find out right away why it’s right or wrong. Your first pick counts. Get 3 of 4 to pass.</p>
         <form data-quiz data-total="4">
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>1.</span> What is &quot;prompt engineering&quot;?</legend>
-              <label><input type="radio" name="q1" value="A" required /> <span>A. Building computer microchips by hand</span></label>
-              <label><input type="radio" name="q1" value="B" required /> <span>B. Crafting clear, specific instructions so an AI gives better, more useful answers</span></label>
-              <label><input type="radio" name="q1" value="C" required /> <span>C. Fixing broken Wi-Fi routers</span></label>
-              <label><input type="radio" name="q1" value="D" required /> <span>D. Deleting old apps from a tablet</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+            <legend><span>1.</span> What is “prompt engineering”?</legend>
+              <label><input type="radio" name="q1" value="A" data-why="That’s software engineering. Prompt engineering is about what you type into the AI." /> <span>A. Writing the computer code that runs an AI model</span></label>
+              <label><input type="radio" name="q1" value="B" data-why="Saying who it’s for, what you need and any limits." /> <span>B. Crafting clear, specific instructions so an AI gives better, more useful answers</span></label>
+              <label><input type="radio" name="q1" value="C" data-why="Short prompts are often vague. Detail usually helps." /> <span>C. Making prompts as short as possible</span></label>
+              <label><input type="radio" name="q1" value="D" data-why="Refining a prompt means making it clearer, not fishing for an answer you want." /> <span>D. Asking the same question again until the AI agrees with you</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="A">
-            <legend><span>2.</span> Why does a vague prompt like &quot;Write about dogs&quot; often produce a mediocre answer?</legend>
-              <label><input type="radio" name="q2" value="A" required /> <span>A. Because the AI does not know what length, style, or specific details you want</span></label>
-              <label><input type="radio" name="q2" value="B" required /> <span>B. Because AI tools do not know what dogs are</span></label>
-              <label><input type="radio" name="q2" value="C" required /> <span>C. Because short prompts break the keyboard</span></label>
-              <label><input type="radio" name="q2" value="D" required /> <span>D. Because AI refuses to answer questions under five words</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is A.</p>
+            <legend><span>2.</span> Why does a vague prompt like “Write about dogs” often produce a mediocre answer?</legend>
+              <label><input type="radio" name="q2" value="A" data-why="Without details, the AI has to guess, so you get a long, dull list." /> <span>A. Because the AI does not know what length, style, or specific details you want</span></label>
+              <label><input type="radio" name="q2" value="B" data-why="AI has learned plenty about dogs. The problem is that the prompt doesn’t say what you need." /> <span>B. Because AI tools don’t know anything about dogs</span></label>
+              <label><input type="radio" name="q2" value="C" data-why="Punctuation isn’t the issue. Missing details are." /> <span>C. Because the prompt is missing a question mark</span></label>
+              <label><input type="radio" name="q2" value="D" data-why="AI will answer. The answer just won’t fit what you needed." /> <span>D. Because AI tools refuse to answer short prompts</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="C">
             <legend><span>3.</span> Which of these is the strongest, clearest prompt?</legend>
-              <label><input type="radio" name="q3" value="A" required /> <span>A. &quot;History stuff&quot;</span></label>
-              <label><input type="radio" name="q3" value="B" required /> <span>B. &quot;Help me&quot;</span></label>
-              <label><input type="radio" name="q3" value="C" required /> <span>C. &quot;Summarize the causes of the American Revolution in 5 bullet points for a 7th grader.&quot;</span></label>
-              <label><input type="radio" name="q3" value="D" required /> <span>D. &quot;Tell me everything ever&quot;</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is C.</p>
+              <label><input type="radio" name="q3" value="A" data-why="It gives a topic but no audience, length or format." /> <span>A. “Tell me about the American Revolution”</span></label>
+              <label><input type="radio" name="q3" value="B" data-why="It names a topic, but there’s still no audience or format." /> <span>B. “American Revolution causes, please”</span></label>
+              <label><input type="radio" name="q3" value="C" data-why="It has the task, the format (5 bullets) and the audience (7th grade)." /> <span>C. “Summarize the causes of the American Revolution in 5 bullet points for a 7th grader.”</span></label>
+              <label><input type="radio" name="q3" value="D" data-why="“A lot” and “good” are vague, so the AI still has to guess." /> <span>D. “Write a lot about the American Revolution and make it good”</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="T">
             <legend><span>4.</span> True or False: Adding details like reading level, format, or length helps AI give a better response.</legend>
-              <label><input type="radio" name="q4" value="T" required /> <span>True</span></label>
-              <label><input type="radio" name="q4" value="F" required /> <span>False</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: True!</p>
+              <label><input type="radio" name="q4" value="T" data-why="Those details are exactly what the lesson says a good prompt includes." /> <span>True</span></label>
+              <label><input type="radio" name="q4" value="F" data-why="Details like these are what make a prompt strong." /> <span>False</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
-          <button type="submit" class="ai-card-button">Submit answers</button>
-          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
           <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
         </form>
       </section>
 

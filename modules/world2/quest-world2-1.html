@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../style.css" />
     <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell" id="top">
+  <body class="page-shell">
+    <span id="top" class="nx-top-anchor"></span>
     <header class="site-header">
       <a class="site-logo" href="../../index.html">
-        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="Nexora logo: a pixel-art laptop" />
         <span>Nexora</span>
       </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
@@ -30,51 +31,106 @@
         <p class="ai-eyebrow">WORLD 2 • LESSON 2.1</p>
         <h1>Exploring AI Tools</h1>
         <p class="nx-based-on">Based on Harvard Business Review – How Generative AI Tools Work &amp; Google AI – Understanding Multimodal Models</p>
-        <p class="nx-meta">Pass the quiz to earn 25 XP. <span data-lesson-status="2-1" class="nx-status">Not started</span></p>
+        <p class="nx-meta">Activity 5 XP + quiz 20 XP. <span data-lesson-status="2-1" class="nx-status">Not started</span></p>
       </section>
 
       <section class="nx-panel nx-reading">
-        <p>Traditionally AI has been able to analyse information and make predictions. A more recent innovation is Generative AI which enables new information to be created (such as text, images, audio and software). Rather than accessing ‘pre-cooked’ information (like from a big storage cupboard), generative AI builds up information step by step to predict what should come next (for example the next word in a phrase and/or further elements of an image) using knowledge obtained from analysing vast amounts of information.</p>
-        <p>Many AI’s can also handle multiple types of information, referred to as ‘multi-modal’. For example, you could show an AI an image (of, say, a mathematical problem or some plants in a garden) and then speak to it to pose a question. The AI can then provide a text reply to answer that question. Multi-modal AI thus significantly extends the ways in which AI can support us in numerous aspects of life.</p>
+        <p>Traditionally, AI has been able to analyze information and make predictions. A more recent innovation is Generative AI, which can create new content (such as text, images, audio and software). Rather than pulling out ‘pre-cooked’ answers (as if from a big storage cupboard), generative AI builds its answer step by step, predicting what should come next (for example, the next word in a sentence or the next part of an image) using patterns it learned from analyzing vast amounts of information.</p>
+        <p>Many AIs can also handle multiple types of information, which is called ‘multimodal’. For example, you could show an AI an image (of, say, a math problem or some plants in a garden) and then speak to it to ask a question. The AI can then give a text reply to answer that question. Multimodal AI greatly expands the ways AI can support us in everyday life.</p>
       </section>
 
-      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
-        <p class="ai-eyebrow">QUIZ (+25 XP)</p>
-        <h2 id="quiz-title">Lesson 2.1 Quiz</h2>
+      <figure class="nx-panel nx-figure">
+        <svg class="nx-diagram" viewBox="0 0 720 200" role="img" aria-label="Bar chart of made-up example probabilities for the next word after 'The sky is': blue 72 percent, clear 14, falling 6, green 2." font-family="Mulish, sans-serif"><title>Bar chart of made-up example probabilities for the next word after 'The sky is': blue 72 percent, clear 14, falling 6, green 2.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7dd3fc"/></marker></defs><text x="20" y="30" text-anchor="start" font-size="13" fill="#94a3b8">Prompt so far:</text><rect x="20" y="40" width="210" height="50" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2"/><text x="125.0" y="71.5" text-anchor="middle" font-size="17" fill="#e2e8f0">“The sky is …”</text><line x1="230" y1="65" x2="280" y2="65" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><text x="350" y="49" text-anchor="end" font-size="15" fill="#e2e8f0">blue</text><rect x="360" y="34" width="259" height="22" rx="4" fill="#facc15" opacity="1"/><text x="627.2" y="50" text-anchor="start" font-size="13" fill="#e2e8f0">72%</text><text x="350" y="85" text-anchor="end" font-size="15" fill="#e2e8f0">clear</text><rect x="360" y="70" width="50" height="22" rx="4" fill="#7dd3fc" opacity="0.55"/><text x="418.4" y="86" text-anchor="start" font-size="13" fill="#e2e8f0">14%</text><text x="350" y="121" text-anchor="end" font-size="15" fill="#e2e8f0">falling</text><rect x="360" y="106" width="22" height="22" rx="4" fill="#7dd3fc" opacity="0.55"/><text x="389.6" y="122" text-anchor="start" font-size="13" fill="#e2e8f0">6%</text><text x="350" y="157" text-anchor="end" font-size="15" fill="#e2e8f0">green</text><rect x="360" y="142" width="7" height="22" rx="4" fill="#7dd3fc" opacity="0.55"/><text x="375.2" y="158" text-anchor="start" font-size="13" fill="#e2e8f0">2%</text><text x="360" y="186" text-anchor="start" font-size="13" fill="#94a3b8">Picks a likely word, adds it, then predicts the next one.</text></svg>
+        <figcaption>Generative AI picks a likely next word, adds it, and repeats. The percentages here are made up to show the idea.</figcaption>
+      </figure>
+
+      <section class="nx-panel nx-examples" aria-labelledby="ex-2-1">
+        <p class="ai-eyebrow">IN THE REAL WORLD</p>
+        <h2 id="ex-2-1">Real-world examples</h2>
+        <div class="nx-callout">
+          <h3>Still a prediction machine</h3>
+          <p>Writing in <em>Harvard Business Review</em>, three economists argue that even when generative AI writes or draws, it is still doing prediction, and it still needs good data and human judgment to be used well (Agrawal et al.).</p>
+        </div>
+        <div class="nx-callout">
+          <h3>From cookies to a recipe</h3>
+          <p>Google Cloud describes a multimodal model that can look at a photo of a plate of cookies and write the recipe for them, or go the other way and turn a written recipe into a picture (“Multimodal AI”).</p>
+        </div>
+        <p class="nx-small">Full citations are on the <a href="../../sources.html">Sources</a> page.</p>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="act-2-1">
+        <p class="ai-eyebrow">TRY IT (+5 XP)</p>
+        <h2 id="act-2-1">Hands-on activity</h2>
+        <form data-activity data-activity-type="sort">
+          <p>Is each request multimodal (mixing types like images, audio and text) or text only?</p>
+          <ul class="nx-sort">
+          <li data-answer="Multimodal" data-why="An image goes in and text comes out, so it mixes types." data-hint="How many kinds of information are involved?">
+            <span class="nx-sort-text">Uploading a photo of a plant and typing “What is this?”</span>
+            <select aria-label="Category for: Uploading a photo of a plant and typing “What is this?”"><option value="">Choose…</option><option value="Multimodal">Multimodal</option><option value="Text only">Text only</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Text only" data-why="Text in and text out uses just one type." data-hint="Is there any image or sound?">
+            <span class="nx-sort-text">Typing “Give me 3 synonyms for happy”</span>
+            <select aria-label="Category for: Typing “Give me 3 synonyms for happy”"><option value="">Choose…</option><option value="Multimodal">Multimodal</option><option value="Text only">Text only</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Multimodal" data-why="Audio goes in and text comes out." data-hint="What form is your question in?">
+            <span class="nx-sort-text">Speaking a question out loud and getting a written answer</span>
+            <select aria-label="Category for: Speaking a question out loud and getting a written answer"><option value="">Choose…</option><option value="Multimodal">Multimodal</option><option value="Text only">Text only</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Text only" data-why="Both the input and the output are text." data-hint="Is anything other than text involved?">
+            <span class="nx-sort-text">Pasting a paragraph and asking for a shorter version</span>
+            <select aria-label="Category for: Pasting a paragraph and asking for a shorter version"><option value="">Choose…</option><option value="Multimodal">Multimodal</option><option value="Text only">Text only</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Multimodal" data-why="This is the math example from the lesson: an image plus a question." data-hint="Look at the lesson’s example.">
+            <span class="nx-sort-text">Taking a picture of a math problem and asking for a hint</span>
+            <select aria-label="Category for: Taking a picture of a math problem and asking for a hint"><option value="">Choose…</option><option value="Multimodal">Multimodal</option><option value="Text only">Text only</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          </ul>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-2-1">
+        <p class="ai-eyebrow">QUIZ (+20 XP)</p>
+        <h2 id="quiz-2-1">Lesson 2.1 Quiz</h2>
+        <p class="nx-small">Pick an answer and you’ll find out right away why it’s right or wrong. Your first pick counts. Get 3 of 4 to pass.</p>
         <form data-quiz data-total="4">
           <fieldset class="nx-question" data-question data-answer="A">
             <legend><span>1.</span> What makes generative AI different from older AI tools that only sort or recommend things?</legend>
-              <label><input type="radio" name="q1" value="A" required /> <span>A. Generative AI can create brand-new text, images, audio, or code</span></label>
-              <label><input type="radio" name="q1" value="B" required /> <span>B. Generative AI never uses training data</span></label>
-              <label><input type="radio" name="q1" value="C" required /> <span>C. Older AI tools could write full novels on their own</span></label>
-              <label><input type="radio" name="q1" value="D" required /> <span>D. Generative AI only works without electricity</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is A.</p>
+              <label><input type="radio" name="q1" value="A" data-why="Older AI analyzes and predicts. Generative AI makes new content." /> <span>A. Generative AI can create brand-new text, images, audio, or code</span></label>
+              <label><input type="radio" name="q1" value="B" data-why="Generative AI learns from vast amounts of data." /> <span>B. Generative AI doesn’t need any training data</span></label>
+              <label><input type="radio" name="q1" value="C" data-why="Writing new content is what’s new about generative AI." /> <span>C. Older AI tools could already write full essays</span></label>
+              <label><input type="radio" name="q1" value="D" data-why="It can create text, images, audio and software." /> <span>D. Generative AI only works with images</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
             <legend><span>2.</span> How does a generative text AI write a response?</legend>
-              <label><input type="radio" name="q2" value="A" required /> <span>A. By copying and pasting full pages from an encyclopedia</span></label>
-              <label><input type="radio" name="q2" value="B" required /> <span>B. By predicting the most likely next word or piece of text based on patterns it learned</span></label>
-              <label><input type="radio" name="q2" value="C" required /> <span>C. By asking a human typist behind the screen</span></label>
-              <label><input type="radio" name="q2" value="D" required /> <span>D. By picking random letters out of a hat</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+              <label><input type="radio" name="q2" value="A" data-why="The lesson says it doesn’t pull out ‘pre-cooked’ answers from a cupboard." /> <span>A. By copying full pages from a stored encyclopedia</span></label>
+              <label><input type="radio" name="q2" value="B" data-why="It builds the answer step by step." /> <span>B. By predicting the most likely next word or piece of text based on patterns it learned</span></label>
+              <label><input type="radio" name="q2" value="C" data-why="Generation is prediction, not copy and paste." /> <span>C. By searching the web and pasting the top result</span></label>
+              <label><input type="radio" name="q2" value="D" data-why="The choices aren’t random. They’re based on learned patterns." /> <span>D. By choosing a random word each time</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>3.</span> What does it mean when an AI model is &quot;multimodal&quot;?</legend>
-              <label><input type="radio" name="q3" value="A" required /> <span>A. It only works on desktop computers</span></label>
-              <label><input type="radio" name="q3" value="B" required /> <span>B. It can understand and work with multiple types of input, like text, images, and audio</span></label>
-              <label><input type="radio" name="q3" value="C" required /> <span>C. It can only answer yes-or-no questions</span></label>
-              <label><input type="radio" name="q3" value="D" required /> <span>D. It runs on three batteries at once</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+            <legend><span>3.</span> What does it mean when an AI model is “multimodal”?</legend>
+              <label><input type="radio" name="q3" value="A" data-why="Multimodal is about types of information, not devices." /> <span>A. It runs on several devices at once</span></label>
+              <label><input type="radio" name="q3" value="B" data-why="Like showing it a picture and asking a question out loud." /> <span>B. It can understand and work with multiple types of input, like text, images, and audio</span></label>
+              <label><input type="radio" name="q3" value="C" data-why="Languages are still one type: text. Multimodal means mixing types." /> <span>C. It can answer in several languages</span></label>
+              <label><input type="radio" name="q3" value="D" data-why="That isn’t what multimodal means." /> <span>D. It uses several AI models to check each other</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="F">
             <legend><span>4.</span> True or False: Generative AI stores every possible answer inside a giant filing cabinet and just copies them out word for word.</legend>
-              <label><input type="radio" name="q4" value="T" required /> <span>True</span></label>
-              <label><input type="radio" name="q4" value="F" required /> <span>False</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: False - it generates new responses pattern by pattern based on what it learned during training.</p>
+              <label><input type="radio" name="q4" value="T" data-why="The lesson says it doesn’t pull out stored answers. It builds new ones step by step." /> <span>True</span></label>
+              <label><input type="radio" name="q4" value="F" data-why="It generates new responses piece by piece, based on what it learned during training." /> <span>False</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
-          <button type="submit" class="ai-card-button">Submit answers</button>
-          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
           <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
         </form>
       </section>
 

@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="style.css" />
     <script src="js/nexora.js" defer></script>
   </head>
-  <body class="page-shell" id="top">
+  <body class="page-shell">
+    <span id="top" class="nx-top-anchor"></span>
     <header class="site-header">
       <a class="site-logo" href="index.html">
-        <img src="assets/images/logo.png" width="36" height="24" alt="" />
+        <img src="assets/images/logo.png" width="36" height="24" alt="Nexora logo: a pixel-art laptop" />
         <span>Nexora</span>
       </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
@@ -28,7 +29,7 @@
       <section class="page-hero">
         <p class="ai-eyebrow">YOUR LEARNING PATH</p>
         <h1>Quest map</h1>
-        <p>There are 12 lessons split across three worlds. Each lesson ends with a short quiz, and passing it earns you 25 XP. Pass all four quizzes in a world and you get that world's badge. You can go in any order, but World 1 is the place to start if AI is new to you.</p>
+        <p>There are 12 lessons split across three worlds. Each lesson has a diagram, real-world examples, a hands-on activity (5 XP) and a short quiz (20 XP). Pass all four quizzes in a world and you get that world's badge. You can go in any order, but World 1 is the place to start if AI is new to you.</p>
         <div class="nx-world-progress">
           <span>LESSONS PASSED: <strong data-lessons-passed>0 / 12</strong></span>
           <div class="ai-progress-track" data-progress-bar="lessons" role="progressbar" aria-label="Lessons passed" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><div style="width: 0%"></div></div>
@@ -37,7 +38,7 @@
 
       <section class="ai-card-grid">
         <article class="ai-card">
-          <div class="ai-card-image" style="background-image: url('assets/images/world1-cover.jpeg')">
+          <div class="ai-card-image" style="background-image: url('assets/images/world1-cover.jpeg')" role="img" aria-label="A robot hand and a human hand reaching toward glowing AI letters">
             <span>WORLD 01</span>
           </div>
           <div class="ai-card-body">
@@ -57,7 +58,7 @@
           </div>
         </article>
         <article class="ai-card">
-          <div class="ai-card-image" style="background-image: url('assets/images/world2-cover.jpeg')">
+          <div class="ai-card-image" style="background-image: url('assets/images/world2-cover.jpeg')" role="img" aria-label="A laptop screen showing a chatbot asking “What can I help with?”">
             <span>WORLD 02</span>
           </div>
           <div class="ai-card-body">
@@ -77,7 +78,7 @@
           </div>
         </article>
         <article class="ai-card">
-          <div class="ai-card-image" style="background-image: url('assets/images/world3-cover.jpeg')">
+          <div class="ai-card-image" style="background-image: url('assets/images/world3-cover.jpeg')" role="img" aria-label="A glowing network of dots and lines shaped like a brain on a pedestal">
             <span>WORLD 03</span>
           </div>
           <div class="ai-card-body">

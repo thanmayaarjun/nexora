@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../style.css" />
     <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell" id="top">
+  <body class="page-shell">
+    <span id="top" class="nx-top-anchor"></span>
     <header class="site-header">
       <a class="site-logo" href="../../index.html">
-        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="Nexora logo: a pixel-art laptop" />
         <span>Nexora</span>
       </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
@@ -30,51 +31,106 @@
         <p class="ai-eyebrow">WORLD 2 • LESSON 2.4</p>
         <h1>Can You Trust AI?</h1>
         <p class="nx-based-on">Based on MIT Sloan – When AI Gets It Wrong – Addressing AI Hallucinations &amp; Stanford History Education Group (Civic Online Reasoning) – Lateral Reading</p>
-        <p class="nx-meta">Pass the quiz to earn 25 XP. <span data-lesson-status="2-4" class="nx-status">Not started</span></p>
+        <p class="nx-meta">Activity 5 XP + quiz 20 XP. <span data-lesson-status="2-4" class="nx-status">Not started</span></p>
       </section>
 
       <section class="nx-panel nx-reading">
-        <p>Even ‘smart’ AI can create its own information – known as AI hallucinations. Rather than checking information against up-to-date sources, these AIs independently decide which information they think will produce a good set of text.</p>
-        <p>To assist in avoiding being fooled by AI created information, academics at Stanford University have devised a technique which enables users (both on computers and smart phones) to open a further browser window to look up additional information from recognised sources (for example books, interesting websites and well established web pages). This additional information can then be used to double check key information (for instance important facts, dates and figures). Users continue to control which verified information they access using AI to aid their own research.</p>
+        <p>Even ‘smart’ AI can make up its own information. These made-up answers are known as AI hallucinations. Rather than checking information against up-to-date sources, the AI simply predicts which words will make a convincing piece of text.</p>
+        <p>To help people avoid being fooled by made-up information, researchers at Stanford University developed a technique called lateral reading. Instead of trusting one answer, you open a new browser tab (on a computer or phone) and look up the same information in trusted sources (for example, books, well-known news sites and established reference pages). You can then use these sources to double-check key information (for instance, important facts, dates and figures). This way, you stay in control of which verified information you use, and AI becomes one tool in your research rather than the final word.</p>
       </section>
 
-      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
-        <p class="ai-eyebrow">QUIZ (+25 XP)</p>
-        <h2 id="quiz-title">Lesson 2.4 Quiz</h2>
+      <figure class="nx-panel nx-figure">
+        <svg class="nx-diagram" viewBox="0 0 720 195" role="img" aria-label="Lateral reading flow: AI makes a claim, open a new tab, check an encyclopedia, news site and library book, then use the claim only if the sources agree." font-family="Mulish, sans-serif"><title>Lateral reading flow: AI makes a claim, open a new tab, check an encyclopedia, news site and library book, then use the claim only if the sources agree.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7dd3fc"/></marker></defs><rect x="20" y="70" width="140" height="60" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2"/><text x="90.0" y="96.0" text-anchor="middle" font-size="15" fill="#e2e8f0">AI makes</text><text x="90.0" y="115.0" text-anchor="middle" font-size="15" fill="#e2e8f0">a claim</text><line x1="160" y1="100" x2="205" y2="100" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><rect x="205" y="70" width="140" height="60" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="275.0" y="96.0" text-anchor="middle" font-size="15" fill="#e2e8f0">Open a</text><text x="275.0" y="115.0" text-anchor="middle" font-size="15" fill="#e2e8f0">new tab</text><line x1="345" y1="100" x2="390" y2="100" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><rect x="390" y="20" width="140" height="40" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="460.0" y="45.0" text-anchor="middle" font-size="14" fill="#e2e8f0">Encyclopedia</text><rect x="390" y="80" width="140" height="40" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="460.0" y="105.0" text-anchor="middle" font-size="14" fill="#e2e8f0">News site</text><rect x="390" y="140" width="140" height="40" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="460.0" y="165.0" text-anchor="middle" font-size="14" fill="#e2e8f0">Library book</text><line x1="530" y1="40" x2="575" y2="80" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><line x1="530" y1="100" x2="575" y2="100" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><line x1="530" y1="160" x2="575" y2="120" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><rect x="575" y="70" width="125" height="60" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2"/><text x="637.5" y="96.0" text-anchor="middle" font-size="15" fill="#e2e8f0">Sources</text><text x="637.5" y="115.0" text-anchor="middle" font-size="15" fill="#e2e8f0">agree?</text><text x="637" y="160" text-anchor="middle" font-size="13" fill="#86efac">yes → use it</text><text x="637" y="182" text-anchor="middle" font-size="13" fill="#fca5a5">no → drop it</text></svg>
+        <figcaption>Lateral reading: leave the page and check the claim somewhere you trust.</figcaption>
+      </figure>
+
+      <section class="nx-panel nx-examples" aria-labelledby="ex-2-4">
+        <p class="ai-eyebrow">IN THE REAL WORLD</p>
+        <h2 id="ex-2-4">Real-world examples</h2>
+        <div class="nx-callout">
+          <h3>It doesn’t take long to learn</h3>
+          <p>In a 2022 Stanford study, about 500 high school students took six 50-minute lessons that taught lateral reading. By the end of the semester, they did twice as well at spotting unreliable websites as they had before (“It Doesn’t Take Long”).</p>
+        </div>
+        <div class="nx-callout">
+          <h3>Check against expert sources</h3>
+          <p>MIT Sloan’s guide to AI hallucinations advises checking AI output against reliable sources, and it reminds readers that AI systems can’t think or form beliefs the way people do (“When AI Gets It Wrong”).</p>
+        </div>
+        <p class="nx-small">Full citations are on the <a href="../../sources.html">Sources</a> page.</p>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="act-2-4">
+        <p class="ai-eyebrow">TRY IT (+5 XP)</p>
+        <h2 id="act-2-4">Hands-on activity</h2>
+        <form data-activity data-activity-type="sort">
+          <p>Is each step part of lateral reading, or not?</p>
+          <ul class="nx-sort">
+          <li data-answer="Lateral reading" data-why="Checking a trusted outside source is exactly what lateral reading means." data-hint="Are you leaving the original answer?">
+            <span class="nx-sort-text">Opening a new tab to see what an encyclopedia says about the claim</span>
+            <select aria-label="Category for: Opening a new tab to see what an encyclopedia says about the claim"><option value="">Choose…</option><option value="Lateral reading">Lateral reading</option><option value="Not lateral reading">Not lateral reading</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Not lateral reading" data-why="Confidence isn’t evidence. AI can sound sure and still be wrong." data-hint="Did you check anything?">
+            <span class="nx-sort-text">Trusting the answer because it sounds confident and formal</span>
+            <select aria-label="Category for: Trusting the answer because it sounds confident and formal"><option value="">Choose…</option><option value="Lateral reading">Lateral reading</option><option value="Not lateral reading">Not lateral reading</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Lateral reading" data-why="Made-up quotes are a common hallucination, so check them." data-hint="Are you checking somewhere else?">
+            <span class="nx-sort-text">Searching for a quote to see if the person really said it</span>
+            <select aria-label="Category for: Searching for a quote to see if the person really said it"><option value="">Choose…</option><option value="Lateral reading">Lateral reading</option><option value="Not lateral reading">Not lateral reading</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Not lateral reading" data-why="The AI is checking itself. Lateral reading uses other sources." data-hint="Is this an outside source?">
+            <span class="nx-sort-text">Asking the same AI “Are you sure?”</span>
+            <select aria-label="Category for: Asking the same AI “Are you sure?”"><option value="">Choose…</option><option value="Lateral reading">Lateral reading</option><option value="Not lateral reading">Not lateral reading</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Lateral reading" data-why="Two independent sources that agree are a good sign." data-hint="Where is the information coming from?">
+            <span class="nx-sort-text">Comparing a date with two reputable sources</span>
+            <select aria-label="Category for: Comparing a date with two reputable sources"><option value="">Choose…</option><option value="Lateral reading">Lateral reading</option><option value="Not lateral reading">Not lateral reading</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          </ul>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-2-4">
+        <p class="ai-eyebrow">QUIZ (+20 XP)</p>
+        <h2 id="quiz-2-4">Lesson 2.4 Quiz</h2>
+        <p class="nx-small">Pick an answer and you’ll find out right away why it’s right or wrong. Your first pick counts. Get 3 of 4 to pass.</p>
         <form data-quiz data-total="4">
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>1.</span> What is an &quot;AI hallucination&quot;?</legend>
-              <label><input type="radio" name="q1" value="A" required /> <span>A. When a computer monitor needs new glasses</span></label>
-              <label><input type="radio" name="q1" value="B" required /> <span>B. When an AI confidently states false facts, fake quotes, or made-up sources</span></label>
-              <label><input type="radio" name="q1" value="C" required /> <span>C. When an AI shuts down to save battery</span></label>
-              <label><input type="radio" name="q1" value="D" required /> <span>D. When an AI translates English into French</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+            <legend><span>1.</span> What is an “AI hallucination”?</legend>
+              <label><input type="radio" name="q1" value="A" data-why="A refusal isn’t a hallucination. A hallucination is made-up information." /> <span>A. When an AI refuses to answer a question</span></label>
+              <label><input type="radio" name="q1" value="B" data-why="It invents information and presents it as true." /> <span>B. When an AI confidently states false facts, fake quotes, or made-up sources</span></label>
+              <label><input type="radio" name="q1" value="C" data-why="That’s outdated information. A hallucination is invented from the start." /> <span>C. When an AI gives an answer that is out of date but was once true</span></label>
+              <label><input type="radio" name="q1" value="D" data-why="That’s a misunderstanding. A hallucination is made-up content." /> <span>D. When an AI misunderstands a typo in your prompt</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="A">
             <legend><span>2.</span> Why do AI hallucinations happen?</legend>
-              <label><input type="radio" name="q2" value="A" required /> <span>A. Because AI predicts words that sound plausible rather than verifying facts like a human researcher</span></label>
-              <label><input type="radio" name="q2" value="B" required /> <span>B. Because AI tries to play pranks on students</span></label>
-              <label><input type="radio" name="q2" value="C" required /> <span>C. Because the internet runs out of numbers</span></label>
-              <label><input type="radio" name="q2" value="D" required /> <span>D. Because keyboards have typos</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is A.</p>
+              <label><input type="radio" name="q2" value="A" data-why="The lesson says it predicts convincing text instead of checking sources." /> <span>A. Because AI predicts words that sound plausible rather than checking facts like a researcher</span></label>
+              <label><input type="radio" name="q2" value="B" data-why="AI has no intentions. It’s predicting text." /> <span>B. Because AI is trying to trick you on purpose</span></label>
+              <label><input type="radio" name="q2" value="C" data-why="Even AI trained on huge amounts of data hallucinates. The cause is how it predicts text." /> <span>C. Because the AI read too few websites</span></label>
+              <label><input type="radio" name="q2" value="D" data-why="Politeness doesn’t cause or prevent hallucinations." /> <span>D. Because you didn’t say please in your prompt</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
-            <legend><span>3.</span> What is &quot;lateral reading&quot;?</legend>
-              <label><input type="radio" name="q3" value="A" required /> <span>A. Reading a book sideways on a couch</span></label>
-              <label><input type="radio" name="q3" value="B" required /> <span>B. Opening new tabs to check reliable outside sources to verify if an AI claim is true</span></label>
-              <label><input type="radio" name="q3" value="C" required /> <span>C. Reading only the very last sentence of an article</span></label>
-              <label><input type="radio" name="q3" value="D" required /> <span>D. Trusting an answer just because it sounds confident</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+            <legend><span>3.</span> What is “lateral reading”?</legend>
+              <label><input type="radio" name="q3" value="A" data-why="Staying on one page is called vertical reading. Lateral reading means leaving it." /> <span>A. Reading an article very carefully from top to bottom</span></label>
+              <label><input type="radio" name="q3" value="B" data-why="That’s the Stanford technique from the lesson." /> <span>B. Opening new tabs to check reliable outside sources to verify if an AI claim is true</span></label>
+              <label><input type="radio" name="q3" value="C" data-why="AI can make up sources too, so you still need to check them yourself." /> <span>C. Asking the AI for its sources and trusting the list</span></label>
+              <label><input type="radio" name="q3" value="D" data-why="Skimming one page doesn’t verify anything." /> <span>D. Reading only the summary at the top of an article</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="F">
             <legend><span>4.</span> True or False: If an AI writes in a confident, formal tone, its facts are guaranteed to be 100% accurate.</legend>
-              <label><input type="radio" name="q4" value="T" required /> <span>True</span></label>
-              <label><input type="radio" name="q4" value="F" required /> <span>False</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: False—AI can sound very confident even when it is completely wrong.</p>
+              <label><input type="radio" name="q4" value="T" data-why="Hallucinations often sound just as confident as true answers." /> <span>True</span></label>
+              <label><input type="radio" name="q4" value="F" data-why="AI can sound very confident even when it’s completely wrong." /> <span>False</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
-          <button type="submit" class="ai-card-button">Submit answers</button>
-          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
           <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
         </form>
       </section>
 

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Nexora: Resources and AI Reflection</title>
+<link rel="stylesheet" href="print.css"></head><body>
+<h1>Nexora: Resources and AI Reflection</h1>
+<p class="sub">An AI learning website for students in grades 9–12 • 2026–27</p>
+
+<h2>1. About the project</h2>
+<p>Nexora is a free website that teaches high school students how artificial intelligence works, how to use it well for school, and the ethical questions it raises. It has 12 short lessons in three “worlds”. Each lesson has reading, a diagram, real-world examples with citations, a hands-on activity and a quiz with instant feedback. Students earn XP, ranks and badges as they go, and their progress is saved in their own browser.</p>
+
+<h2>2. Tech stack</h2>
+<table>
+<tr><th>Part</th><th>What we used</th><th>Why</th></tr>
+<tr><td>Structure</td><td>HTML5, one file per page</td><td>Works in any browser with no install or server code.</td></tr>
+<tr><td>Styling</td><td>CSS3 (one stylesheet, <code>style.css</code>)</td><td>Pixel-game look, responsive layout for phones.</td></tr>
+<tr><td>Interactivity</td><td>Plain JavaScript (<code>js/nexora.js</code>), no frameworks or libraries</td><td>Quizzes, activities, XP, ranks, badges and pop-up messages.</td></tr>
+<tr><td>Saving progress</td><td>Browser <code>localStorage</code></td><td>No accounts and no personal data leave the student’s device.</td></tr>
+<tr><td>Diagrams</td><td>Inline SVG, with text labels for screen readers</td><td>Sharp at any size, readable by assistive technology.</td></tr>
+<tr><td>Fonts</td><td>Mulish, Pixelify Sans, Press Start 2P (self-hosted WOFF2)</td><td>Open-licensed; nothing loads from outside sites.</td></tr>
+<tr><td>Page generator</td><td>Python 3 script in <code>tools/</code></td><td>Builds the 12 lesson pages from one content file so every page stays consistent.</td></tr>
+<tr><td>Version control</td><td>Git and GitHub</td><td>Tracks every change.</td></tr>
+</table>
+<p>The site uses no cookies, no analytics and no third-party scripts.</p>
+
+<h2>3. Resources</h2>
+<h3>Works Cited (MLA 9th edition)</h3>
+<div class="mla">
+<p>Agrawal, Ajay, et al. "Generative AI Is Still Just a Prediction Machine." <em>Harvard Business Review</em>, Nov. 2024, hbr.org/2024/11/generative-ai-is-still-just-a-prediction-machine.</p>
+<p>"AI + Education." <em>Stanford Accelerator for Learning</em>, Stanford Graduate School of Education, acceleratelearning.stanford.edu/initiative/digital-learning/ai-and-education. Accessed 13 Dec. 2026.</p>
+<p>"AI and Privacy." <em>Electronic Frontier Foundation</em>, www.eff.org/pages/ai-and-privacy. Accessed 13 Dec. 2026.</p>
+<p>"AI Literacy Lessons for Grades 6–12." <em>Common Sense Education</em>, Common Sense Media, www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-6-12. Accessed 13 Dec. 2026.</p>
+<p><em>Algorithmic Justice League</em>. www.ajl.org. Accessed 13 Dec. 2026.</p>
+<p>"Artificial Intelligence (AI)." <em>National Institute of Biomedical Imaging and Bioengineering</em>, National Institutes of Health, www.nibib.nih.gov/science-education/science-topics/artificial-intelligence-ai. Accessed 13 Dec. 2026.</p>
+<p>Brown, Sara. "Machine Learning, Explained." <em>Ideas Made to Matter</em>, MIT Sloan School of Management, 21 Apr. 2021, mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained.</p>
+<p><em>Civic Online Reasoning</em>. Digital Inquiry Group (formerly Stanford History Education Group), cor.inquirygroup.org. Accessed 13 Dec. 2026.</p>
+<p>Copeland, B. J. "Artificial Intelligence." <em>Encyclopaedia Britannica</em>, www.britannica.com/technology/artificial-intelligence. Accessed 13 Dec. 2026.</p>
+<p><em>Energy and AI</em>. International Energy Agency, Apr. 2025, www.iea.org/reports/energy-and-ai.</p>
+<p><em>The Fundamental Values of Academic Integrity</em>. 3rd ed., International Center for Academic Integrity, 2021, www.academicintegrity.org/fundamental.</p>
+<p>"How AI Can Move from Hype to Global Solutions." <em>World Economic Forum</em>, Jan. 2025, www.weforum.org/stories/2025/01/ai-transformation-industries-responsible-innovation/.</p>
+<p>"How Do I Cite Generative AI in MLA Style? (Updated and Revised)." <em>MLA Style Center</em>, Modern Language Association of America, 13 Aug. 2025, style.mla.org/citing-generative-ai-updated-revised/.</p>
+<p>"It Doesn’t Take Long to Learn How to Spot Misinformation Online, Stanford Study Finds." <em>Stanford Graduate School of Education</em>, Apr. 2022, ed.stanford.edu/news/it-doesn-t-take-long-learn-how-spot-misinformation-online-stanford-study-finds.</p>
+<p>"Multimodal AI." <em>Google Cloud</em>, Google, cloud.google.com/use-cases/multimodal-ai. Accessed 13 Dec. 2026.</p>
+<p>"Prompt Engineering." <em>OpenAI API Documentation</em>, OpenAI, developers.openai.com/api/docs/guides/prompt-engineering. Accessed 13 Dec. 2026.</p>
+<p>"Prompt Engineering: Overview and Guide." <em>Google Cloud</em>, Google, cloud.google.com/discover/what-is-prompt-engineering. Accessed 13 Dec. 2026.</p>
+<p>Puig, Alvaro. "Scammers Use AI to Enhance Their Family Emergency Schemes." <em>Consumer Advice</em>, Federal Trade Commission, 20 Mar. 2023, consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes.</p>
+<p><em>Recommendation on the Ethics of Artificial Intelligence</em>. UNESCO, 23 Nov. 2021, unesdoc.unesco.org/ark:/48223/pf0000381137.</p>
+<p>Schwartz, Reva, et al. <em>Towards a Standard for Identifying and Managing Bias in Artificial Intelligence</em>. Special Publication 1270, National Institute of Standards and Technology, Mar. 2022, doi.org/10.6028/NIST.SP.1270.</p>
+<p><em>The 2025 AI Index Report</em>. Stanford Institute for Human-Centered Artificial Intelligence, Apr. 2025, hai.stanford.edu/ai-index/2025-ai-index-report.</p>
+<p>"Understanding the Different Types of Artificial Intelligence." <em>IBM Think</em>, IBM, www.ibm.com/think/topics/artificial-intelligence-types. Accessed 13 Dec. 2026.</p>
+<p>"What Is Artificial Intelligence (AI)?" <em>IBM Think</em>, IBM, 9 Aug. 2024, www.ibm.com/think/topics/artificial-intelligence.</p>
+<p>"What Is Machine Learning (ML)?" <em>Google Cloud</em>, Google, cloud.google.com/learn/what-is-machine-learning. Accessed 13 Dec. 2026.</p>
+<p>"When AI Gets It Wrong: Addressing AI Hallucinations and Bias." <em>MIT Sloan Teaching &amp; Learning Technologies</em>, MIT Sloan School of Management, mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/. Accessed 13 Dec. 2026.</p>
+</div>
+<h3>Image credits</h3>
+<div class="mla">
+<p>Aerps.com. "A Laptop Displays ‘What Can I Help With?’" <em>Unsplash</em>, unsplash.com/photos/a-laptop-displays-what-can-i-help-with-5e4Zlblkvks. Accessed 13 Dec. 2026.</p>
+<p>Growtika. "An Abstract Image of a Sphere with Dots and Lines." <em>Unsplash</em>, unsplash.com/photos/an-abstract-image-of-a-sphere-with-dots-and-lines-nGoCBxiaRO0. Accessed 13 Dec. 2026.</p>
+<p>Omilaev, Igor. "Robot and Human Hands Reaching toward AI Text." <em>Unsplash</em>, unsplash.com/photos/robot-and-human-hands-reaching-toward-ai-text-FHgWFzDDAOs. Accessed 13 Dec. 2026.</p>
+</div>
+<p>Fonts: Mulish, Pixelify Sans and Press Start 2P, all under the SIL Open Font License 1.1. See the Student Copyright Checklist for the permission status of every file.</p>
+
+<h2>4. AI reflection</h2>
+<div style="break-inside: avoid"><h3>Which AI tools we used</h3>
+<p>We used <strong>Claude Code</strong>, an AI coding assistant made by Anthropic. We are listing exactly what it did so our teacher and the judges can see which parts are our own work.</p>
+<table>
+<tr><th>Our own work</th><th>Done with AI help (and reviewed by us)</th></tr>
+<tr><td>
+<ul>
+<li>The idea, audience and structure of the course</li>
+<li>All 12 lesson texts and the original quiz questions</li>
+<li>Choosing the sources each lesson is based on</li>
+<li>Finding the Unsplash links for the cover photos</li>
+<li>Reviewing every page and deciding what to keep</li>
+</ul></td>
+<td>
+<ul>
+<li>Writing the HTML, CSS and JavaScript (XP, badges, quizzes, activities)</li>
+<li>The page generator script</li>
+<li>Drawing the 12 SVG diagrams</li>
+<li>The hands-on activities and the explanation for each quiz answer</li>
+<li>Real-world examples, using facts from our listed sources</li>
+<li>Turning our source list into full MLA citations</li>
+<li>Switching the lessons to American spelling and fixing a few sentences</li>
+</ul></td></tr>
+</table></div>
+
+<h3>How we checked the AI’s work</h3>
+<ul>
+<li><strong>Our text stayed ours.</strong> After the lessons were added, an automated check confirmed that every paragraph and quiz question on the site matched our document. Later edits were limited to spelling and the fixes our reviewer asked for.</li>
+<li><strong>Testing.</strong> A browser test opened all 19 pages, followed every link, passed and failed quizzes, and checked for errors.</li>
+<li><strong>Sources.</strong> The AI searched for each source we named. For some, it could not find a page with the exact title in our notes, so it told us and suggested the closest real page. We had to decide whether each one was right, which is the same lateral reading we teach in Lesson 2.4.</li>
+</ul>
+
+<h3>Where AI fell short</h3>
+<ul>
+<li>The AI could not open the Unsplash photo pages because the site blocks automated visitors, so it could not tell us who took the cover photos. We found the links ourselves.</li>
+<li>The AI’s first version of the lessons was its own writing. It read like AI, so we replaced it with the lessons we wrote.</li>
+<li>Early site text had common “AI writing” habits. We had it rewritten in a plainer voice, using Wikipedia’s guide to the signs of AI writing.</li>
+</ul>
+
+<h3>What we learned</h3>
+<p>Building a site about AI with AI showed us that the lessons in Nexora apply to us too. AI made the coding much faster, but it could not verify everything on its own, and it sometimes produced something that looked right but needed checking. Keeping a person in charge, checking claims against real sources and being open about AI help (Lessons 1.4, 2.4 and 3.1) were all things we had to do ourselves.</p>
+
+<h3>Citing our AI use (MLA)</h3>
+<div class="mla">
+<p>“Build and edit the Nexora website’s pages, quizzes, activities and diagrams from our lesson content” prompt. <em>Claude Code</em>, Anthropic, Dec. 2026.</p>
+<p>“Find each lesson source and write full MLA citations” prompt. <em>Claude Code</em>, Anthropic, Dec. 2026.</p>
+</div>
+</body></html>

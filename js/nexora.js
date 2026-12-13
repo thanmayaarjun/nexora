@@ -6,8 +6,8 @@
   "use strict";
 
   var STORAGE_KEY = "nexora-progress-v2";
-  var QUIZ_XP = 25; // passing a lesson's quiz
-  var ACTIVITY_XP = 0; // lessons no longer have a separate activity
+  var QUIZ_XP = 20; // passing a lesson's quiz
+  var ACTIVITY_XP = 5; // finishing a lesson's hands-on activity
   var PASS_RATIO = 0.7; // share of questions needed to pass (3 out of 4)
 
   var WORLDS = [
@@ -264,131 +264,183 @@
 
   /* ---------- lesson page: activity ---------- */
 
-  function initActivity(root, lessonId) {
-    var form = root.querySelector("[data-activity]");
-    if (!form) return;
+  function finishActivity(lessonId, feedback, message) {
+    var d = load();
+    var before = snapshot(d);
+    var already = lessonState(d, lessonId).activity;
+    lessonState(d, lessonId).activity = true;
+    feedback.textContent = message + (already ? "" : " +5 XP.");
+    feedback.className = "nx-feedback is-good";
+    if (!already) commit(d, before);
+  }
+
+  function initSortActivity(form, lessonId) {
     var feedback = form.querySelector("[data-activity-feedback]");
-    var data = load();
-    if (lessonState(data, lessonId).activity) {
-      feedback.textContent = "Done. You got them all right.";
+    var items = form.querySelectorAll("[data-answer]");
+    if (lessonState(load(), lessonId).activity) {
+      feedback.textContent = "You've finished this activity. You can still try it again.";
       feedback.className = "nx-feedback is-good";
     }
-
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      var items = form.querySelectorAll("[data-answer]");
+    function check() {
       var correct = 0;
-      var unanswered = 0;
+      var answered = 0;
       items.forEach(function (item) {
         var select = item.querySelector("select");
-        var note = item.querySelector("[data-item-note]");
+        if (!select.value) return;
+        answered++;
+        if (select.value === item.getAttribute("data-answer")) correct++;
+      });
+      if (correct === items.length) {
+        finishActivity(lessonId, feedback, "All " + correct + " right. Activity complete!");
+      } else if (answered) {
+        feedback.textContent = correct + " of " + items.length + " right so far.";
+        feedback.className = "nx-feedback";
+      }
+    }
+    items.forEach(function (item) {
+      var select = item.querySelector("select");
+      var note = item.querySelector("[data-item-note]");
+      select.addEventListener("change", function () {
         item.classList.remove("is-right", "is-wrong");
         if (!select.value) {
-          unanswered++;
-          if (note) note.textContent = "";
-          return;
+          note.textContent = "";
+        } else if (select.value === item.getAttribute("data-answer")) {
+          item.classList.add("is-right");
+          note.textContent = "✓ Right. " + item.getAttribute("data-why");
+        } else {
+          item.classList.add("is-wrong");
+          note.textContent = "✗ Not quite. Hint: " + item.getAttribute("data-hint");
         }
-        var ok = select.value === item.getAttribute("data-answer");
-        if (ok) correct++;
-        item.classList.add(ok ? "is-right" : "is-wrong");
-        if (note) note.textContent = ok ? "✓ " + item.getAttribute("data-why") : "✗ Not this one. Have another look.";
+        check();
       });
-      if (unanswered) {
-        feedback.textContent = "You still have " + unanswered + " left to sort.";
+    });
+    form.addEventListener("submit", function (e) { e.preventDefault(); });
+  }
+
+  var PROMPT_CHECKS = {
+    task: /\b(explain|describe|compare|list|summari[sz]e|outline|give|write|create|show|tell me how|tell me why|define|teach)\b/i,
+    audience: /\b(grade|grader|year[- ]olds?|students?|kids?|children|beginners?|class|teenagers?|teens?|audience|middle school|high school|someone who)\b/i,
+    format: /(\b\d+\b|\b(one|two|three|four|five|six|seven|eight|nine|ten)\b)\s*(short\s+)?(words?|sentences?|paragraphs?|bullets?|bullet points?|points?|steps?|lines?|facts?|examples?)|\b(bullet|list|table|outline|short|brief|paragraph)\b/i,
+    extra: /\b(example|analogy|compare|comparison|tone|simple|friendly|fun|everyday|real[- ]world|avoid|include|focus|without)\b/i
+  };
+
+  function initPromptActivity(form, lessonId) {
+    var input = form.querySelector("[data-prompt-input]");
+    var feedback = form.querySelector("[data-activity-feedback]");
+    if (lessonState(load(), lessonId).activity) {
+      feedback.textContent = "You've finished this activity. Try writing another prompt if you like.";
+      feedback.className = "nx-feedback is-good";
+    }
+    function score() {
+      var text = input.value;
+      var hits = 0;
+      form.querySelectorAll("[data-check]").forEach(function (li) {
+        var ok = PROMPT_CHECKS[li.getAttribute("data-check")].test(text);
+        if (ok) hits++;
+        li.classList.toggle("is-done", ok);
+        li.firstElementChild.textContent = ok ? "✓" : "○";
+      });
+      return hits;
+    }
+    input.addEventListener("input", score);
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var words = input.value.trim().split(/\s+/).filter(Boolean).length;
+      var hits = score();
+      if (words < 8) {
+        feedback.textContent = "That's only " + words + " words. A strong prompt usually needs at least a full sentence or two.";
         feedback.className = "nx-feedback is-warn";
-        return;
-      }
-      if (correct === items.length) {
-        var d = load();
-        var before = snapshot(d);
-        lessonState(d, lessonId).activity = true;
-        feedback.textContent = "All " + correct + " right. That's the activity done.";
-        feedback.className = "nx-feedback is-good";
-        commit(d, before);
+      } else if (hits >= 3) {
+        finishActivity(lessonId, feedback, "Nice. Your prompt hits " + hits + " of 4 parts. Compare it with the black hole example above.");
       } else {
-        feedback.textContent = correct + " out of " + items.length + " right so far. Change the ones marked in red and check again.";
+        feedback.textContent = "Your prompt hits " + hits + " of 4 parts. Add the ones still marked ○ and check again.";
         feedback.className = "nx-feedback is-warn";
       }
     });
   }
 
-  /* ---------- lesson page: knowledge check ---------- */
+  function initActivity(root, lessonId) {
+    var form = root.querySelector("[data-activity]");
+    if (!form) return;
+    if (form.getAttribute("data-activity-type") === "prompt") initPromptActivity(form, lessonId);
+    else initSortActivity(form, lessonId);
+  }
+
+  /* ---------- lesson page: quiz with instant feedback ---------- */
 
   function initQuiz(root, lessonId) {
     var form = root.querySelector("[data-quiz]");
     if (!form) return;
     var result = form.querySelector("[data-quiz-result]");
     var retry = form.querySelector("[data-quiz-retry]");
-    var data = load();
-    var state = data.lessons[lessonId];
+    var questions = form.querySelectorAll("[data-question]");
+    var total = questions.length;
+    var needed = Math.ceil(total * PASS_RATIO);
+    var state = load().lessons[lessonId];
     if (state && state.passed) {
-      result.textContent = "You've already passed this one (best score " + state.best + "/" + (state.total || 4) + "). You can take it again if you want.";
+      result.textContent = "You've already passed this one (best score " + state.best + "/" + (state.total || total) + "). You can take it again if you want.";
       result.className = "nx-feedback is-good";
     }
 
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      var questions = form.querySelectorAll("[data-question]");
-      var score = 0;
-      var missing = 0;
-      questions.forEach(function (q) {
-        if (!q.querySelector("input:checked")) missing++;
-      });
-      if (missing) {
-        result.textContent = "You haven't answered " + missing + (missing === 1 ? " question" : " questions") + " yet.";
-        result.className = "nx-feedback is-warn";
-        return;
-      }
-      questions.forEach(function (q) {
-        var chosen = q.querySelector("input:checked");
-        var ok = chosen.value === q.getAttribute("data-answer");
-        if (ok) score++;
-        q.classList.remove("is-right", "is-wrong");
-        q.classList.add(ok ? "is-right" : "is-wrong");
-        var explain = q.querySelector("[data-explain]");
-        if (explain) {
-          explain.hidden = false;
-          explain.firstChild.textContent = ok ? "✓ Right. " : "✗ Not quite. ";
-        }
-        q.querySelectorAll("input").forEach(function (input) {
-          input.disabled = true;
-        });
-      });
-
+    function finish() {
+      var score = form.querySelectorAll("[data-question].is-right").length;
       var d = load();
       var before = snapshot(d);
       var s = lessonState(d, lessonId);
       s.best = Math.max(s.best, score);
-      var total = questions.length;
-      var needed = Math.ceil(total * PASS_RATIO);
       s.total = total;
       var passed = score >= needed;
       if (passed) s.passed = true;
       result.textContent = passed
-        ? "You got " + score + " out of " + total + ". You passed."
-        : "You got " + score + " out of " + total + ", and you need " + needed + " to pass. Check the answers under the questions you missed, then try again.";
+        ? "You got " + score + " out of " + total + ". You passed!"
+        : "You got " + score + " out of " + total + ", and you need " + needed + " to pass. Read the explanations above, then try again.";
       result.className = "nx-feedback " + (passed ? "is-good" : "is-warn");
-      form.querySelector("[type=submit]").hidden = true;
       retry.hidden = false;
       commit(d, before);
-      result.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    questions.forEach(function (q) {
+      q.addEventListener("change", function (event) {
+        if (q.classList.contains("is-right") || q.classList.contains("is-wrong")) return;
+        var chosen = event.target;
+        var answer = q.getAttribute("data-answer");
+        var ok = chosen.value === answer;
+        q.classList.add(ok ? "is-right" : "is-wrong");
+        q.querySelectorAll("input").forEach(function (input) {
+          input.disabled = true;
+          if (input.value === answer) input.parentElement.classList.add("is-answer");
+        });
+        chosen.parentElement.classList.add("is-chosen");
+        var explain = q.querySelector("[data-explain]");
+        explain.hidden = false;
+        explain.firstChild.textContent = ok ? "✓ Correct. " : "✗ Not quite. ";
+        var text = chosen.getAttribute("data-why");
+        if (!ok) {
+          var right = q.querySelector('input[value="' + answer + '"]');
+          text += " The right answer is: " + right.nextElementSibling.textContent.replace(/^[A-D]\. /, "") + ". " + right.getAttribute("data-why");
+        }
+        explain.lastChild.textContent = text;
+        var answered = form.querySelectorAll("[data-question].is-right, [data-question].is-wrong").length;
+        if (answered === total) finish();
+        else {
+          result.textContent = answered + " of " + total + " answered.";
+          result.className = "nx-feedback";
+        }
+      });
     });
 
     retry.addEventListener("click", function () {
       form.reset();
-      form.querySelectorAll("[data-question]").forEach(function (q) {
+      questions.forEach(function (q) {
         q.classList.remove("is-right", "is-wrong");
-        var explain = q.querySelector("[data-explain]");
-        if (explain) explain.hidden = true;
-        q.querySelectorAll("input").forEach(function (input) {
-          input.disabled = false;
-        });
+        q.querySelector("[data-explain]").hidden = true;
+        q.querySelectorAll("label").forEach(function (l) { l.classList.remove("is-answer", "is-chosen"); });
+        q.querySelectorAll("input").forEach(function (input) { input.disabled = false; });
       });
-      form.querySelector("[type=submit]").hidden = false;
       retry.hidden = true;
       result.textContent = "";
       result.className = "nx-feedback";
-      form.querySelector("[data-question]").scrollIntoView({ behavior: "smooth", block: "start" });
+      questions[0].scrollIntoView({ behavior: "smooth", block: "start" });
     });
   }
 

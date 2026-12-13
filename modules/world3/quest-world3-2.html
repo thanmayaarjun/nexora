@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../style.css" />
     <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell" id="top">
+  <body class="page-shell">
+    <span id="top" class="nx-top-anchor"></span>
     <header class="site-header">
       <a class="site-logo" href="../../index.html">
-        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="Nexora logo: a pixel-art laptop" />
         <span>Nexora</span>
       </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
@@ -30,51 +31,101 @@
         <p class="ai-eyebrow">WORLD 3 • LESSON 3.2</p>
         <h1>Understanding AI Bias</h1>
         <p class="nx-based-on">Based on NIST – Towards a Standard for Identifying and Managing Bias in AI &amp; Algorithmic Justice League – Research &amp; Impact</p>
-        <p class="nx-meta">Pass the quiz to earn 25 XP. <span data-lesson-status="3-2" class="nx-status">Not started</span></p>
+        <p class="nx-meta">Activity 5 XP + quiz 20 XP. <span data-lesson-status="3-2" class="nx-status">Not started</span></p>
       </section>
 
       <section class="nx-panel nx-reading">
-        <p>Although computers are often thought to be perfectly impartial (as they use maths to make decisions), AI can learn to discriminate, creating what is known as AI bias. If AI is trained using data produced by people and this data excludes particular sections of society (for example) or includes discriminatory information, then the AI will replicate these biases. For instance, some face recognition software was found to recognise light skinned faces well, but performed much less well when analysing dark skinned faces. Again, this was due to unbalanced training data.</p>
-        <p>As mentioned above, AI bias can also result from the way people develop, evaluate and deploy AI. Various standard setting bodies (such as NIST – National Institute of Standards and Technology) assist in helping to detect AI bias. They do this by evaluating AI systems with a wide range of people, using more representative data for AI training and continuing to involve people to identify and avoid discriminatory decisions made by AI. Recognising AI bias encourages us to challenge AI outputs, rather than blindly accepting that computers always deliver impartial results.</p>
+        <p>Although computers are often thought to be perfectly fair (since they use math to make decisions), AI can learn to discriminate. This is known as AI bias. If AI is trained on data produced by people, and this data leaves out certain groups in society or includes unfair information, then the AI will copy these biases. For instance, researchers at the Algorithmic Justice League found that some face recognition software recognized light-skinned faces well but made far more mistakes with dark-skinned faces. This was because of unbalanced training data.</p>
+        <p>AI bias can also come from the way people develop, test and use AI. Standards organizations such as NIST (the National Institute of Standards and Technology) help people detect AI bias. They recommend testing AI systems with a wide range of people, using more representative data for AI training, and keeping people involved to spot and prevent unfair decisions made by AI. Recognizing AI bias encourages us to question AI outputs, rather than assuming that computers always give fair results.</p>
       </section>
 
-      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
-        <p class="ai-eyebrow">QUIZ (+25 XP)</p>
-        <h2 id="quiz-title">Lesson 3.2 Quiz</h2>
+      <figure class="nx-panel nx-figure">
+        <svg class="nx-diagram" viewBox="0 0 720 220" role="img" aria-label="Four stages, collect data, design, test and use, each with a way to catch bias: include everyone, question choices, test with many people, keep people checking." font-family="Mulish, sans-serif"><title>Four stages, collect data, design, test and use, each with a way to catch bias: include everyone, question choices, test with many people, keep people checking.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7dd3fc"/></marker></defs><text x="20" y="22" text-anchor="start" font-size="12" fill="#fca5a5" font-weight="700">WHERE BIAS CAN GET IN</text><rect x="20" y="34" width="150" height="62" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="95.0" y="61.0" text-anchor="middle" font-size="15" fill="#e2e8f0">Collect</text><text x="95.0" y="80.0" text-anchor="middle" font-size="15" fill="#e2e8f0">data</text><line x1="170" y1="65" x2="198" y2="65" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><line x1="95" y1="96" x2="95" y2="128" stroke="#86efac" stroke-width="2.5" marker-end="url(#ah)"/><rect x="20" y="130" width="150" height="56" rx="8" fill="#1e293b" stroke="#86efac" stroke-width="2"/><text x="95.0" y="154.0" text-anchor="middle" font-size="14" fill="#e2e8f0">Include</text><text x="95.0" y="172.0" text-anchor="middle" font-size="14" fill="#e2e8f0">everyone</text><rect x="198" y="34" width="150" height="62" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="273.0" y="61.0" text-anchor="middle" font-size="15" fill="#e2e8f0">Design</text><text x="273.0" y="80.0" text-anchor="middle" font-size="15" fill="#e2e8f0">the AI</text><line x1="348" y1="65" x2="376" y2="65" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><line x1="273" y1="96" x2="273" y2="128" stroke="#86efac" stroke-width="2.5" marker-end="url(#ah)"/><rect x="198" y="130" width="150" height="56" rx="8" fill="#1e293b" stroke="#86efac" stroke-width="2"/><text x="273.0" y="154.0" text-anchor="middle" font-size="14" fill="#e2e8f0">Question</text><text x="273.0" y="172.0" text-anchor="middle" font-size="14" fill="#e2e8f0">choices</text><rect x="376" y="34" width="150" height="62" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="451.0" y="61.0" text-anchor="middle" font-size="15" fill="#e2e8f0">Test</text><text x="451.0" y="80.0" text-anchor="middle" font-size="15" fill="#e2e8f0">the AI</text><line x1="526" y1="65" x2="554" y2="65" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><line x1="451" y1="96" x2="451" y2="128" stroke="#86efac" stroke-width="2.5" marker-end="url(#ah)"/><rect x="376" y="130" width="150" height="56" rx="8" fill="#1e293b" stroke="#86efac" stroke-width="2"/><text x="451.0" y="154.0" text-anchor="middle" font-size="14" fill="#e2e8f0">Test with</text><text x="451.0" y="172.0" text-anchor="middle" font-size="14" fill="#e2e8f0">many people</text><rect x="554" y="34" width="150" height="62" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="629.0" y="61.0" text-anchor="middle" font-size="15" fill="#e2e8f0">Use it in</text><text x="629.0" y="80.0" text-anchor="middle" font-size="15" fill="#e2e8f0">the world</text><line x1="629" y1="96" x2="629" y2="128" stroke="#86efac" stroke-width="2.5" marker-end="url(#ah)"/><rect x="554" y="130" width="150" height="56" rx="8" fill="#1e293b" stroke="#86efac" stroke-width="2"/><text x="629.0" y="154.0" text-anchor="middle" font-size="14" fill="#e2e8f0">Keep people</text><text x="629.0" y="172.0" text-anchor="middle" font-size="14" fill="#e2e8f0">checking</text><text x="20" y="210" text-anchor="start" font-size="12" fill="#86efac" font-weight="700">HOW PEOPLE CAN CATCH IT (NIST)</text></svg>
+        <figcaption>Bias can enter at every stage of building an AI system, and people can catch it at every stage too.</figcaption>
+      </figure>
+
+      <section class="nx-panel nx-examples" aria-labelledby="ex-3-2">
+        <p class="ai-eyebrow">IN THE REAL WORLD</p>
+        <h2 id="ex-3-2">Real-world examples</h2>
+        <div class="nx-callout">
+          <h3>Gender Shades</h3>
+          <p>In the “Gender Shades” study, the Algorithmic Justice League tested face analysis software from companies including IBM and Microsoft. The software was least accurate for women with darker skin (<em>Algorithmic Justice League</em>).</p>
+        </div>
+        <div class="nx-callout">
+          <h3>Bias isn’t only about data</h3>
+          <p>NIST’s report on AI bias argues that bias also comes from the human and social context an AI is used in, not just from its algorithms and training data (Schwartz et al.).</p>
+        </div>
+        <p class="nx-small">Full citations are on the <a href="../../sources.html">Sources</a> page.</p>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="act-3-2">
+        <p class="ai-eyebrow">TRY IT (+5 XP)</p>
+        <h2 id="act-3-2">Hands-on activity</h2>
+        <form data-activity data-activity-type="sort">
+          <p>Where did the bias come from in each case?</p>
+          <ul class="nx-sort">
+          <li data-answer="Training data" data-why="The data left out many groups, so the AI learned unevenly." data-hint="What did it learn from?">
+            <span class="nx-sort-text">A face scanner trained mostly on photos of light-skinned adults</span>
+            <select aria-label="Category for: A face scanner trained mostly on photos of light-skinned adults"><option value="">Choose…</option><option value="Training data">Training data</option><option value="Testing">Testing</option><option value="No bias here">No bias here</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Testing" data-why="Testing with a narrow group means problems for others go unnoticed." data-hint="Who tried it before release?">
+            <span class="nx-sort-text">A voice assistant that was only tried out by its young engineering team</span>
+            <select aria-label="Category for: A voice assistant that was only tried out by its young engineering team"><option value="">Choose…</option><option value="Training data">Training data</option><option value="Testing">Testing</option><option value="No bias here">No bias here</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Training data" data-why="Past unfair patterns in the data get copied." data-hint="What were the examples like?">
+            <span class="nx-sort-text">A hiring tool that learned from 10 years of resumes, mostly from men</span>
+            <select aria-label="Category for: A hiring tool that learned from 10 years of resumes, mostly from men"><option value="">Choose…</option><option value="Training data">Training data</option><option value="Testing">Testing</option><option value="No bias here">No bias here</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="No bias here" data-why="Testing with a wide range of people is what NIST recommends." data-hint="Was the testing broad?">
+            <span class="nx-sort-text">A spell-checker tested with writers of many ages, accents and backgrounds</span>
+            <select aria-label="Category for: A spell-checker tested with writers of many ages, accents and backgrounds"><option value="">Choose…</option><option value="Training data">Training data</option><option value="Testing">Testing</option><option value="No bias here">No bias here</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          </ul>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-3-2">
+        <p class="ai-eyebrow">QUIZ (+20 XP)</p>
+        <h2 id="quiz-3-2">Lesson 3.2 Quiz</h2>
+        <p class="nx-small">Pick an answer and you’ll find out right away why it’s right or wrong. Your first pick counts. Get 3 of 4 to pass.</p>
         <form data-quiz data-total="4">
           <fieldset class="nx-question" data-question data-answer="A">
             <legend><span>1.</span> Where does AI bias usually come from?</legend>
-              <label><input type="radio" name="q1" value="A" required /> <span>A. Unbalanced training data or unfair patterns created by humans</span></label>
-              <label><input type="radio" name="q1" value="B" required /> <span>B. Computer screens getting dusty</span></label>
-              <label><input type="radio" name="q1" value="C" required /> <span>C. Wi-Fi signals moving too fast</span></label>
-              <label><input type="radio" name="q1" value="D" required /> <span>D. Computers feeling angry at users</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is A.</p>
+              <label><input type="radio" name="q1" value="A" data-why="AI copies the patterns in the data people give it." /> <span>A. Unbalanced training data or unfair patterns created by humans</span></label>
+              <label><input type="radio" name="q1" value="B" data-why="AI doesn’t have opinions. It repeats patterns from its data." /> <span>B. The AI deciding on its own to dislike certain groups</span></label>
+              <label><input type="radio" name="q1" value="C" data-why="The problem is unbalanced data, not too much data." /> <span>C. Using too much data</span></label>
+              <label><input type="radio" name="q1" value="D" data-why="Speed isn’t the cause. Data and design are." /> <span>D. Slow computers making rushed decisions</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
             <legend><span>2.</span> What did researchers at the Algorithmic Justice League discover about some facial-recognition systems?</legend>
-              <label><input type="radio" name="q2" value="A" required /> <span>A. They worked equally well on every single person on Earth</span></label>
-              <label><input type="radio" name="q2" value="B" required /> <span>B. They made more mistakes on darker-skinned faces because the training data lacked diversity</span></label>
-              <label><input type="radio" name="q2" value="C" required /> <span>C. They could only recognize cartoon characters</span></label>
-              <label><input type="radio" name="q2" value="D" required /> <span>D. They worked without cameras</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+              <label><input type="radio" name="q2" value="A" data-why="The research found big differences in accuracy." /> <span>A. They worked equally well on every face</span></label>
+              <label><input type="radio" name="q2" value="B" data-why="The Gender Shades study found the worst accuracy for darker-skinned women." /> <span>B. They made more mistakes on darker-skinned faces because the training data lacked diversity</span></label>
+              <label><input type="radio" name="q2" value="C" data-why="It was the other way around." /> <span>C. They worked better on darker-skinned faces</span></label>
+              <label><input type="radio" name="q2" value="D" data-why="The lesson points to unbalanced training data, not cameras." /> <span>D. They were biased only because the cameras were low quality</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
             <legend><span>3.</span> How can engineers reduce bias in AI systems, according to NIST guidelines?</legend>
-              <label><input type="radio" name="q3" value="A" required /> <span>A. By never testing the AI before releasing it</span></label>
-              <label><input type="radio" name="q3" value="B" required /> <span>B. By using balanced, representative data and testing AI carefully across diverse groups</span></label>
-              <label><input type="radio" name="q3" value="C" required /> <span>C. By hiding errors from users</span></label>
-              <label><input type="radio" name="q3" value="D" required /> <span>D. By turning off human oversight</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+              <label><input type="radio" name="q3" value="A" data-why="NIST recommends keeping people involved to spot unfair decisions." /> <span>A. By removing people from the process so the AI is neutral</span></label>
+              <label><input type="radio" name="q3" value="B" data-why="These are the steps in the lesson." /> <span>B. By using balanced, representative data and testing AI carefully across diverse groups</span></label>
+              <label><input type="radio" name="q3" value="C" data-why="More of the same data keeps the imbalance." /> <span>C. By training on more data from the same group</span></label>
+              <label><input type="radio" name="q3" value="D" data-why="A narrow test group misses problems for everyone else." /> <span>D. By testing only with the engineers who built it</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="F">
             <legend><span>4.</span> True or False: Because AI uses math and code, it is impossible for AI to ever be biased.</legend>
-              <label><input type="radio" name="q4" value="T" required /> <span>True</span></label>
-              <label><input type="radio" name="q4" value="F" required /> <span>False</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: False - AI learns from human data and choices, so it can repeat human biases.</p>
+              <label><input type="radio" name="q4" value="T" data-why="Math doesn’t stop bias, because AI learns from human data." /> <span>True</span></label>
+              <label><input type="radio" name="q4" value="F" data-why="AI learns from human data and choices, so it can repeat human biases." /> <span>False</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
-          <button type="submit" class="ai-card-button">Submit answers</button>
-          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
           <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
         </form>
       </section>
 

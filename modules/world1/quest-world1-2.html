@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../style.css" />
     <script src="../../js/nexora.js" defer></script>
   </head>
-  <body class="page-shell" id="top">
+  <body class="page-shell">
+    <span id="top" class="nx-top-anchor"></span>
     <header class="site-header">
       <a class="site-logo" href="../../index.html">
-        <img src="../../assets/images/logo.png" width="36" height="24" alt="" />
+        <img src="../../assets/images/logo.png" width="36" height="24" alt="Nexora logo: a pixel-art laptop" />
         <span>Nexora</span>
       </a>
       <nav class="ai-nav-links" aria-label="Main navigation">
@@ -30,51 +31,106 @@
         <p class="ai-eyebrow">WORLD 1 • LESSON 1.2</p>
         <h1>How Does AI Learn?</h1>
         <p class="nx-based-on">Based on MIT Sloan – Machine Learning, Explained &amp; Google Cloud – What is Machine Learning?</p>
-        <p class="nx-meta">Pass the quiz to earn 25 XP. <span data-lesson-status="1-2" class="nx-status">Not started</span></p>
+        <p class="nx-meta">Activity 5 XP + quiz 20 XP. <span data-lesson-status="1-2" class="nx-status">Not started</span></p>
       </section>
 
       <section class="nx-panel nx-reading">
-        <p>How can we train computers to recognise (for example) a golden retriever versus a blueberry muffin? Rather than analysing each pixel manually, which would be impractical, scientists utilise Machine Learning: a sub-set of artificial intelligence to allow computers to self teach new skills using data.</p>
-        <p>There are three types of Machine Learning. Supervised learning involves providing an AI with numerous ‘examples’, pre-tagged with correct information (such as images tagged as either ‘Dog’ or ‘Muffin,’) so that the AI can analyse and work out for itself what defines each category. Unsupervised learning sees machines analysing large sets of unlabelled data and then organising items into groups based on similarities (for instance, identifying which pieces of music share common rhythms, without being provided with information about music types). Finally, reinforcement learning operates similarly to rewarding a dog for performing behaviours correctly (or playing computer games to progress through levels). Points are awarded to the AI for correctly performing tasks whilst points are deducted for incorrect actions. Eventually the AI identifies the optimal approach to undertake a task. Once trained, engineers check how well an AI has performed by presenting it with completely new (unseen) examples to confirm that it has learnt, rather than simply recalled, how to perform a task.</p>
+        <p>How can we train computers to recognize (for example) a golden retriever versus a blueberry muffin? Rather than analyzing each pixel manually, which would be impractical, scientists use Machine Learning: a subset of artificial intelligence that allows computers to teach themselves new skills using data.</p>
+        <p>There are three types of Machine Learning. Supervised learning involves providing an AI with numerous ‘examples’, pre-tagged with correct information (such as images tagged as either ‘Dog’ or ‘Muffin’), so that the AI can analyze and work out for itself what defines each category. Unsupervised learning sees machines analyzing large sets of unlabeled data and then organizing items into groups based on similarities (for instance, identifying which pieces of music share common rhythms, without being given information about music types). Finally, reinforcement learning works like rewarding a dog for performing behaviors correctly (or playing computer games to progress through levels). Points are awarded to the AI for correctly performing tasks, while points are deducted for incorrect actions. Eventually the AI identifies the best approach to a task. Once it is trained, engineers check how well an AI has performed by presenting it with completely new (unseen) examples, to confirm that it has learned, rather than simply memorized, how to perform a task.</p>
       </section>
 
-      <section class="nx-panel nx-quiz" aria-labelledby="quiz-title">
-        <p class="ai-eyebrow">QUIZ (+25 XP)</p>
-        <h2 id="quiz-title">Lesson 1.2 Quiz</h2>
+      <figure class="nx-panel nx-figure">
+        <svg class="nx-diagram" viewBox="0 0 720 232" role="img" aria-label="Three columns: supervised learning learns labels from labeled examples, unsupervised learning finds groups in unlabeled data, and reinforcement learning learns the best moves from points." font-family="Mulish, sans-serif"><title>Three columns: supervised learning learns labels from labeled examples, unsupervised learning finds groups in unlabeled data, and reinforcement learning learns the best moves from points.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7dd3fc"/></marker></defs><text x="115" y="26" text-anchor="middle" font-size="14" fill="#facc15" font-weight="700">SUPERVISED</text><rect x="15" y="40" width="200" height="50" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="115.0" y="70.5" text-anchor="middle" font-size="15" fill="#e2e8f0">Labeled examples</text><text x="115" y="112" text-anchor="middle" font-size="13" fill="#94a3b8">“dog” “muffin”</text><line x1="115" y1="120" x2="115" y2="146" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><rect x="15" y="150" width="200" height="50" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2"/><text x="115.0" y="180.5" text-anchor="middle" font-size="15" fill="#e2e8f0">Learns each label</text><text x="340" y="26" text-anchor="middle" font-size="14" fill="#facc15" font-weight="700">UNSUPERVISED</text><rect x="240" y="40" width="200" height="50" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="340.0" y="70.5" text-anchor="middle" font-size="15" fill="#e2e8f0">Unlabeled data</text><text x="340" y="112" text-anchor="middle" font-size="13" fill="#94a3b8">no answers given</text><line x1="340" y1="120" x2="340" y2="146" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><rect x="240" y="150" width="200" height="50" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2"/><text x="340.0" y="180.5" text-anchor="middle" font-size="15" fill="#e2e8f0">Finds groups itself</text><text x="565" y="26" text-anchor="middle" font-size="14" fill="#facc15" font-weight="700">REINFORCEMENT</text><rect x="465" y="40" width="200" height="50" rx="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/><text x="565.0" y="70.5" text-anchor="middle" font-size="15" fill="#e2e8f0">Try an action</text><text x="565" y="112" text-anchor="middle" font-size="13" fill="#94a3b8">+ points / − points</text><line x1="565" y1="120" x2="565" y2="146" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#ah)"/><rect x="465" y="150" width="200" height="50" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2"/><text x="565.0" y="180.5" text-anchor="middle" font-size="15" fill="#e2e8f0">Learns best moves</text><path d="M 655 175 C 712 175 712 65 659 65" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/><text x="570" y="222" text-anchor="middle" font-size="12" fill="#94a3b8">↻ then repeat</text></svg>
+        <figcaption>The three types of machine learning, side by side.</figcaption>
+      </figure>
+
+      <section class="nx-panel nx-examples" aria-labelledby="ex-1-2">
+        <p class="ai-eyebrow">IN THE REAL WORLD</p>
+        <h2 id="ex-1-2">Real-world examples</h2>
+        <div class="nx-callout">
+          <h3>Labels are the key to supervised learning</h3>
+          <p>Google Cloud explains that supervised learning uses labeled training data to connect a feature to a label, like a photo to the word “dog”. The more good examples a model sees, the better it tends to get (“What Is Machine Learning”).</p>
+        </div>
+        <div class="nx-callout">
+          <h3>Bad data in, bad results out</h3>
+          <p>Google Cloud also warns that a model’s results depend on the data it learns from. If the training data is biased, the results will be biased too (“What Is Machine Learning”). You’ll see this again in Lesson 3.2.</p>
+        </div>
+        <p class="nx-small">Full citations are on the <a href="../../sources.html">Sources</a> page.</p>
+      </section>
+
+      <section class="nx-panel nx-activity" aria-labelledby="act-1-2">
+        <p class="ai-eyebrow">TRY IT (+5 XP)</p>
+        <h2 id="act-1-2">Hands-on activity</h2>
+        <form data-activity data-activity-type="sort">
+          <p>Which type of machine learning is each example using?</p>
+          <ul class="nx-sort">
+          <li data-answer="Supervised" data-why="Every photo came with the right answer attached." data-hint="Look at the word “labeled”.">
+            <span class="nx-sort-text">Learning to spot cats from 10,000 photos labeled “cat” or “not cat”</span>
+            <select aria-label="Category for: Learning to spot cats from 10,000 photos labeled “cat” or “not cat”"><option value="">Choose…</option><option value="Supervised">Supervised</option><option value="Unsupervised">Unsupervised</option><option value="Reinforcement">Reinforcement</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Reinforcement" data-why="Rewards for good actions and penalties for bad ones are reinforcement learning." data-hint="What happens when it does well?">
+            <span class="nx-sort-text">A robot vacuum earning points when it cleans without bumping into things</span>
+            <select aria-label="Category for: A robot vacuum earning points when it cleans without bumping into things"><option value="">Choose…</option><option value="Supervised">Supervised</option><option value="Unsupervised">Unsupervised</option><option value="Reinforcement">Reinforcement</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Unsupervised" data-why="Nobody told it what the groups were. It found them on its own." data-hint="Was the AI told what the groups were?">
+            <span class="nx-sort-text">A store grouping shoppers with similar habits, with no groups given ahead of time</span>
+            <select aria-label="Category for: A store grouping shoppers with similar habits, with no groups given ahead of time"><option value="">Choose…</option><option value="Supervised">Supervised</option><option value="Unsupervised">Unsupervised</option><option value="Reinforcement">Reinforcement</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Reinforcement" data-why="The score works like a reward, so it’s learning by trial and error." data-hint="Think about the points.">
+            <span class="nx-sort-text">An AI learning a racing game by getting a higher score for faster laps</span>
+            <select aria-label="Category for: An AI learning a racing game by getting a higher score for faster laps"><option value="">Choose…</option><option value="Supervised">Supervised</option><option value="Unsupervised">Unsupervised</option><option value="Reinforcement">Reinforcement</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          <li data-answer="Unsupervised" data-why="This is the music example from the lesson: grouping without labels." data-hint="Were the songs labeled with genres?">
+            <span class="nx-sort-text">Sorting songs into playlists by rhythm without knowing their genres</span>
+            <select aria-label="Category for: Sorting songs into playlists by rhythm without knowing their genres"><option value="">Choose…</option><option value="Supervised">Supervised</option><option value="Unsupervised">Unsupervised</option><option value="Reinforcement">Reinforcement</option></select>
+            <small data-item-note aria-live="polite"></small>
+          </li>
+          </ul>
+          <p class="nx-feedback" data-activity-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="nx-panel nx-quiz" aria-labelledby="quiz-1-2">
+        <p class="ai-eyebrow">QUIZ (+20 XP)</p>
+        <h2 id="quiz-1-2">Lesson 1.2 Quiz</h2>
+        <p class="nx-small">Pick an answer and you’ll find out right away why it’s right or wrong. Your first pick counts. Get 3 of 4 to pass.</p>
         <form data-quiz data-total="4">
           <fieldset class="nx-question" data-question data-answer="A">
             <legend><span>1.</span> Which type of learning is most like studying with labeled flashcards?</legend>
-              <label><input type="radio" name="q1" value="A" required /> <span>A. Supervised learning</span></label>
-              <label><input type="radio" name="q1" value="B" required /> <span>B. Unsupervised learning</span></label>
-              <label><input type="radio" name="q1" value="C" required /> <span>C. Reinforcement learning</span></label>
-              <label><input type="radio" name="q1" value="D" required /> <span>D. Reactive memory</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is A.</p>
+              <label><input type="radio" name="q1" value="A" data-why="Each flashcard has the answer on the back, just like labeled training examples." /> <span>A. Supervised learning</span></label>
+              <label><input type="radio" name="q1" value="B" data-why="Unsupervised learning uses data with no labels, so it’s like flashcards with no answers." /> <span>B. Unsupervised learning</span></label>
+              <label><input type="radio" name="q1" value="C" data-why="Reinforcement learning uses rewards for actions, not answer keys." /> <span>C. Reinforcement learning</span></label>
+              <label><input type="radio" name="q1" value="D" data-why="Reactive describes a type of AI that doesn’t store past information. It isn’t a way of learning." /> <span>D. Reactive memory</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="C">
             <legend><span>2.</span> An AI learning how to win a video game by earning points for good moves is using:</legend>
-              <label><input type="radio" name="q2" value="A" required /> <span>A. Supervised learning</span></label>
-              <label><input type="radio" name="q2" value="B" required /> <span>B. Unsupervised learning</span></label>
-              <label><input type="radio" name="q2" value="C" required /> <span>C. Reinforcement learning</span></label>
-              <label><input type="radio" name="q2" value="D" required /> <span>D. Spell-checking</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is C.</p>
+              <label><input type="radio" name="q2" value="A" data-why="Supervised learning needs labeled examples. Here the AI learns from points." /> <span>A. Supervised learning</span></label>
+              <label><input type="radio" name="q2" value="B" data-why="Unsupervised learning groups unlabeled data. It doesn’t use rewards." /> <span>B. Unsupervised learning</span></label>
+              <label><input type="radio" name="q2" value="C" data-why="Points for good moves and deductions for bad ones is reinforcement learning." /> <span>C. Reinforcement learning</span></label>
+              <label><input type="radio" name="q2" value="D" data-why="Limited memory describes how much information an AI keeps (Lesson 1.3). It isn’t a type of learning." /> <span>D. Limited memory AI</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="B">
             <legend><span>3.</span> What happens during unsupervised learning?</legend>
-              <label><input type="radio" name="q3" value="A" required /> <span>A. A human types out every answer for the computer</span></label>
-              <label><input type="radio" name="q3" value="B" required /> <span>B. The AI groups similar items together from data that has no labels</span></label>
-              <label><input type="radio" name="q3" value="C" required /> <span>C. The AI deletes all old files</span></label>
-              <label><input type="radio" name="q3" value="D" required /> <span>D. The computer turns off its screen</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>The answer is B.</p>
+              <label><input type="radio" name="q3" value="A" data-why="That describes supervised learning." /> <span>A. A human labels every example before the AI starts</span></label>
+              <label><input type="radio" name="q3" value="B" data-why="Like the music example: it finds groups without being told the categories." /> <span>B. The AI groups similar items together from data that has no labels</span></label>
+              <label><input type="radio" name="q3" value="C" data-why="That’s reinforcement learning." /> <span>C. The AI earns points for correct moves</span></label>
+              <label><input type="radio" name="q3" value="D" data-why="The lesson says the goal is to learn, not just to memorize." /> <span>D. The AI memorizes answers without finding any patterns</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
           <fieldset class="nx-question" data-question data-answer="T">
             <legend><span>4.</span> True or False: Machine learning allows a computer to get better at a task through practice with data.</legend>
-              <label><input type="radio" name="q4" value="T" required /> <span>True</span></label>
-              <label><input type="radio" name="q4" value="F" required /> <span>False</span></label>
-            <p class="nx-explain" data-explain hidden><strong></strong>Answer: True!</p>
+              <label><input type="radio" name="q4" value="T" data-why="That’s the core idea of machine learning: improving from data instead of being given every rule." /> <span>True</span></label>
+              <label><input type="radio" name="q4" value="F" data-why="Machine learning is exactly how computers improve at a task by learning from data." /> <span>False</span></label>
+            <p class="nx-explain" data-explain hidden aria-live="polite"><strong></strong><span></span></p>
           </fieldset>
-          <button type="submit" class="ai-card-button">Submit answers</button>
-          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
           <p class="nx-feedback" data-quiz-result aria-live="polite"></p>
+          <button type="button" class="ai-card-button nx-secondary" data-quiz-retry hidden>Try again</button>
         </form>
       </section>
 
